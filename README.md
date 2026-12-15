@@ -63,7 +63,7 @@ These include earlier notes saved before this course review.
 | --- | --- |
 | Linux | [Basics](Linux/Linux-Basics.md) · [Filesystem](Linux/File-System.md) · [Commands](Linux/Linux-Commands.md) · [Users](Linux/User-Management.md) · [Networking](Linux/Networking.md) · [Troubleshooting](Linux/Troubleshooting.md) |
 | Bash | [Topic index](Bash/README.md) · [Variables](Bash/Variables.md) · [Loops](Bash/Arrays-and-Loops.md) · [Reports](Bash/Reports.md) · [Conditions](Bash/Conditions.md) · [Functions](Bash/Functions.md) · [Cron](Bash/Cron-and-Troubleshooting.md) |
-| Git | [Basics](Git/Git-Basics.md) · [Commands](Git/Git-Commands.md) · [Branches](Git/Branching.md) · [Merge strategies](Git/Merge-Strategies.md) · [GitHub workflows](Git/GitHub-Workflows.md) |
+| Git | [Basics](Git/Git-Basics.md) · [Commands](Git/Git-Commands.md) · [Interactive guide (HTML)](Git/Git_Commands_Color_Enhanced.html) · [Branches](Git/Branching.md) · [Merge strategies](Git/Merge-Strategies.md) · [GitHub workflows](Git/GitHub-Workflows.md) |
 | AWS | [IAM](AWS/IAM.md) · [EC2](AWS/EC2.md) · [VPC](AWS/VPC.md) · [S3](AWS/S3.md) · [RDS](AWS/RDS.md) · [CloudWatch](AWS/Cloudwatch.md) · [Architecture](AWS/architecture-diagrams/Diagrams.md) |
 
 ## How the skills connect

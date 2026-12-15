@@ -4,6 +4,8 @@
 
 ## Git and GitHub
 
+[Git commands from beginner to expert](Git_Commands_Color_Enhanced.html) · 172 examples for Linux, WSL and Git Bash. Download the HTML file from GitHub and open it in your browser to search and copy commands.
+
 Lessons 42–66 are marked complete in the player. The current review includes hands-on practice. Assignments 8–13 and role plays 6–9 are still open in the December 15 snapshot.
 
 | Lessons | What to practice | How to check |

@@ -1,5 +1,7 @@
 # Git Commands Cheat Sheet
 
+[Git commands from beginner to expert](Git_Commands_Color_Enhanced.html) · 172 examples for Linux, WSL and Git Bash. Download the HTML file from GitHub and open it in your browser to search and copy commands.
+
 ## Configuration
 
 git config --global user.name "John"
