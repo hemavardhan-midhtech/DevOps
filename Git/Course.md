@@ -36,7 +36,7 @@ The first command limits history to one script. The second adds its latest patch
 
 ## DevOps lifecycle
 
-**Completed through Scrum** · [Notes and diagrams for lessons 67–73](../DevOps-Lifecycle/README.md). Lesson 74 starts Jira setup. Use the server monitor as the example for the exercises below. Assignments 14–18 and role play 10 remain open.
+**Completed** · [Section 5 notes and diagrams, lessons 67–79](../DevOps-Lifecycle/README.md). The exercises below use the server monitor as a practice example.
 
 | Lessons | Review | Apply it to the lab |
 | --- | --- | --- |

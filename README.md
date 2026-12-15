@@ -4,8 +4,8 @@ I’m learning how to run a Linux service, automate health checks with Bash, and
 
 [Projects](#projects) · [Course progress](#course-progress) · [SRE notes](#sre-notes) · [Reference library](#reference-library) · [Daily log](DAILY.md)
 
-> **Current focus · DevOps Lifecycle**<br>
-> Completed SDLC, Agile and Scrum through lesson 73. Next up is Jira setup and sprint planning.
+> **Learning progress · 5 of 13 sections completed**<br>
+> DevOps Lifecycle is complete through lesson 79. Next up is Section 6, AWS Cloud.
 
 ## Projects
 
@@ -52,7 +52,7 @@ Two branches changed the same disk warning threshold. [PR #1](https://github.com
 | 02 | [Linux](Sessions.md#linux) | Completed | [Guide (PDF)](Linux/docs/Linux-for-DevOps.pdf) |
 | 03 | [Bash](Bash/README.md) | Completed | [Guide (PDF)](Bash/docs/Bash-Scripting.pdf) |
 | 04 | [Git and GitHub](Git/Course.md#git-and-github) | Lessons completed | [Commands (HTML)](Git/Git_Commands_Color_Enhanced.html) |
-| 05 | [DevOps Lifecycle](DevOps-Lifecycle/README.md) | **In progress** | [SDLC](DevOps-Lifecycle/SDLC.md) · [Agile](DevOps-Lifecycle/Agile.md) · [Scrum](DevOps-Lifecycle/Scrum.md) |
+| 05 | [DevOps Lifecycle](DevOps-Lifecycle/README.md) | Completed | [Scrum](DevOps-Lifecycle/Scrum.md) · [Jira](DevOps-Lifecycle/Jira.md) · [CI/CD](DevOps-Lifecycle/CI-CD.md) |
 
 [Lessons 1–41](Sessions.md) · [Lessons 42–79](Git/Course.md)
 

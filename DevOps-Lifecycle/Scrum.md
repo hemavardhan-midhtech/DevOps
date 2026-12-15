@@ -44,4 +44,4 @@ Backlog refinement is ongoing work. A team can refine items throughout the Sprin
 
 **Key distinction.** Acceptance criteria describe a specific story. The Definition of Done sets the common quality bar for an Increment. A completed Increment can be released before the Review.
 
-[Source · The Scrum Guide](https://scrumguides.org/scrum-guide.html) · [Next lesson · Jira setup](../Git/Course.md#devops-lifecycle)
+[Source · The Scrum Guide](https://scrumguides.org/scrum-guide.html) · [Next lesson · Jira setup](Jira.md)

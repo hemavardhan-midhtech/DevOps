@@ -7,7 +7,7 @@
 - Verified the [practice results](Git/Server-Health-Mini-Project.md). The warning starts at 90% in the practice copy. The original monitor remains at 80%.
 - Completed the [server monitoring lab](Projects/server-health/README.md) in Ubuntu on WSL. I found duplicate cron entries and traced the backup separately. The locked manual run passed all six checks.
 - Follow up by checking the locked schedule across two intervals.
-- Completed [Section 5 through Scrum](DevOps-Lifecycle/README.md), covering SDLC, Agile and Scrum (lessons 67–73). Jira setup is next.
+- Completed [Section 5 · DevOps Lifecycle](DevOps-Lifecycle/README.md), lessons 67–79. Covered SDLC, Agile, Scrum, Jira setup, DevOps responsibilities, continuous integration, continuous delivery and continuous deployment. AWS Cloud is next.
 
 ## 2026-12-14
 
