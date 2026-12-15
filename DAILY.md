@@ -6,7 +6,8 @@
 - Published the [Git mini-project](https://github.com/hemavardhan-midhtech/sre-monitoring-git). Both [PR #1](https://github.com/hemavardhan-midhtech/sre-monitoring-git/pull/1) and [PR #2](https://github.com/hemavardhan-midhtech/sre-monitoring-git/pull/2) merged. The second merge resolved a conflict between 85% and 90% with AI assistance.
 - Verified the [practice results](Git/Server-Health-Mini-Project.md). The warning starts at 90% in the practice copy. The original monitor remains at 80%.
 - Completed the [server monitoring lab](Projects/server-health/README.md) in Ubuntu on WSL. I found duplicate cron entries and traced the backup separately. The locked manual run passed all six checks.
-- Follow up by checking the locked schedule across two intervals. Next course section is DevOps Lifecycle.
+- Follow up by checking the locked schedule across two intervals.
+- Started [DevOps Lifecycle](Git/Course.md#devops-lifecycle), section 5.
 
 ## 2026-12-14
 

@@ -36,7 +36,7 @@ The first command limits history to one script. The second adds its latest patch
 
 ## DevOps lifecycle
 
-Lessons 67–79 are marked complete in Udemy. For the next review, use the monitor as the example. Assignments 14–18 and role play 10 remain open.
+**In progress** · Section 5 covers lessons 67–79. Use the server monitor as the example for the exercises below. Assignments 14–18 and role play 10 remain open.
 
 | Lessons | Review | Apply it to the lab |
 | --- | --- | --- |
