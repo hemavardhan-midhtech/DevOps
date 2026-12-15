@@ -2,7 +2,7 @@
 
 ## 2026-12-15
 
-- Finished the [Bash review](Sessions.md#bash) through lesson 41 and worked on [Git](Git/Course.md). Lesson 54 covers how to inspect the history of a change.
+- Completed [sections 1–3](Sessions.md) through lesson 41, covering Essentials, Linux and Bash, and worked on [Git](Git/Course.md). Lesson 54 covers how to inspect the history of a change.
 - Completed the [server monitoring lab](Projects/server-health/README.md) in Ubuntu on WSL. I found duplicate cron entries and traced the backup separately. The locked manual run passed all six checks.
 - Follow up by checking the locked schedule across two intervals. Continue Git practice, then review the DevOps lifecycle.
 

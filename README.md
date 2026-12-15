@@ -2,7 +2,7 @@
 
 I use this repository to track my [Udemy course](https://www.udemy.com/course/devops-for-beginners-docker-k8s-cloud-cicd-4-projects/), practice Git and document Linux troubleshooting.
 
-**December 15, 2026** · Finished my Bash review and tested a [six-check server monitor](Projects/server-health/README.md). I’m reviewing Git now. DevOps Lifecycle is next.
+**December 15, 2026** · Completed sections 1–3 (Essentials, Linux and Bash) and tested a [six-check server monitor](Projects/server-health/README.md). I’m reviewing Git now. DevOps Lifecycle is next.
 
 [Daily log](DAILY.md) · [Lessons 1–41](Sessions.md) · [Git and lifecycle, 42–79](Git/Course.md)
 
@@ -12,9 +12,9 @@ Udemy counts below are a snapshot from December 15. They include exercises and e
 
 | Section | Topic | Udemy items complete | Current review |
 | --- | --- | ---: | --- |
-| 1 | [Essentials, networking and tools](Sessions.md#essentials) | 13/15 | Covered |
-| 2 | [Linux for DevOps](Sessions.md#linux) | 19/27 | Covered |
-| 3 | [Bash for DevOps](Sessions.md#bash) | 12/14 | Finished |
+| 1 | [Essentials, networking and tools](Sessions.md#essentials) | 13/15 | ✅ Completed |
+| 2 | [Linux for DevOps](Sessions.md#linux) | 19/27 | ✅ Completed |
+| 3 | [Bash for DevOps](Sessions.md#bash) | 12/14 | ✅ Completed |
 | 4 | [Git and GitHub](Git/Course.md#git-and-github) | 26/36 | In progress |
 | 5 | [DevOps Lifecycle](Git/Course.md#devops-lifecycle) | 14/20 | Next |
 | 6 | [AWS Cloud](AWS/EC2.md) | 64/72 | — |
