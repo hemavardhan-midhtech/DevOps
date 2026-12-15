@@ -12,7 +12,7 @@ I use this repository to track my [Udemy course](https://www.udemy.com/course/de
 | --- | --- | --- |
 | 1 | [Essentials, networking and tools](Sessions.md#essentials) | ✅ Completed |
 | 2 | [Linux for DevOps](Sessions.md#linux) | ✅ Completed |
-| 3 | [Bash for DevOps](Sessions.md#bash) | ✅ Completed |
+| 3 | [Bash for DevOps](Bash/README.md) | ✅ Completed |
 | 4 | [Git and GitHub](Git/Course.md#git-and-github) | In progress |
 | 5 | [DevOps Lifecycle](Git/Course.md#devops-lifecycle) | Next |
 | 6 | AWS Cloud | Not started |
@@ -38,7 +38,17 @@ These include earlier notes saved before this course review.
 | Topic | Files |
 | --- | --- |
 | Linux | [Basics](Linux/Linux-Basics.md) · [Filesystem](Linux/File-System.md) · [Commands](Linux/Linux-Commands.md) · [Users](Linux/User-Management.md) · [Networking](Linux/Networking.md) · [Troubleshooting](Linux/Troubleshooting.md) |
+| Bash | [Topic index](Bash/README.md) · [Variables](Bash/Variables.md) · [Loops](Bash/Arrays-and-Loops.md) · [Reports](Bash/Reports.md) · [Conditions](Bash/Conditions.md) · [Functions](Bash/Functions.md) · [Cron](Bash/Cron-and-Troubleshooting.md) |
 | Git | [Basics](Git/Git-Basics.md) · [Commands](Git/Git-Commands.md) · [Branches](Git/Branching.md) · [Merge strategies](Git/Merge-Strategies.md) · [GitHub workflows](Git/GitHub-Workflows.md) |
 | AWS | [IAM](AWS/IAM.md) · [EC2](AWS/EC2.md) · [VPC](AWS/VPC.md) · [S3](AWS/S3.md) · [RDS](AWS/RDS.md) · [CloudWatch](AWS/Cloudwatch.md) · [Architecture](AWS/architecture-diagrams/Diagrams.md) |
+
+## How the skills connect
+
+1. [Linux for Bash](Linux/Linux-for-Bash.md) — turn a disk reading into a script.
+2. [Linux for SRE](Linux/Linux-for-SRE.md) — investigate an unavailable website.
+3. [Bash for SRE](Bash/Bash-for-SRE.md) — interpret the six monitoring checks.
+4. [Git for SRE](Git/Git-for-SRE.md) — trace an alert rule to a code change.
+
+## Study goals
 
 Earlier study goals include AWS Cloud Practitioner, Terraform Associate, CKA and CKAD. The [June snapshot](https://github.com/hemavardhan-midhtech/DevOps/blob/0515f23c6d10f53c6574506aa4ba1b16110d4626/README.md) preserves the original checklist and folder plan.
