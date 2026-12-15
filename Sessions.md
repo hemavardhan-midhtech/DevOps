@@ -6,6 +6,8 @@ These are practice prompts for the 36 videos in sections 1–3. Items 9, 12, 14,
 
 ## Essentials
 
+[Networking notes, diagram and lab](Essentials/docs/Networking-and-Tools.pdf)
+
 | Lesson | Practice |
 | --- | --- |
 | 1 | Check which tools and accounts the first project needs before creating cloud resources. |
@@ -20,6 +22,8 @@ These are practice prompts for the 36 videos in sections 1–3. Items 9, 12, 14,
 | 11 | For missing sensor data, compare the last event at the device, API and storage layer. |
 
 ## Linux
+
+[Linux notes, diagram and lab](Linux/docs/Linux-for-DevOps.pdf)
 
 | Lesson | Practice |
 | --- | --- |
@@ -41,6 +45,8 @@ These are practice prompts for the 36 videos in sections 1–3. Items 9, 12, 14,
 | 30 | Run `mkdir -p lab/logs && touch lab/logs/app.log` twice. Verify the second run creates no duplicate file. |
 
 ## Bash
+
+[Bash notes, diagram and lab](Bash/docs/Bash-Scripting.pdf)
 
 | Lesson | Practice |
 | --- | --- |

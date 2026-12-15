@@ -1,5 +1,7 @@
 # Bash for DevOps
 
+[Bash scripting study guide](docs/Bash-Scripting.pdf) · Notes, workflow and practice lab
+
 Start with a question from the Nginx lab. If a web page stops loading, how can I repeat the same checks on the right machine and keep a report?
 
 Open Ubuntu in WSL or a Linux terminal, change to the root of this repository and use Bash for the examples. Lesson 33 is a reading. The rows below cover the ten videos.

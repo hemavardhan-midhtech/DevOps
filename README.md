@@ -6,6 +6,8 @@ I use this repository to track my [Udemy course](https://www.udemy.com/course/de
 
 [Daily log](DAILY.md) · [Lessons 1–41](Sessions.md) · [Git and lifecycle, 42–79](Git/Course.md)
 
+[Completed topic guides](#completed-topics) · [12-week study plan](Resources/DevOps-Study-Guide.pdf) (includes future topics)
+
 ## Course map
 
 | Section | Topic | Current review |
@@ -23,6 +25,19 @@ I use this repository to track my [Udemy course](https://www.udemy.com/course/de
 | 11 | Docker | Not started |
 | 12 | Kubernetes | Not started |
 | 13 | Capstone project | Not started |
+
+## Completed topics
+
+| Study guide | What to demonstrate |
+| --- | --- |
+| [Networking and tools](Essentials/docs/Networking-and-Tools.pdf) · 4 pages | Trace a browser request and distinguish a DNS issue from an HTTP error. |
+| [Linux for DevOps](Linux/docs/Linux-for-DevOps.pdf) · 4 pages | Check the web host, service, permissions and logs. |
+| [Bash scripting](Bash/docs/Bash-Scripting.pdf) · 3 pages | Turn those checks into a script with a meaningful exit code. |
+| [SRE – The Big Picture](SRE/docs/SRE-The-Big-Picture-Notes.pdf) · 10 pages | Explain the impact on users and how to prevent a repeat incident. |
+
+The first three PDFs come from the *DevOps & SRE Handbook*, pages 3–13. The SRE notes cover a separate course.
+
+**For a short demo**, start with the Bash workflow on page 2, run `bash Projects/server-health/test.sh` from the repository root and explain the warning and failure cases using the [monitoring lab](Projects/server-health/README.md).
 
 ## Practice projects
 
