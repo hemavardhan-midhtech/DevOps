@@ -9,7 +9,7 @@
 ## 2026-12-14
 
 - Reviewed DevOps fundamentals, Linux and shell scripting. The [lesson index](Sessions.md) connects the topics to practical commands. [View the topic guides](README.md#completed-topics).
-- Completed the separate course [SRE – The Big Picture](SRE/docs/SRE-The-Big-Picture-Notes.pdf).
+- Completed the separate course [SRE – The Big Picture](SRE/docs/README.md). [Revision PDF](SRE/docs/SRE-The-Big-Picture-Notes.pdf)
 
 ## How I record each study day
 
