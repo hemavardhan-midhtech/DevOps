@@ -2,6 +2,12 @@
 
 I built this lab on Ubuntu under WSL. One Bash script checks root disk usage, memory, a process, HTTP status and application errors, then backs up a sample configuration. This version reconstructs the lab from my project notes and adds isolated tests.
 
+## Project documentation
+
+[Project report (PDF)](docs/Automated_Server_Health_Monitoring_System.pdf) · [Editable report (Word)](docs/Automated_Server_Health_Monitoring_System.docx)
+
+The 11-page report covers the original Ubuntu/WSL setup, six checks, duplicate cron entries, backup troubleshooting and final manual run. Terminal excerpts replace screenshots to keep machine identifiers private. Use the scripts in this folder for the latest implementation and offline tests.
+
 ## Try it
 
 Use Linux with Bash, GNU coreutils, procps, grep, awk, curl and util-linux. From this folder, run `bash test.sh` for an offline test. It simulates system readings and HTTP responses in a temporary directory. It checks the backup contents and tests healthy, warning and failed runs.

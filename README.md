@@ -27,7 +27,7 @@ I use this repository to track my [Udemy course](https://www.udemy.com/course/de
 ## Practice projects
 
 - [Bash health report](Bash/server_health.sh) checks a Linux web server and writes a private report.
-- [Automated server health monitoring](Projects/server-health/README.md) adds log analysis, backups, scheduling and failure tests.
+- [Automated server health monitoring](Projects/server-health/README.md) adds log analysis, backups, scheduling and failure tests. [Project report (PDF)](Projects/server-health/docs/Automated_Server_Health_Monitoring_System.pdf) · [Editable report (Word)](Projects/server-health/docs/Automated_Server_Health_Monitoring_System.docx)
 
 The course projects are Book Review App, The Epic Book, My React App and Personal Portfolio Template. I’ll link each project when its work is available here.
 
