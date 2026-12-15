@@ -2,7 +2,7 @@
 
 I use this repository to track my [Udemy course](https://www.udemy.com/course/devops-for-beginners-docker-k8s-cloud-cicd-4-projects/), practice Git and document Linux troubleshooting.
 
-**December 15, 2026** · Completed Essentials, Linux, Bash and Git lessons. Both pull requests in the [Git mini-project](https://github.com/hemavardhan-midhtech/sre-monitoring-git) are merged. DevOps Lifecycle is in progress.
+**December 15, 2026** · Completed Essentials, Linux, Bash and Git lessons. Both pull requests in the [Git mini-project](https://github.com/hemavardhan-midhtech/sre-monitoring-git) are merged. Completed SDLC, Agile and Scrum. Jira is next.
 
 [Daily log](DAILY.md) · [Lessons 1–41](Sessions.md) · [Git and lifecycle, 42–79](Git/Course.md)
 
@@ -16,7 +16,7 @@ I use this repository to track my [Udemy course](https://www.udemy.com/course/de
 | 2 | [Linux for DevOps](Sessions.md#linux) | ✅ Completed |
 | 3 | [Bash for DevOps](Bash/README.md) | ✅ Completed |
 | 4 | [Git and GitHub](Git/Course.md#git-and-github) | ✅ Lessons completed |
-| 5 | [DevOps Lifecycle](Git/Course.md#devops-lifecycle) | In progress |
+| 5 | [DevOps Lifecycle](DevOps-Lifecycle/README.md) | Through Scrum · Jira next |
 | 6 | AWS Cloud | Not started |
 | 7 | Azure Cloud | Not started |
 | 8 | Terraform and infrastructure as code | Not started |
@@ -25,6 +25,12 @@ I use this repository to track my [Udemy course](https://www.udemy.com/course/de
 | 11 | Docker | Not started |
 | 12 | Kubernetes | Not started |
 | 13 | Capstone project | Not started |
+
+### Section 5 study notes
+
+[SDLC](DevOps-Lifecycle/SDLC.md) · [Agile](DevOps-Lifecycle/Agile.md) · [Scrum](DevOps-Lifecycle/Scrum.md)
+
+![Example Scrum Sprint for the server monitor](DevOps-Lifecycle/images/Scrum.svg)
 
 ## Completed topics
 
