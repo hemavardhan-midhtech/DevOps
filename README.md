@@ -8,23 +8,21 @@ I use this repository to track my [Udemy course](https://www.udemy.com/course/de
 
 ## Course map
 
-Udemy counts below are a snapshot from December 15. They include exercises and earlier activity. The review column follows my current study plan. A dash means I haven’t logged a new review yet.
-
-| Section | Topic | Udemy items complete | Current review |
-| --- | --- | ---: | --- |
-| 1 | [Essentials, networking and tools](Sessions.md#essentials) | 13/15 | ✅ Completed |
-| 2 | [Linux for DevOps](Sessions.md#linux) | 19/27 | ✅ Completed |
-| 3 | [Bash for DevOps](Sessions.md#bash) | 12/14 | ✅ Completed |
-| 4 | [Git and GitHub](Git/Course.md#git-and-github) | 26/36 | In progress |
-| 5 | [DevOps Lifecycle](Git/Course.md#devops-lifecycle) | 14/20 | Next |
-| 6 | [AWS Cloud](AWS/EC2.md) | 64/72 | — |
-| 7 | Azure Cloud | 12/19 | — |
-| 8 | Terraform and infrastructure as code | 22/29 | — |
-| 9 | Ansible configuration management | 11/26 | — |
-| 10 | CI/CD with Azure DevOps | 7/14 | — |
-| 11 | Docker | 23/32 | — |
-| 12 | Kubernetes | 25/36 | — |
-| 13 | Capstone project | 1/2 | — |
+| Section | Topic | Current review |
+| --- | --- | --- |
+| 1 | [Essentials, networking and tools](Sessions.md#essentials) | ✅ Completed |
+| 2 | [Linux for DevOps](Sessions.md#linux) | ✅ Completed |
+| 3 | [Bash for DevOps](Sessions.md#bash) | ✅ Completed |
+| 4 | [Git and GitHub](Git/Course.md#git-and-github) | In progress |
+| 5 | [DevOps Lifecycle](Git/Course.md#devops-lifecycle) | Next |
+| 6 | AWS Cloud | Not started |
+| 7 | Azure Cloud | Not started |
+| 8 | Terraform and infrastructure as code | Not started |
+| 9 | Ansible configuration management | Not started |
+| 10 | CI/CD with Azure DevOps | Not started |
+| 11 | Docker | Not started |
+| 12 | Kubernetes | Not started |
+| 13 | Capstone project | Not started |
 
 ## Practice projects
 
@@ -34,6 +32,8 @@ Udemy counts below are a snapshot from December 15. They include exercises and e
 The course projects are Book Review App, The Epic Book, My React App and Personal Portfolio Template. I’ll link each project when its work is available here.
 
 ## Reference notes
+
+These include earlier notes saved before this course review.
 
 | Topic | Files |
 | --- | --- |
