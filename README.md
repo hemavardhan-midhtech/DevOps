@@ -1,258 +1,44 @@
-# 🚀 DevOps Learning Journey
+# DevOps learning journal
 
-## About
-This repository contains my hands-on learning, notes, assignments, labs, and projects completed while studying DevOps technologies.
+I use this repository to track my [Udemy course](https://www.udemy.com/course/devops-for-beginners-docker-k8s-cloud-cicd-4-projects/), practice Git and document Linux troubleshooting.
 
-## Course
-DevOps Micro-Internship: Docker, Kubernetes, Cloud & CI/CD
+**December 15, 2026** · Finished my Bash review and tested a [six-check server monitor](Projects/server-health/README.md). I’m reviewing Git now. DevOps Lifecycle is next.
 
-Started: June 2026
+[Daily log](DAILY.md) · [Lessons 1–41](Sessions.md) · [Git and lifecycle, 42–79](Git/Course.md)
 
----
+## Course map
 
-## Learning Progress
+Udemy counts below are a snapshot from December 15. They include exercises and earlier activity. The review column follows my current study plan. A dash means I haven’t logged a new review yet.
 
-| Technology | Status | Progress |
-|------------|----------|----------|
-| Linux | 🟨 | 100% |
-| Git & GitHub | 🟨 | 100% |
-| AWS | 🟨 | 85% |
-| Azure | 🟨 | 90% |
-| Terraform | 🟨 | 75% |
-| Ansible | 🟨 | 0% |
-| Docker | 🟨 | 0% |
-| Kubernetes | 🟨 | 0% |
-| Jenkins | 🟨 | 0% |
-| CI/CD | 🟨 | 0% |
-| DevOps Lifecycle | 🟨 | 0% |
+| Section | Topic | Udemy items complete | Current review |
+| --- | --- | ---: | --- |
+| 1 | [Essentials, networking and tools](Sessions.md#essentials) | 13/15 | Covered |
+| 2 | [Linux for DevOps](Sessions.md#linux) | 19/27 | Covered |
+| 3 | [Bash for DevOps](Sessions.md#bash) | 12/14 | Finished |
+| 4 | [Git and GitHub](Git/Course.md#git-and-github) | 26/36 | In progress |
+| 5 | [DevOps Lifecycle](Git/Course.md#devops-lifecycle) | 14/20 | Next |
+| 6 | [AWS Cloud](AWS/EC2.md) | 64/72 | — |
+| 7 | Azure Cloud | 12/19 | — |
+| 8 | Terraform and infrastructure as code | 22/29 | — |
+| 9 | Ansible configuration management | 11/26 | — |
+| 10 | CI/CD with Azure DevOps | 7/14 | — |
+| 11 | Docker | 23/32 | — |
+| 12 | Kubernetes | 25/36 | — |
+| 13 | Capstone project | 1/2 | — |
 
----
+## Practice projects
 
-## Skills Checklist
+- [Bash health report](Bash/server_health.sh) checks a Linux web server and writes a private report.
+- [Automated server health monitoring](Projects/server-health/README.md) adds log analysis, backups, scheduling and failure tests.
 
-### Linux
-- [x] File Management
-- [x] User Management
-- [x] Permissions
-- [x] Shell Scripting
-- [x] Process Management
+The course projects are Book Review App, The Epic Book, My React App and Personal Portfolio Template. I’ll link each project when its work is available here.
 
-### Git & GitHub
-- [x] Clone
-- [x] Commit
-- [x] Branching
-- [x] Merge
-- [x] Pull Requests
+## Reference notes
 
-### Docker
-- [ ] Images
-- [ ] Containers
-- [ ] Dockerfile
-- [ ] Docker Compose
-- [ ] Networking
+| Topic | Files |
+| --- | --- |
+| Linux | [Basics](Linux/Linux-Basics.md) · [Filesystem](Linux/File-System.md) · [Commands](Linux/Linux-Commands.md) · [Users](Linux/User-Management.md) · [Networking](Linux/Networking.md) · [Troubleshooting](Linux/Troubleshooting.md) |
+| Git | [Basics](Git/Git-Basics.md) · [Commands](Git/Git-Commands.md) · [Branches](Git/Branching.md) · [Merge strategies](Git/Merge-Strategies.md) · [GitHub workflows](Git/GitHub-Workflows.md) |
+| AWS | [IAM](AWS/IAM.md) · [EC2](AWS/EC2.md) · [VPC](AWS/VPC.md) · [S3](AWS/S3.md) · [RDS](AWS/RDS.md) · [CloudWatch](AWS/Cloudwatch.md) · [Architecture](AWS/architecture-diagrams/Diagrams.md) |
 
-### Kubernetes
-- [ ] Pods
-- [ ] Deployments
-- [ ] Services
-- [ ] ConfigMaps
-- [ ] Secrets
-- [ ] Ingress
-
-### Terraform
-- [x] Providers
-- [x] Resources
-- [ ] Variables
-- [ ] State Management
-- [ ] AWS Infrastructure
-
-### CI/CD
-- [ ] Jenkins Pipeline
-- [ ] GitHub Actions
-- [ ] Automated Deployment
-
----
-
-## Projects
-
-| Project | Status | Repository |
-|----------|----------|----------|
-| Project 1 | ⬜ | Coming Soon |
-| Project 2 | ⬜ | Coming Soon |
-| Project 3 | ⬜ | Coming Soon |
-| Project 4 | ⬜ | Coming Soon |
-
----
-
-## Daily Progress Log
-
-### Day 01
-Date:
-Topics Covered:
-Commands Learned:
-Notes:
-
-### Day 02
-Date:
-Topics Covered:
-Commands Learned:
-Notes:
-
-### Day 03
-Date:
-Topics Covered:
-Commands Learned:
-Notes:
-
----
-
-## Certifications Goal
-
-- [ ] AWS Cloud Practitioner
-- [ ] Terraform Associate
-- [ ] CKA
-- [ ] CKAD
-
----
-
-## Connect With Me
-
-LinkedIn:
-GitHub:
-Portfolio:
-
-DevOps-Learning-Journey/
-│
-├── README.md
-│
-├── 01-Linux/
-│   ├── Notes/
-│   │   ├── Linux-Basics.md
-│   │   ├── File-System.md
-│   │   ├── User-Management.md
-│   │   ├── Networking.md
-│   │   └── Troubleshooting.md
-│   │
-│   └── Commands/
-│       └── Linux-Commands.md
-│  
-├── 02-Git-GitHub/
-│   ├── Notes/
-│   │   ├── Git-Basics.md
-│   │   ├── Branching.md
-│   │   ├── Merge-Strategies.md
-│   │   └── GitHub-Workflows.md
-│   │
-│   ├── Commands/
-│   │   └── Git-Commands.md
-│   │
-│   └── Labs/
-│       ├── Branching-Lab.md
-│       ├── Merge-Conflict-Lab.md
-│       └── Pull-Request-Lab.md
-│
-├── 03-AWS/
-│   ├── Notes/
-│   │   ├── IAM.md
-│   │   ├── EC2.md
-│   │   ├── VPC.md
-│   │   ├── S3.md
-│   │   ├── RDS.md
-│   │   └── CloudWatch.md
-│   │
-│   ├── Architecture-Diagrams/
-│   └── Labs/
-│
-├── 04-Azure/
-│   ├── Notes/
-│   ├── Labs/
-│   └── Architecture-Diagrams/
-│
-├── 05-Terraform/
-│   ├── Notes/
-│   ├── Examples/
-│   │   ├── AWS-EC2/
-│   │   ├── AWS-VPC/
-│   │   └── Azure-VM/
-│   │
-│   └── Modules/
-│
-├── 06-Ansible/
-│   ├── Notes/
-│   ├── Playbooks/
-│   ├── Roles/
-│   └── Inventory/
-│
-├── 07-Docker/
-│   ├── Notes/
-│   ├── Dockerfiles/
-│   ├── Docker-Compose/
-│   └── Labs/
-│
-├── 08-Kubernetes/
-│   ├── Notes/
-│   ├── YAML/
-│   │   ├── Pods/
-│   │   ├── Deployments/
-│   │   ├── Services/
-│   │   ├── ConfigMaps/
-│   │   └── Ingress/
-│   │
-│   └── Labs/
-│
-├── 09-Jenkins/
-│   ├── Notes/
-│   ├── Jenkinsfiles/
-│   └── Pipelines/
-│
-├── 10-Monitoring/
-│   ├── Prometheus/
-│   ├── Grafana/
-│   ├── ELK/
-│   └── Notes/
-│
-├── Projects/
-│   │
-│   ├── Project-01-Static-Website-Deployment/
-│   │   ├── README.md
-│   │   ├── Architecture.png
-│   │   ├── Terraform/
-│   │   ├── Ansible/
-│   │   └── Screenshots/
-│   │
-│   ├── Project-02-Dockerized-WebApp/
-│   │   ├── README.md
-│   │   ├── Docker/
-│   │   └── Screenshots/
-│   │
-│   ├── Project-03-CI-CD-Pipeline/
-│   │   ├── README.md
-│   │   ├── Jenkinsfile
-│   │   └── Screenshots/
-│   │
-│   └── Project-04-Kubernetes-Deployment/
-│       ├── README.md
-│       ├── YAML/
-│       ├── Monitoring/
-│       └── Screenshots/
-│
-├── CheatSheets/
-│   ├── Linux-CheatSheet.md
-│   ├── Git-CheatSheet.md
-│   ├── Docker-CheatSheet.md
-│   ├── Kubernetes-CheatSheet.md
-│   └── AWS-CheatSheet.md
-│
-├── Interview-Prep/
-│   ├── Linux-QA.md
-│   ├── AWS-QA.md
-│   ├── Docker-QA.md
-│   ├── Kubernetes-QA.md
-│   ├── Terraform-QA.md
-│   └── DevOps-Scenario-Based-QA.md
-│
-└── Resources/
-    ├── Books.md
-    ├── Blogs.md
-    ├── Documentation-Links.md
-    └── Certification-Roadmap.md
+Earlier study goals include AWS Cloud Practitioner, Terraform Associate, CKA and CKAD. The [June snapshot](https://github.com/hemavardhan-midhtech/DevOps/blob/0515f23c6d10f53c6574506aa4ba1b16110d4626/README.md) preserves the original checklist and folder plan.
