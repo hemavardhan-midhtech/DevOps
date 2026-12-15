@@ -18,6 +18,21 @@
 | [06 · Adopting SRE](06-Adopting-SRE.md) | 30–33 | Plan a pilot, choose a team structure and explain how to evaluate adoption. |
 | [07 · Review and next steps](07-Review-and-next-steps.md) | 34–36 | Explain the course in one scenario and identify different next steps for managers and engineers. |
 
+## Practice guides
+
+These independent exercises supplement the seven course sections.
+
+| Guide | Practice goal |
+| --- | --- |
+| [Interview questions](SRE-Interview-Questions.md) | Rehearse 21 questions across all seven sections. |
+| [SLI, SLO and SLA calculations](SLI-SLO-SLA-Calculations.md) | Work out error budgets, downtime and burn rate. |
+| [Incident scenarios](SRE-Real-World-Scenarios.md) | Investigate six simulated service problems. |
+| [Lab postmortem](Incident-Postmortem.md) | Separate evidence from hypotheses in the WSL project. |
+| [Tools and responsibilities](SRE-Tools-and-Responsibilities.md) | Choose a tool and explain the limits of its output. |
+| [SRE and DevOps](SRE-vs-DevOps.md) | Explain how teams collaborate on a release. |
+
+**Hands-on connection** · [Test the disk warning with Git](../../Git/Server-Health-Mini-Project.md).
+
 ## Revision routes
 
 - **Explain reliability to a manager.** Use the numerical example in section 2. Explain how a team can meet a customer agreement while missing its internal goal.

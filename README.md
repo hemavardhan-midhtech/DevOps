@@ -2,7 +2,7 @@
 
 I use this repository to track my [Udemy course](https://www.udemy.com/course/devops-for-beginners-docker-k8s-cloud-cicd-4-projects/), practice Git and document Linux troubleshooting.
 
-**December 15, 2026** · Completed sections 1–3 (Essentials, Linux and Bash) and tested a [six-check server monitor](Projects/server-health/README.md). I’m reviewing Git now. DevOps Lifecycle is next.
+**December 15, 2026** · Completed sections 1–3 (Essentials, Linux and Bash) and tested a [six-check server monitor](Projects/server-health/README.md). I’ve started the [Git mini-project](Git/Server-Health-Mini-Project.md). DevOps Lifecycle is next.
 
 [Daily log](DAILY.md) · [Lessons 1–41](Sessions.md) · [Git and lifecycle, 42–79](Git/Course.md)
 
@@ -44,7 +44,11 @@ These three PDFs come from the *DevOps & SRE Handbook*, pages 3–13.
 
 The guides cover reliability targets, release decisions, incident response, the SRE role and team adoption. Each section ends with a practice question and an answer.
 
+[Six SRE practice guides](SRE/docs/README.md#practice-guides) cover interview questions, calculations, incidents, tools and DevOps collaboration.
+
 ## Practice projects
+
+- [Git mini-project](Git/Server-Health-Mini-Project.md) · In progress · Test the 80% warning rule and practice a pull request.
 
 - [Bash health report](Bash/server_health.sh) checks a Linux web server and writes a private report.
 - [Automated server health monitoring](Projects/server-health/README.md) adds log analysis, backups, scheduling and failure tests. [Project report (PDF)](Projects/server-health/docs/Automated_Server_Health_Monitoring_System.pdf) · [Editable report (Word)](Projects/server-health/docs/Automated_Server_Health_Monitoring_System.docx)

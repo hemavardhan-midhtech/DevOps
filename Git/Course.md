@@ -16,6 +16,10 @@ Lessons 42–66 are marked complete in the player. The current review includes h
 | 62–65 | Link a remote, synchronize branches, push and clone. | Check `git remote -v` and `git branch -vv`. |
 | 66 | Open a pull request for a practice change. | Check the base branch, files changed and test results. |
 
+### Current mini-project
+
+[Practice the Git workflow on the server monitor](Server-Health-Mini-Project.md). Add a boundary test in a feature branch, review a pull request and rehearse a conflict, tag and revert in a disposable repository.
+
 ### Lesson 54 exercise
 
 Run these read-only commands from this repository. Identify the commit that introduced the monitor and inspect its changes.
