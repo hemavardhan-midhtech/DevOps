@@ -1,6 +1,28 @@
-# Git mini-project · Test the disk warning boundary
+# Git mini-project · Disk warning thresholds
 
-**In progress** · [Git lessons 42–66](Course.md) · [Monitor](../Projects/server-health/README.md) · [SRE scenario 3](../SRE/docs/SRE-Real-World-Scenarios.md)
+**Both GitHub pull requests merged** · [Git lessons 42–66](Course.md) · [Monitor](../Projects/server-health/README.md) · [SRE scenario 3](../SRE/docs/SRE-Real-World-Scenarios.md)
+
+## Published workflow · December 15, 2026
+
+The [Git practice repository](https://github.com/hemavardhan-midhtech/sre-monitoring-git) contains a separate copy of the monitor. Two feature branches edited the same threshold line.
+
+1. [PR #1](https://github.com/hemavardhan-midhtech/sre-monitoring-git/pull/1) changed the threshold from 80% to 85%.
+2. [PR #2](https://github.com/hemavardhan-midhtech/sre-monitoring-git/pull/2) proposed 90%. The [AI-assisted conflict resolution](https://github.com/hemavardhan-midhtech/sre-monitoring-git/commit/5d15313eaa330b6b4ebbc32a4c7872f82e6ad0c5) kept 90% and preserved the inclusive comparison.
+3. The [merged script](https://github.com/hemavardhan-midhtech/sre-monitoring-git/blob/06b88f559694a3d86f96b9c670b09f2594490cf8/scripts/disk_check.sh) passed a Bash syntax check and isolated tests with simulated disk readings.
+
+| Simulated disk usage | Result | Exit code |
+| --- | --- | --- |
+| 85% and 89% | Healthy | 0 |
+| 90% and 91% | Warning | 1 |
+| Missing reading | Measurement error | 2 |
+
+**Learning point.** The conflict concerned the threshold value. The comparison still includes the threshold itself. Testing just below and exactly at 90% confirms that distinction.
+
+The separate local Git lab covered release tags and a revert. Repeating those steps on GitHub remains optional practice.
+
+## Optional exercise · Original 80% monitor
+
+The following steps apply to this DevOps repository, where the original threshold remains 80%. The checklist below tracks this additional exercise.
 
 Your task is to add a test for an existing rule. The six-check monitor warns at **80% or more**. Its current test uses 42%, so a change from `-ge` to `-gt` could slip through unnoticed. Keep the monitor unchanged.
 

@@ -2,10 +2,11 @@
 
 ## 2026-12-15
 
-- Started the [Git mini-project](Git/Server-Health-Mini-Project.md). First goal: verify the monitor’s disk warning boundary on a feature branch.
-- Completed [sections 1–3](Sessions.md) through lesson 41, covering Essentials, Linux and Bash, and worked on [Git](Git/Course.md). Lesson 54 covers how to inspect the history of a change.
+- Completed [Git and GitHub lessons 42–66](Git/Course.md) after Essentials, Linux and Bash.
+- Published the [Git mini-project](https://github.com/hemavardhan-midhtech/sre-monitoring-git). Both [PR #1](https://github.com/hemavardhan-midhtech/sre-monitoring-git/pull/1) and [PR #2](https://github.com/hemavardhan-midhtech/sre-monitoring-git/pull/2) merged. The second merge resolved a conflict between 85% and 90% with AI assistance.
+- Verified the [practice results](Git/Server-Health-Mini-Project.md). The warning starts at 90% in the practice copy. The original monitor remains at 80%.
 - Completed the [server monitoring lab](Projects/server-health/README.md) in Ubuntu on WSL. I found duplicate cron entries and traced the backup separately. The locked manual run passed all six checks.
-- Follow up by checking the locked schedule across two intervals. Continue Git practice, then review the DevOps lifecycle.
+- Follow up by checking the locked schedule across two intervals. Next course section is DevOps Lifecycle.
 
 ## 2026-12-14
 

@@ -2,7 +2,7 @@
 
 I use this repository to track my [Udemy course](https://www.udemy.com/course/devops-for-beginners-docker-k8s-cloud-cicd-4-projects/), practice Git and document Linux troubleshooting.
 
-**December 15, 2026** · Completed sections 1–3 (Essentials, Linux and Bash) and tested a [six-check server monitor](Projects/server-health/README.md). I’ve started the [Git mini-project](Git/Server-Health-Mini-Project.md). DevOps Lifecycle is next.
+**December 15, 2026** · Completed Essentials, Linux, Bash and Git lessons. Both pull requests in the [Git mini-project](https://github.com/hemavardhan-midhtech/sre-monitoring-git) are merged. DevOps Lifecycle is next.
 
 [Daily log](DAILY.md) · [Lessons 1–41](Sessions.md) · [Git and lifecycle, 42–79](Git/Course.md)
 
@@ -15,7 +15,7 @@ I use this repository to track my [Udemy course](https://www.udemy.com/course/de
 | 1 | [Essentials, networking and tools](Sessions.md#essentials) | ✅ Completed |
 | 2 | [Linux for DevOps](Sessions.md#linux) | ✅ Completed |
 | 3 | [Bash for DevOps](Bash/README.md) | ✅ Completed |
-| 4 | [Git and GitHub](Git/Course.md#git-and-github) | In progress |
+| 4 | [Git and GitHub](Git/Course.md#git-and-github) | ✅ Lessons completed |
 | 5 | [DevOps Lifecycle](Git/Course.md#devops-lifecycle) | Next |
 | 6 | AWS Cloud | Not started |
 | 7 | Azure Cloud | Not started |
@@ -48,7 +48,7 @@ The guides cover reliability targets, release decisions, incident response, the 
 
 ## Practice projects
 
-- [Git mini-project](Git/Server-Health-Mini-Project.md) · In progress · Test the 80% warning rule and practice a pull request.
+- [Git mini-project](Git/Server-Health-Mini-Project.md) · [PR #1](https://github.com/hemavardhan-midhtech/sre-monitoring-git/pull/1) and [PR #2](https://github.com/hemavardhan-midhtech/sre-monitoring-git/pull/2) merged. The practice repository now warns at 90% disk usage.
 
 - [Bash health report](Bash/server_health.sh) checks a Linux web server and writes a private report.
 - [Automated server health monitoring](Projects/server-health/README.md) adds log analysis, backups, scheduling and failure tests. [Project report (PDF)](Projects/server-health/docs/Automated_Server_Health_Monitoring_System.pdf) · [Editable report (Word)](Projects/server-health/docs/Automated_Server_Health_Monitoring_System.docx)
