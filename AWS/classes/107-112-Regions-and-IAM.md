@@ -35,22 +35,7 @@ Classes 107–112 · Completed December 16, 2026 · AWS in progress · [Course i
 
 **How to choose a Region** — Check data residency requirements, distance to users, service availability and costs. Check the recovery plan separately. Two AZs can reduce exposure to a zone outage. A regional outage requires a separate recovery strategy.
 
-```mermaid
-flowchart TD
-    U["Readers"] --> LB["Regional load balancer"]
-    subgraph V["One VPC in the Mumbai Region"]
-        subgraph A["Zone A"]
-            AppA["App in subnet A"]
-        end
-        subgraph B["Zone B"]
-            AppB["App in subnet B"]
-        end
-    end
-    LB --> AppA
-    LB --> AppB
-    AppA --> Data["Shared database endpoint"]
-    AppB --> Data
-```
+![A load balancer routes traffic to EC2 applications in separate Mumbai Availability Zones. Both use a shared database endpoint.](../architecture-diagrams/mumbai-availability-zones.svg)
 
 **Example** — Each app instance can handle 60 requests per second. At 90 requests per second, losing either zone leaves a shortfall of 30. Also check whether the shared database can fail over. The drawing alone gives no guarantee about database availability.
 

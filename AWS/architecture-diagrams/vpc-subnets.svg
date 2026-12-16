@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="608" viewBox="0 0 840 608" role="img">
+<title>Web and administrative routes through a VPC</title>
+<rect x="1" y="1" width="838" height="606" rx="16" fill="#f6f9fd" stroke="#c4d4e5" stroke-width="1.5"/>
+<rect x="106.5" y="18" width="235" height="46" rx="12" fill="#163151" stroke="#163151" stroke-width="1.5"/>
+<text x="224" y="47" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">Website visitor</text>
+<rect x="498.5" y="18" width="235" height="46" rx="12" fill="#673885" stroke="#673885" stroke-width="1.5"/>
+<text x="616" y="47" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">Administrator</text>
+<rect x="26" y="109" width="788" height="475" rx="12" fill="#eaf2fc" stroke="#a0bfdf" stroke-width="1.5"/>
+<text x="104" y="149" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="19" font-weight="bold" fill="#163151">VPC</text>
+<rect x="277" y="124" width="286" height="46" rx="12" fill="#163151" stroke="#163151" stroke-width="1.5"/>
+<text x="420" y="153" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">Internet gateway</text>
+<path d="M224 64V83H333V123" fill="none" stroke="#225e91" stroke-width="2.5"/><path fill="#225e91" d="M327 114h12l-6 10z"/>
+<text x="224" y="103" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="15" font-weight="bold" fill="#225e91">HTTPS</text>
+<path d="M616 64V83H507V123" fill="none" stroke="#754099" stroke-width="2.5" stroke-dasharray="6 5"/><path fill="#754099" d="M501 114h12l-6 10z"/>
+<text x="616" y="103" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="15" font-weight="bold" fill="#673885">SSH</text>
+<rect x="48" y="206" width="744" height="94" rx="12" fill="#ffffff" stroke="#b4cbe0" stroke-width="1.5"/>
+<text x="420" y="229" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="16" font-weight="bold" fill="#375772">Public subnets</text>
+<rect x="48" y="341" width="744" height="94" rx="12" fill="#ffffff" stroke="#b4cbe0" stroke-width="1.5"/>
+<text x="420" y="364" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="16" font-weight="bold" fill="#375772">Private application subnets</text>
+<rect x="48" y="476" width="744" height="94" rx="12" fill="#ffffff" stroke="#b4cbe0" stroke-width="1.5"/>
+<text x="420" y="499" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="16" font-weight="bold" fill="#375772">Private database subnets</text>
+<rect x="70.5" y="240" width="307" height="46" rx="12" fill="#1b568e" stroke="#1b568e" stroke-width="1.5"/>
+<text x="224" y="269" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">Application Load Balancer</text>
+<rect x="462.5" y="240" width="307" height="46" rx="12" fill="#673885" stroke="#673885" stroke-width="1.5"/>
+<text x="616" y="269" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">Optional bastion host</text>
+<rect x="247" y="375" width="346" height="46" rx="12" fill="#116963" stroke="#116963" stroke-width="1.5"/>
+<text x="420" y="404" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">EC2 application instances</text>
+<rect x="247" y="510" width="346" height="46" rx="12" fill="#163151" stroke="#163151" stroke-width="1.5"/>
+<text x="420" y="539" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">Amazon RDS for MySQL</text>
+<path d="M333 170V187H224V239" fill="none" stroke="#225e91" stroke-width="2.5"/><path fill="#225e91" d="M218 230h12l-6 10z"/>
+<path d="M224 286V319H276V374" fill="none" stroke="#225e91" stroke-width="2.5"/><path fill="#225e91" d="M270 365h12l-6 10z"/>
+<text x="158" y="322" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="15" font-weight="bold" fill="#225e91">Web traffic</text>
+<path d="M507 170V187H616V239" fill="none" stroke="#754099" stroke-width="2.5" stroke-dasharray="6 5"/><path fill="#754099" d="M610 230h12l-6 10z"/>
+<path d="M616 286V319H564V374" fill="none" stroke="#754099" stroke-width="2.5" stroke-dasharray="6 5"/><path fill="#754099" d="M558 365h12l-6 10z"/>
+<text x="658" y="322" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="15" font-weight="bold" fill="#673885">SSH</text>
+<path d="M420 421V475" fill="none" stroke="#225e91" stroke-width="2.5"/><path fill="#225e91" d="M414 466h12l-6 10z"/>
+<text x="490" y="458" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="15" font-weight="bold" fill="#225e91">SQL queries</text>
+</svg>

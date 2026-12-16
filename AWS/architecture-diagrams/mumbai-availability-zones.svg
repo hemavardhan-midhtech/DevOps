@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="540" viewBox="0 0 840 540" role="img">
+<title>Two Availability Zones in Mumbai</title>
+<rect x="1" y="1" width="838" height="538" rx="16" fill="#f6f9fd" stroke="#c4d4e5" stroke-width="1.5"/>
+<rect x="324" y="18" width="192" height="46" rx="12" fill="#163151" stroke="#163151" stroke-width="1.5"/>
+<text x="420" y="47" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">Readers</text>
+<rect x="26" y="91" width="788" height="426" rx="12" fill="#eaf2fc" stroke="#a0bfdf" stroke-width="1.5"/>
+<text x="420" y="123" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="20" font-weight="bold" fill="#163151">Mumbai Region   /   One VPC</text>
+<rect x="265" y="143" width="310" height="46" rx="12" fill="#1b568e" stroke="#1b568e" stroke-width="1.5"/>
+<text x="420" y="172" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">Application Load Balancer</text>
+<path d="M420 64V90" fill="none" stroke="#225e91" stroke-width="2.5"/><path fill="#225e91" d="M414 81h12l-6 10z"/>
+<rect x="48" y="235" width="352" height="145" rx="12" fill="#ffffff" stroke="#8accc6" stroke-width="1.5"/>
+<text x="224" y="266" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="19" font-weight="bold" fill="#10665f">Availability Zone A</text>
+<rect x="92" y="290" width="264" height="46" rx="12" fill="#116963" stroke="#116963" stroke-width="1.5"/>
+<text x="224" y="319" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">EC2 application</text>
+<text x="224" y="363" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="16" font-weight="normal" fill="#38536b">Private subnet A</text>
+<path d="M420 189V211H224V234" fill="none" stroke="#225e91" stroke-width="2.5"/><path fill="#225e91" d="M218 225h12l-6 10z"/>
+<path d="M224 380V408H420" fill="none" stroke="#225e91" stroke-width="2.5"/>
+<rect x="440" y="235" width="352" height="145" rx="12" fill="#ffffff" stroke="#8accc6" stroke-width="1.5"/>
+<text x="616" y="266" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="19" font-weight="bold" fill="#10665f">Availability Zone B</text>
+<rect x="484" y="290" width="264" height="46" rx="12" fill="#116963" stroke="#116963" stroke-width="1.5"/>
+<text x="616" y="319" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">EC2 application</text>
+<text x="616" y="363" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="16" font-weight="normal" fill="#38536b">Private subnet B</text>
+<path d="M420 189V211H616V234" fill="none" stroke="#225e91" stroke-width="2.5"/><path fill="#225e91" d="M610 225h12l-6 10z"/>
+<path d="M616 380V408H420" fill="none" stroke="#225e91" stroke-width="2.5"/>
+<path d="M420 408V437" fill="none" stroke="#225e91" stroke-width="2.5"/><path fill="#225e91" d="M414 428h12l-6 10z"/>
+<rect x="253" y="438" width="334" height="46" rx="12" fill="#163151" stroke="#163151" stroke-width="1.5"/>
+<text x="420" y="467" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">Shared database endpoint</text>
+</svg>

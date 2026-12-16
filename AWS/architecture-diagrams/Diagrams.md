@@ -4,29 +4,7 @@
 
 Web requests reach the application through the load balancer. The optional bastion host gives administrators a separate route to the EC2 instances.
 
-```mermaid
-flowchart TD
-    User["Website visitor"] -->|HTTPS| IGW
-    Admin["Administrator"] -.->|SSH| IGW
-    subgraph VPC["Virtual private cloud"]
-        IGW["Internet gateway"]
-        subgraph PublicTier["Public subnets"]
-            ALB["Application Load Balancer"]
-            Host["Optional bastion host"]
-        end
-        subgraph AppTier["Private application subnets"]
-            App["EC2 application instances"]
-        end
-        subgraph DataTier["Private database subnets"]
-            DB[("Amazon RDS for MySQL")]
-        end
-        IGW --> ALB
-        IGW -.-> Host
-        ALB -->|Web traffic| App
-        Host -.->|SSH| App
-        App -->|SQL queries| DB
-    end
-```
+![Web traffic reaches EC2 through the load balancer. Administrators use the optional bastion host. EC2 connects to private RDS.](vpc-subnets.svg)
 
 ## 2. Static website on S3
 
