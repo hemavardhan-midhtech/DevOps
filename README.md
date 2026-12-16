@@ -50,9 +50,9 @@ Two branches changed the same disk warning threshold. [PR #1](https://github.com
 | --- | --- | --- | --- |
 | 01 | Start Here | Unreviewed | Added in the current outline |
 | 02 | [Networking and tools](Sessions.md#essentials) | Completed | [Guide (PDF)](Essentials/docs/Networking-and-Tools.pdf) |
-| 03 | [Linux](Sessions.md#linux) | Completed | [Guide (PDF)](Linux/docs/Linux-for-DevOps.pdf) |
+| 03 | [Linux](Linux/README.md) | Completed | [Guide (PDF)](Linux/docs/Linux-for-DevOps.pdf) |
 | 04 | [Bash](Bash/README.md) | Completed | [Guide (PDF)](Bash/docs/Bash-Scripting.pdf) |
-| 05 | [Git and GitHub](Git/Course.md#git-and-github) | Lessons completed | [Commands (HTML)](Git/Git_Commands_Color_Enhanced.html) |
+| 05 | [Git and GitHub](Git/README.md) | Lessons completed | [Commands (HTML)](Git/Git_Commands_Color_Enhanced.html) |
 | 06 | [DevOps Lifecycle](DevOps-Lifecycle/README.md) | Completed | [Scrum](DevOps-Lifecycle/Scrum.md) · [Jira](DevOps-Lifecycle/Jira.md) · [CI/CD](DevOps-Lifecycle/CI-CD.md) |
 | 07 | [AWS Cloud](AWS/README.md) | **In progress** | [Classes 89–152](AWS/README.md) · [Assignments](AWS/Assignments.md) |
 
