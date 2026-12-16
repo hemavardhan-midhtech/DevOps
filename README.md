@@ -4,7 +4,7 @@
 
 [![Course path from local setup to the capstone. Sections 2 to 6 completed, AWS in progress.](Course/Map.svg)](Course/README.md)
 
-**Currently studying [AWS Cloud](AWS/README.md)** · Jump to [classes 89–152](AWS/README.md) or [seven practice assignments](AWS/Assignments.md).
+**Currently studying [AWS Cloud](AWS/README.md)** · Jump to [classes 89–152](AWS/classes/README.md) or [seven practice assignments](AWS/Assignments.md).
 
 **New here?** Start with the [Linux host checks](Linux/README.md), see how [Bash automates them](Bash/README.md), then follow the [Git review](Git/Server-Health-Mini-Project.md) that changed a warning threshold.
 
@@ -45,6 +45,8 @@ Two branches changed the same disk warning threshold. [PR #1](https://github.com
 
 ## Course progress
 
+**Review completed lessons** · [79 DevOps classes across sections 2–6](Course/README.md#class-directory) · [36 SRE classes across seven sections](SRE/docs/README.md#class-directory)
+
 [DevOps for Beginners on Udemy](https://www.udemy.com/course/devops-for-beginners-docker-k8s-cloud-cicd-4-projects/) · [12-week study plan (PDF)](Resources/DevOps-Study-Guide.pdf) · [Daily log](DAILY.md)
 
 | Classes | Topic | Progress | Study material |
@@ -55,7 +57,7 @@ Two branches changed the same disk warning threshold. [PR #1](https://github.com
 | [40–50](Bash/Classes.md) | [Bash](Bash/README.md) | Completed | [Guide (PDF)](Bash/docs/Bash-Scripting.pdf) |
 | [51–75](Git/Classes.md) | [Git and GitHub](Git/README.md) | Lessons completed | [Commands (HTML)](Git/Git_Commands_Color_Enhanced.html) |
 | [76–88](DevOps-Lifecycle/Classes.md) | [DevOps Lifecycle](DevOps-Lifecycle/README.md) | Completed | [Scrum](DevOps-Lifecycle/Scrum.md) · [Jira](DevOps-Lifecycle/Jira.md) · [CI/CD](DevOps-Lifecycle/CI-CD.md) |
-| [89–152](AWS/README.md) | [AWS Cloud](AWS/README.md) | **In progress** | [Classes 89–152](AWS/README.md) · [Assignments](AWS/Assignments.md) |
+| [89–152](AWS/README.md) | [AWS Cloud](AWS/README.md) | **In progress** | [Classes 89–152](AWS/classes/README.md) · [Assignments](AWS/Assignments.md) |
 
 [Browse all 152 classes](Course/README.md#class-directory) · [Match older lesson numbers](Course/README.md#matching-older-notes-to-the-player)
 

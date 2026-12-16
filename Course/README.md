@@ -20,7 +20,7 @@
 
 ## Class directory
 
-Open a group below. Durations are rounded values from the [Udemy course](https://www.udemy.com/course/devops-for-beginners-docker-k8s-cloud-cicd-4-projects/).
+Expand a section to see its classes. Completed sections 2–6 include an overview, an example and a practice task for every class. [Browse the 64 AWS overviews](../AWS/classes/README.md) or [review the separate SRE course](../SRE/docs/README.md#class-directory). Durations are rounded values from the [Udemy course](https://www.udemy.com/course/devops-for-beginners-docker-k8s-cloud-cicd-4-projects/).
 
 <details>
 <summary><strong>1–9 · Start Here</strong></summary>
@@ -40,109 +40,119 @@ Open a group below. Durations are rounded values from the [Udemy course](https:/
 <details>
 <summary><strong>10–21 · Networking and tools</strong></summary>
 
-- [10 · Getting oriented](../Essentials/Classes.md#class-10-getting-oriented) · 2 min
-- [11 · Learning through practice](../Essentials/Classes.md#class-11-learning-through-practice) · 3 min
-- [12 · Community support](../Essentials/Classes.md#class-12-community-support) · 1 min
-- [13 · Internet and networking](../Essentials/Classes.md#class-13-internet-and-networking) · 18 min
-- [14 · Application architecture](../Essentials/Classes.md#class-14-application-architecture) · 15 min
-- [15 · Domains and DNS](../Essentials/Classes.md#class-15-domains-and-dns) · 15 min
-- [16 · VS Code](../Essentials/Classes.md#class-16-vs-code) · 3 min
-- [17 · Using ChatGPT](../Essentials/Classes.md#class-17-using-chatgpt) · 8 min
-- [18 · Coding assistant access](../Essentials/Classes.md#class-18-coding-assistant-access) · 1 min
-- [19 · Alternative model providers](../Essentials/Classes.md#class-19-alternative-model-providers) · 5 min
-- [20 · AI-assisted troubleshooting](../Essentials/Classes.md#class-20-ai-assisted-troubleshooting) · 29 min
-- [21 · Writing effective questions](../Essentials/Classes.md#class-21-writing-effective-questions) · 2 min
+| Class and topic | Time | Overview |
+| --- | --- | --- |
+| [10 · Getting oriented](../Essentials/Classes.md#class-10-getting-oriented) | 2 min | Understand what happens between a URL and a response. |
+| [11 · Learning through practice](../Essentials/Classes.md#class-11-learning-through-practice) | 3 min | Capture the expected result before running a command. |
+| [12 · Community support](../Essentials/Classes.md#class-12-community-support) | 1 min | Give others enough context to reproduce the issue. |
+| [13 · Internet and networking](../Essentials/Classes.md#class-13-internet-and-networking) | 18 min | Separate connectivity from application behavior. |
+| [14 · Application architecture](../Essentials/Classes.md#class-14-application-architecture) | 15 min | Trace responsibilities across the stack. |
+| [15 · Domains and DNS](../Essentials/Classes.md#class-15-domains-and-dns) | 15 min | Name resolution is only one step in reaching a site. |
+| [16 · VS Code](../Essentials/Classes.md#class-16-vs-code) | 3 min | Open the project folder before editing. |
+| [17 · Using ChatGPT](../Essentials/Classes.md#class-17-using-chatgpt) | 8 min | Ask for an explanation you can verify. |
+| [18 · Coding assistant access](../Essentials/Classes.md#class-18-coding-assistant-access) | 1 min | Separate the client from the model provider. |
+| [19 · Alternative model providers](../Essentials/Classes.md#class-19-alternative-model-providers) | 5 min | Know where your prompts and code go. |
+| [20 · AI-assisted troubleshooting](../Essentials/Classes.md#class-20-ai-assisted-troubleshooting) | 29 min | Find the first point where expected data disappears. |
+| [21 · Writing effective questions](../Essentials/Classes.md#class-21-writing-effective-questions) | 2 min | Ask one reproducible question at a time. |
 
 </details>
 
 <details>
 <summary><strong>22–39 · Linux</strong></summary>
 
-- [22 · Linux in DevOps](../Linux/Classes.md#class-22-linux-in-devops) · 6 min
-- [23 · Optional replay](../Linux/Classes.md#class-23-optional-replay) · 1 min
-- [24 · Kernel, shell and distribution](../Linux/Classes.md#class-24-kernel-shell-and-distribution) · 19 min
-- [25 · Linux virtual machine](../Linux/Classes.md#class-25-linux-virtual-machine) · 11 min
-- [26 · Required course notice](../Linux/Classes.md#class-26-required-course-notice) · 1 min
-- [27 · Begin the Nginx project](../Linux/Classes.md#class-27-begin-the-nginx-project) · 19 min
-- [28 · Service control](../Linux/Classes.md#class-28-service-control) · 9 min
-- [29 · File navigation](../Linux/Classes.md#class-29-file-navigation) · 20 min
-- [30 · Filesystem hierarchy](../Linux/Classes.md#class-30-filesystem-hierarchy) · 17 min
-- [31 · Publish the site](../Linux/Classes.md#class-31-publish-the-site) · 25 min
-- [32 · Editors, packages and sudo](../Linux/Classes.md#class-32-editors-packages-and-sudo) · 35 min
-- [33 · Permissions and ACLs](../Linux/Classes.md#class-33-permissions-and-acls) · 28 min
-- [34 · Users and groups](../Linux/Classes.md#class-34-users-and-groups) · 20 min
-- [35 · Archives and compression](../Linux/Classes.md#class-35-archives-and-compression) · 19 min
-- [36 · Processes](../Linux/Classes.md#class-36-processes) · 20 min
-- [37 · Network checks](../Linux/Classes.md#class-37-network-checks) · 26 min
-- [38 · System health](../Linux/Classes.md#class-38-system-health) · 19 min
-- [39 · First shell automation](../Linux/Classes.md#class-39-first-shell-automation) · 18 min
+| Class and topic | Time | Overview |
+| --- | --- | --- |
+| [22 · Linux in DevOps](../Linux/Classes.md#class-22-linux-in-devops) | 6 min | Treat the operating system as the starting point for diagnosis. |
+| [23 · Optional replay](../Linux/Classes.md#class-23-optional-replay) | 1 min | Use the replay to revisit an unfamiliar step. |
+| [24 · Kernel, shell and distribution](../Linux/Classes.md#class-24-kernel-shell-and-distribution) | 19 min | Distinguish the kernel from the tools around it. |
+| [25 · Linux virtual machine](../Linux/Classes.md#class-25-linux-virtual-machine) | 11 min | Confirm the remote session before changing files. |
+| [26 · Required course notice](../Linux/Classes.md#class-26-required-course-notice) | 1 min | Read the instructor’s notice before the project. |
+| [27 · Begin the Nginx project](../Linux/Classes.md#class-27-begin-the-nginx-project) | 19 min | Establish a working baseline before replacing the site. |
+| [28 · Service control](../Linux/Classes.md#class-28-service-control) | 9 min | Check service state and request behavior separately. |
+| [29 · File navigation](../Linux/Classes.md#class-29-file-navigation) | 20 min | Understand relative and absolute paths. |
+| [30 · Filesystem hierarchy](../Linux/Classes.md#class-30-filesystem-hierarchy) | 17 min | Use directory conventions to find evidence. |
+| [31 · Publish the site](../Linux/Classes.md#class-31-publish-the-site) | 25 min | Verify the artifact served to the browser. |
+| [32 · Editors, packages and sudo](../Linux/Classes.md#class-32-editors-packages-and-sudo) | 35 min | Understand the effect of a change before using elevated privileges. |
+| [33 · Permissions and ACLs](../Linux/Classes.md#class-33-permissions-and-acls) | 28 min | Check each directory along the path. |
+| [34 · Users and groups](../Linux/Classes.md#class-34-users-and-groups) | 20 min | Test access using the identity that runs the service. |
+| [35 · Archives and compression](../Linux/Classes.md#class-35-archives-and-compression) | 19 min | Verify the contents before trusting an archive. |
+| [36 · Processes](../Linux/Classes.md#class-36-processes) | 20 min | Identify a busy process before deciding how to act. |
+| [37 · Network checks](../Linux/Classes.md#class-37-network-checks) | 26 min | Follow the connection one layer at a time. |
+| [38 · System health](../Linux/Classes.md#class-38-system-health) | 19 min | Read load, memory and disk together. |
+| [39 · First shell automation](../Linux/Classes.md#class-39-first-shell-automation) | 18 min | Make a repeated task predictable. |
 
 </details>
 
 <details>
 <summary><strong>40–50 · Bash</strong></summary>
 
-- [40 · Shell and Bash](../Bash/Classes.md#class-40-shell-and-bash) · 6 min
-- [41 · Bash environment](../Bash/Classes.md#class-41-bash-environment) · 4 min
-- [42 · Before installing WSL](../Bash/Classes.md#class-42-before-installing-wsl) · 1 min
-- [43 · Ubuntu under WSL](../Bash/Classes.md#class-43-ubuntu-under-wsl) · 8 min
-- [44 · First Bash script](../Bash/Classes.md#class-44-first-bash-script) · 9 min
-- [45 · Variables and arguments](../Bash/Classes.md#class-45-variables-and-arguments) · 7 min
-- [46 · Arrays](../Bash/Classes.md#class-46-arrays) · 4 min
-- [47 · Loops](../Bash/Classes.md#class-47-loops) · 6 min
-- [48 · Writing reports](../Bash/Classes.md#class-48-writing-reports) · 7 min
-- [49 · Conditionals](../Bash/Classes.md#class-49-conditionals) · 8 min
-- [50 · Functions](../Bash/Classes.md#class-50-functions) · 6 min
+| Class and topic | Time | Overview |
+| --- | --- | --- |
+| [40 · Shell and Bash](../Bash/Classes.md#class-40-shell-and-bash) | 6 min | Choose the interpreter the script expects. |
+| [41 · Bash environment](../Bash/Classes.md#class-41-bash-environment) | 4 min | Measure the intended host. |
+| [42 · Before installing WSL](../Bash/Classes.md#class-42-before-installing-wsl) | 1 min | Check the instructor’s prerequisite note. |
+| [43 · Ubuntu under WSL](../Bash/Classes.md#class-43-ubuntu-under-wsl) | 8 min | Confirm the Linux environment is usable. |
+| [44 · First Bash script](../Bash/Classes.md#class-44-first-bash-script) | 9 min | Check syntax before execution. |
+| [45 · Variables and arguments](../Bash/Classes.md#class-45-variables-and-arguments) | 7 min | Keep configuration separate from check logic. |
+| [46 · Arrays](../Bash/Classes.md#class-46-arrays) | 4 min | Store related paths in one collection. |
+| [47 · Loops](../Bash/Classes.md#class-47-loops) | 6 min | Apply the same check to every item. |
+| [48 · Writing reports](../Bash/Classes.md#class-48-writing-reports) | 7 min | Keep errors with the report they explain. |
+| [49 · Conditionals](../Bash/Classes.md#class-49-conditionals) | 8 min | Test exactly at the warning threshold. |
+| [50 · Functions](../Bash/Classes.md#class-50-functions) | 6 min | Keep a failure visible after later checks succeed. |
 
 </details>
 
 <details>
 <summary><strong>51–75 · Git and GitHub</strong></summary>
 
-- [51 · Git workflow overview](../Git/Classes.md#class-51-git-workflow-overview) · 7 min
-- [52 · Optional Git replay](../Git/Classes.md#class-52-optional-git-replay) · 1 min
-- [53 · Version control](../Git/Classes.md#class-53-version-control) · 6 min
-- [54 · Why teams use Git](../Git/Classes.md#class-54-why-teams-use-git) · 7 min
-- [55 · Git installation](../Git/Classes.md#class-55-git-installation) · 4 min
-- [56 · Repository structure](../Git/Classes.md#class-56-repository-structure) · 7 min
-- [57 · Initialize a repository](../Git/Classes.md#class-57-initialize-a-repository) · 9 min
-- [58 · Author identity](../Git/Classes.md#class-58-author-identity) · 14 min
-- [59 · Adding files](../Git/Classes.md#class-59-adding-files) · 4 min
-- [60 · Status](../Git/Classes.md#class-60-status) · 9 min
-- [61 · Staging](../Git/Classes.md#class-61-staging) · 4 min
-- [62 · Committing](../Git/Classes.md#class-62-committing) · 5 min
-- [63 · History](../Git/Classes.md#class-63-history) · 9 min
-- [64 · Branches](../Git/Classes.md#class-64-branches) · 8 min
-- [65 · Switching branches](../Git/Classes.md#class-65-switching-branches) · 10 min
-- [66 · Merging](../Git/Classes.md#class-66-merging) · 5 min
-- [67 · GitHub introduction](../Git/Classes.md#class-67-github-introduction) · 6 min
-- [68 · GitHub features](../Git/Classes.md#class-68-github-features) · 8 min
-- [69 · Account setup](../Git/Classes.md#class-69-account-setup) · 9 min
-- [70 · Authentication](../Git/Classes.md#class-70-authentication) · 3 min
-- [71 · Linking a remote](../Git/Classes.md#class-71-linking-a-remote) · 10 min
-- [72 · Synchronizing changes](../Git/Classes.md#class-72-synchronizing-changes) · 6 min
-- [73 · Pushing commits](../Git/Classes.md#class-73-pushing-commits) · 4 min
-- [74 · Cloning](../Git/Classes.md#class-74-cloning) · 4 min
-- [75 · Pull requests](../Git/Classes.md#class-75-pull-requests) · 2 min
+| Class and topic | Time | Overview |
+| --- | --- | --- |
+| [51 · Git workflow overview](../Git/Classes.md#class-51-git-workflow-overview) | 7 min | A change should be easy to inspect and explain. |
+| [52 · Optional Git replay](../Git/Classes.md#class-52-optional-git-replay) | 1 min | Use the replay to compare Git states. |
+| [53 · Version control](../Git/Classes.md#class-53-version-control) | 6 min | A commit records a project snapshot. |
+| [54 · Why teams use Git](../Git/Classes.md#class-54-why-teams-use-git) | 7 min | Use history to investigate behavior. |
+| [55 · Git installation](../Git/Classes.md#class-55-git-installation) | 4 min | Verify the executable in the shell you will use. |
+| [56 · Repository structure](../Git/Classes.md#class-56-repository-structure) | 7 min | Know where the repository begins. |
+| [57 · Initialize a repository](../Git/Classes.md#class-57-initialize-a-repository) | 9 min | Create an isolated workspace for experiments. |
+| [58 · Author identity](../Git/Classes.md#class-58-author-identity) | 14 min | Distinguish the author from the account used to push. |
+| [59 · Adding files](../Git/Classes.md#class-59-adding-files) | 4 min | Decide which files should enter history. |
+| [60 · Status](../Git/Classes.md#class-60-status) | 9 min | Read the change list before staging. |
+| [61 · Staging](../Git/Classes.md#class-61-staging) | 4 min | Stage a coherent change. |
+| [62 · Committing](../Git/Classes.md#class-62-committing) | 5 min | Describe the behavior the change protects. |
+| [63 · History](../Git/Classes.md#class-63-history) | 9 min | Limit history to the file under investigation. |
+| [64 · Branches](../Git/Classes.md#class-64-branches) | 8 min | Work on a change without advancing main. |
+| [65 · Switching branches](../Git/Classes.md#class-65-switching-branches) | 10 min | Check the working tree before changing context. |
+| [66 · Merging](../Git/Classes.md#class-66-merging) | 5 min | Resolve conflicts by deciding what the result should do. |
+| [67 · GitHub introduction](../Git/Classes.md#class-67-github-introduction) | 6 min | A remote host makes work reviewable. |
+| [68 · GitHub features](../Git/Classes.md#class-68-github-features) | 8 min | Use the right record for each question. |
+| [69 · Account setup](../Git/Classes.md#class-69-account-setup) | 9 min | Check what collaborators can see. |
+| [70 · Authentication](../Git/Classes.md#class-70-authentication) | 3 min | Use an approved credential for the remote protocol. |
+| [71 · Linking a remote](../Git/Classes.md#class-71-linking-a-remote) | 10 min | Verify the destination before pushing. |
+| [72 · Synchronizing changes](../Git/Classes.md#class-72-synchronizing-changes) | 6 min | Fetch first when you want to inspect incoming work. |
+| [73 · Pushing commits](../Git/Classes.md#class-73-pushing-commits) | 4 min | Publish only the intended branch. |
+| [74 · Cloning](../Git/Classes.md#class-74-cloning) | 4 min | Use a fresh checkout to test reproducibility. |
+| [75 · Pull requests](../Git/Classes.md#class-75-pull-requests) | 2 min | Explain the reason, test and risk of a change. |
 
 </details>
 
 <details>
 <summary><strong>76–88 · DevOps Lifecycle</strong></summary>
 
-- [76 · Lifecycle overview](../DevOps-Lifecycle/Classes.md#class-76-lifecycle-overview) · 1 min
-- [77 · Optional lifecycle replay](../DevOps-Lifecycle/Classes.md#class-77-optional-lifecycle-replay) · 1 min
-- [78 · Software development lifecycle](../DevOps-Lifecycle/Classes.md#class-78-software-development-lifecycle) · 13 min
-- [79 · SDLC challenges](../DevOps-Lifecycle/Classes.md#class-79-sdlc-challenges) · 6 min
-- [80 · Agile delivery](../DevOps-Lifecycle/Classes.md#class-80-agile-delivery) · 9 min
-- [81 · Scrum framework](../DevOps-Lifecycle/Classes.md#class-81-scrum-framework) · 12 min
-- [82 · Scrum events and artifacts](../DevOps-Lifecycle/Classes.md#class-82-scrum-events-and-artifacts) · 13 min
-- [83 · Jira profile](../DevOps-Lifecycle/Classes.md#class-83-jira-profile) · 6 min
-- [84 · Jira Scrum project](../DevOps-Lifecycle/Classes.md#class-84-jira-scrum-project) · 18 min
-- [85 · DevOps responsibilities](../DevOps-Lifecycle/Classes.md#class-85-devops-responsibilities) · 11 min
-- [86 · Continuous integration](../DevOps-Lifecycle/Classes.md#class-86-continuous-integration) · 12 min
-- [87 · Continuous delivery](../DevOps-Lifecycle/Classes.md#class-87-continuous-delivery) · 7 min
-- [88 · Continuous deployment](../DevOps-Lifecycle/Classes.md#class-88-continuous-deployment) · 4 min
+| Class and topic | Time | Overview |
+| --- | --- | --- |
+| [76 · Lifecycle overview](../DevOps-Lifecycle/Classes.md#class-76-lifecycle-overview) | 1 min | Follow a change from a user need to evidence. |
+| [77 · Optional lifecycle replay](../DevOps-Lifecycle/Classes.md#class-77-optional-lifecycle-replay) | 1 min | Look for the decision each stage supports. |
+| [78 · Software development lifecycle](../DevOps-Lifecycle/Classes.md#class-78-software-development-lifecycle) | 13 min | Connect planning, design, implementation, testing and operation. |
+| [79 · SDLC challenges](../DevOps-Lifecycle/Classes.md#class-79-sdlc-challenges) | 6 min | Shorten the time between a mistake and its discovery. |
+| [80 · Agile delivery](../DevOps-Lifecycle/Classes.md#class-80-agile-delivery) | 9 min | Use feedback to revise priorities. |
+| [81 · Scrum framework](../DevOps-Lifecycle/Classes.md#class-81-scrum-framework) | 12 min | Use a Sprint Goal to coordinate a short cycle of work. |
+| [82 · Scrum events and artifacts](../DevOps-Lifecycle/Classes.md#class-82-scrum-events-and-artifacts) | 13 min | Inspect the product and team process separately. |
+| [83 · Jira profile](../DevOps-Lifecycle/Classes.md#class-83-jira-profile) | 6 min | Use the right identity and workspace. |
+| [84 · Jira Scrum project](../DevOps-Lifecycle/Classes.md#class-84-jira-scrum-project) | 18 min | Turn a goal into observable acceptance criteria. |
+| [85 · DevOps responsibilities](../DevOps-Lifecycle/Classes.md#class-85-devops-responsibilities) | 11 min | Make a change repeatable, observable and recoverable. |
+| [86 · Continuous integration](../DevOps-Lifecycle/Classes.md#class-86-continuous-integration) | 12 min | Check small changes automatically. |
+| [87 · Continuous delivery](../DevOps-Lifecycle/Classes.md#class-87-continuous-delivery) | 7 min | Keep a tested revision ready for production. |
+| [88 · Continuous deployment](../DevOps-Lifecycle/Classes.md#class-88-continuous-deployment) | 4 min | Automate promotion only after required checks pass. |
 
 </details>
 
