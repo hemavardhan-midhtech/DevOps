@@ -2,7 +2,7 @@
 
 [AWS home](../README.md) · [Architecture diagrams](../architecture-diagrams/Diagrams.md) · [Assignments](../Assignments.md)
 
-**Completed December 16** · [107–112 · Regions and IAM](107-112-Regions-and-IAM.md) · [Next topic · S3](113-119-Storage.md#class-113-s3-object-storage)
+**Completed December 16** · [107–112 · Regions and IAM](107-112-Regions-and-IAM.md) · [Current topic · S3](113-119-Storage.md#class-113-s3-object-storage)
 
 Choose a topic to jump to its explanation, example and practice exercise. The nine groups follow Section 7 in course order. The topic names are shortened for revision.
 

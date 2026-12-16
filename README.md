@@ -4,7 +4,7 @@
 
 [![Course path from local setup to the capstone. Sections 2 to 6 completed, AWS in progress.](Course/Map.svg)](Course/README.md)
 
-**Currently studying [AWS Cloud](AWS/README.md)** · Completed [107–112 · Regions and IAM](AWS/classes/107-112-Regions-and-IAM.md) · [All classes 89–152](AWS/classes/README.md) or [seven practice assignments](AWS/Assignments.md).
+**Currently studying [AWS Cloud](AWS/README.md) · [Amazon S3](AWS/S3.md)** · Completed [107–112 · Regions and IAM](AWS/classes/107-112-Regions-and-IAM.md) · [All classes 89–152](AWS/classes/README.md) or [seven practice assignments](AWS/Assignments.md).
 
 **New here?** Start with the [Linux host checks](Linux/README.md), see how [Bash automates them](Bash/README.md), then follow the [Git review](Git/Server-Health-Mini-Project.md) that changed a warning threshold.
 

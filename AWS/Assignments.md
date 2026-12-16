@@ -7,7 +7,7 @@ Use the instructions in Udemy for the exact requirements. These suggested checks
 | Assignment | Practice goal | Evidence to collect |
 | --- | --- | --- |
 | 20 · After 101 | Account setup, budget and alerts | Record the plan, expiration and notification thresholds privately. Confirm the intended recipient. |
-| 21 · After 118 | Host a portfolio using S3 | Show the homepage, a working asset and the response to a missing path. Explain the hosting and HTTPS arrangement. |
+| 21 · After 118 | [Host a portfolio using S3](classes/113-119-Storage.md#class-118-static-website-lab) | Show the homepage, a working asset and the response to a missing path. Explain the hosting and HTTPS arrangement. |
 | 22 · After 132 | Run the mini finance site on EC2 | Show the local HTTP response and the browser result using sample data. Identify the web server and build directory. |
 | 23 · After 137 | Connect EpicBook on Ubuntu to MySQL RDS | Draw the private database path. Show a sample record surviving an application restart. |
 | 24 · After 150 | Highly available two-tier app | Show the VPC, load balancer, Auto Scaling group and database design. Record healthy targets by zone and how you would confirm recovery. |

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 386" width="900" height="386" role="img">
+<title>S3 version history for reports/today.txt</title>
+<rect width="900" height="386" rx="15" fill="#f1f6fa"/>
+<g font-family="Helvetica,Arial,sans-serif" fill="#153352" text-anchor="middle">
+<text font-family="Helvetica,Arial,sans-serif" text-anchor="middle" x="450" y="40" font-size="23" font-weight="bold">One object key, four points in time</text>
+<text font-family="Helvetica,Arial,sans-serif" text-anchor="middle" x="450" y="68" font-size="17">reports/today.txt   /   Versioning enabled</text>
+<text font-family="Helvetica,Arial,sans-serif" text-anchor="middle" x="120" y="112" font-size="18" font-weight="bold">1. Upload</text>
+<path d="M214 105h29m-9 -7l9 7 -9 7" fill="none" stroke="#5a7490" stroke-width="2.5"/>
+<rect x="30" y="137" width="180" height="46" rx="7" fill="#126960"/>
+<text font-family="Helvetica,Arial,sans-serif" text-anchor="middle" x="120" y="166" font-size="18" font-weight="bold" fill="#ffffff">v1</text>
+<text font-family="Helvetica,Arial,sans-serif" text-anchor="middle" x="120" y="325" font-size="17" font-weight="bold">Read v1</text>
+<text font-family="Helvetica,Arial,sans-serif" text-anchor="middle" x="340" y="112" font-size="18" font-weight="bold">2. Overwrite</text>
+<path d="M434 105h29m-9 -7l9 7 -9 7" fill="none" stroke="#5a7490" stroke-width="2.5"/>
+<rect x="250" y="137" width="180" height="46" rx="7" fill="#126960"/>
+<text font-family="Helvetica,Arial,sans-serif" text-anchor="middle" x="340" y="166" font-size="18" font-weight="bold" fill="#ffffff">v2</text>
+<rect x="250" y="193" width="180" height="46" rx="7" fill="#d7e3ef"/>
+<text font-family="Helvetica,Arial,sans-serif" text-anchor="middle" x="340" y="222" font-size="18" font-weight="bold" fill="#16334c">v1</text>
+<text font-family="Helvetica,Arial,sans-serif" text-anchor="middle" x="340" y="325" font-size="17" font-weight="bold">Read v2</text>
+<text font-family="Helvetica,Arial,sans-serif" text-anchor="middle" x="560" y="112" font-size="18" font-weight="bold">3. Delete by key</text>
+<path d="M654 105h29m-9 -7l9 7 -9 7" fill="none" stroke="#5a7490" stroke-width="2.5"/>
+<rect x="470" y="137" width="180" height="46" rx="7" fill="#943a29"/>
+<text font-family="Helvetica,Arial,sans-serif" text-anchor="middle" x="560" y="166" font-size="18" font-weight="bold" fill="#ffffff">Delete marker</text>
+<rect x="470" y="193" width="180" height="46" rx="7" fill="#d7e3ef"/>
+<text font-family="Helvetica,Arial,sans-serif" text-anchor="middle" x="560" y="222" font-size="18" font-weight="bold" fill="#16334c">v2</text>
+<rect x="470" y="249" width="180" height="46" rx="7" fill="#d7e3ef"/>
+<text font-family="Helvetica,Arial,sans-serif" text-anchor="middle" x="560" y="278" font-size="18" font-weight="bold" fill="#16334c">v1</text>
+<text font-family="Helvetica,Arial,sans-serif" text-anchor="middle" x="560" y="325" font-size="17" font-weight="bold">Appears missing</text>
+<text font-family="Helvetica,Arial,sans-serif" text-anchor="middle" x="780" y="112" font-size="18" font-weight="bold">4. Remove marker</text>
+<rect x="690" y="137" width="180" height="46" rx="7" fill="#126960"/>
+<text font-family="Helvetica,Arial,sans-serif" text-anchor="middle" x="780" y="166" font-size="18" font-weight="bold" fill="#ffffff">v2</text>
+<rect x="690" y="193" width="180" height="46" rx="7" fill="#d7e3ef"/>
+<text font-family="Helvetica,Arial,sans-serif" text-anchor="middle" x="780" y="222" font-size="18" font-weight="bold" fill="#16334c">v1</text>
+<text font-family="Helvetica,Arial,sans-serif" text-anchor="middle" x="780" y="325" font-size="17" font-weight="bold">Read v2 again</text>
+<text font-family="Helvetica,Arial,sans-serif" text-anchor="middle" x="450" y="363" font-size="16">The top row is current. Earlier versions remain stored until removed or expired.</text>
+</g></svg>
