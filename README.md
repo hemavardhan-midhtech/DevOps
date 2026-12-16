@@ -4,8 +4,8 @@ I’m learning how to run a Linux service, automate health checks with Bash, and
 
 [Projects](#projects) · [Course progress](#course-progress) · [SRE notes](#sre-notes) · [Reference library](#reference-library) · [Daily log](DAILY.md)
 
-> **Learning progress · 5 of 13 sections completed**<br>
-> DevOps Lifecycle is complete through lesson 79. Next up is Section 6, AWS Cloud.
+> **Learning progress · AWS Cloud in progress**<br>
+> Five sections completed. [AWS Cloud](AWS/README.md) is Section 7 in the updated Udemy course.
 
 ## Projects
 
@@ -48,13 +48,15 @@ Two branches changed the same disk warning threshold. [PR #1](https://github.com
 
 | Section | Topic | Progress | Study material |
 | --- | --- | --- | --- |
-| 01 | [Networking and tools](Sessions.md#essentials) | Completed | [Guide (PDF)](Essentials/docs/Networking-and-Tools.pdf) |
-| 02 | [Linux](Sessions.md#linux) | Completed | [Guide (PDF)](Linux/docs/Linux-for-DevOps.pdf) |
-| 03 | [Bash](Bash/README.md) | Completed | [Guide (PDF)](Bash/docs/Bash-Scripting.pdf) |
-| 04 | [Git and GitHub](Git/Course.md#git-and-github) | Lessons completed | [Commands (HTML)](Git/Git_Commands_Color_Enhanced.html) |
-| 05 | [DevOps Lifecycle](DevOps-Lifecycle/README.md) | Completed | [Scrum](DevOps-Lifecycle/Scrum.md) · [Jira](DevOps-Lifecycle/Jira.md) · [CI/CD](DevOps-Lifecycle/CI-CD.md) |
+| 01 | Start Here | Unreviewed | Added in the current outline |
+| 02 | [Networking and tools](Sessions.md#essentials) | Completed | [Guide (PDF)](Essentials/docs/Networking-and-Tools.pdf) |
+| 03 | [Linux](Sessions.md#linux) | Completed | [Guide (PDF)](Linux/docs/Linux-for-DevOps.pdf) |
+| 04 | [Bash](Bash/README.md) | Completed | [Guide (PDF)](Bash/docs/Bash-Scripting.pdf) |
+| 05 | [Git and GitHub](Git/Course.md#git-and-github) | Lessons completed | [Commands (HTML)](Git/Git_Commands_Color_Enhanced.html) |
+| 06 | [DevOps Lifecycle](DevOps-Lifecycle/README.md) | Completed | [Scrum](DevOps-Lifecycle/Scrum.md) · [Jira](DevOps-Lifecycle/Jira.md) · [CI/CD](DevOps-Lifecycle/CI-CD.md) |
+| 07 | [AWS Cloud](AWS/README.md) | **In progress** | [Classes 89–152](AWS/README.md) · [Assignments](AWS/Assignments.md) |
 
-[Lessons 1–41](Sessions.md) · [Lessons 42–79](Git/Course.md)
+Earlier numbering · [Lessons 1–41](Sessions.md) · [Lessons 42–79](Git/Course.md)
 
 <details>
 <summary>View the Scrum example for the monitoring project</summary>
@@ -64,18 +66,17 @@ Two branches changed the same disk warning threshold. [PR #1](https://github.com
 </details>
 
 <details>
-<summary>Upcoming sections 6–13 and planned projects</summary>
+<summary>Upcoming sections 8–14 and planned projects</summary>
 
 | Section | Topic | Status |
 | --- | --- | --- |
-| 6 | AWS Cloud | Not started |
-| 7 | Azure Cloud | Not started |
-| 8 | Terraform and infrastructure as code | Not started |
-| 9 | Ansible configuration management | Not started |
-| 10 | CI/CD with Azure DevOps | Not started |
-| 11 | Docker | Not started |
-| 12 | Kubernetes | Not started |
-| 13 | Capstone project | Not started |
+| 8 | Azure Cloud | Not started |
+| 9 | Terraform and infrastructure as code | Not started |
+| 10 | Ansible configuration management | Not started |
+| 11 | CI/CD with Azure DevOps | Not started |
+| 12 | Docker | Not started |
+| 13 | Kubernetes | Not started |
+| 14 | Capstone project | Not started |
 
 Planned course projects include Book Review App, The Epic Book, My React App and Personal Portfolio Template.
 
@@ -111,7 +112,7 @@ Planned course projects include Book Review App, The Epic Book, My React App and
 **AWS**<br>
 [IAM](AWS/IAM.md) · [EC2](AWS/EC2.md) · [VPC](AWS/VPC.md) · [S3](AWS/S3.md) · [RDS](AWS/RDS.md) · [CloudWatch](AWS/Cloudwatch.md) · [Architecture](AWS/architecture-diagrams/Diagrams.md)
 
-The AWS notes are from earlier study. The current course review has not reached AWS yet.
+The [AWS class index](AWS/README.md) connects the current course with these earlier reference notes.
 
 </details>
 

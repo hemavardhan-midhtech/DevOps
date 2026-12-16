@@ -1,5 +1,9 @@
 # Daily practice log
 
+## 2026-12-16
+
+- Started [AWS Cloud](AWS/README.md). The current Udemy outline places it in Section 7. [Lessons 89–96](AWS/classes/89-96-Foundations.md) cover cloud fundamentals.
+
 ## 2026-12-15
 
 - Completed [Git and GitHub lessons 42–66](Git/Course.md) after Essentials, Linux and Bash.
