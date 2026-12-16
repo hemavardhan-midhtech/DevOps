@@ -3,6 +3,7 @@
 ## 2026-12-16
 
 - Started [AWS Cloud](AWS/README.md). The current Udemy outline places it in Section 7. [Lessons 89–96](AWS/classes/89-96-Foundations.md) cover cloud fundamentals.
+- Completed [AWS classes 107–112](AWS/classes/107-112-Regions-and-IAM.md) covering Regions, Availability Zones, authentication, authorization, users, groups, roles and IAM policies.
 
 ## 2026-12-15
 

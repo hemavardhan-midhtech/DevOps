@@ -4,6 +4,8 @@
 
 **In progress since December 16, 2026** · 64 numbered classes · 11 h 8 min on Udemy
 
+**Latest completed classes** · [107–112 · Regions and IAM](classes/107-112-Regions-and-IAM.md) · [Next · S3 object storage](classes/113-119-Storage.md#class-113-s3-object-storage)
+
 [Open the course](https://www.udemy.com/course/devops-for-beginners-docker-k8s-cloud-cicd-4-projects/) · [Seven assignments](Assignments.md) · [Learning journal](../README.md)
 
 **[Browse all 64 class overviews](classes/README.md)** · [View AWS architecture diagrams](architecture-diagrams/Diagrams.md)

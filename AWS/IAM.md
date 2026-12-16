@@ -1,5 +1,7 @@
 # IAM and application access
 
+[Classes 107–112](classes/107-112-Regions-and-IAM.md) · [Users, groups and roles](classes/107-112-Regions-and-IAM.md#class-109-users-groups-and-roles) · [Policy examples](classes/107-112-Regions-and-IAM.md#writer-policy)
+
 AWS Identity and Access Management controls which identities can perform actions on resources. A role has a trust policy that describes who can assume it. Permissions policies describe what an assumed role can do.
 
 ## Example for the monitoring lab

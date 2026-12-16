@@ -27,6 +27,8 @@ Classes 89–96 · AWS in progress · [Course index](../../Course/README.md)
 
 **Example** — A book cover can live in object storage. Saving a reader’s rating requires an API and durable storage. Restarting the API should leave the rating intact.
 
+**Follow one request** — Opening a page tests delivery of HTML and images. Submitting a review also tests the API. Reloading that review from a new browser session checks whether the result was saved. Use a different success check for each step.
+
 **Practice** — Draw a browser, a web server and a database. Mark where the user’s data should survive a restart.
 
 ## Class 90 Cloud computing
@@ -36,6 +38,8 @@ Classes 89–96 · AWS in progress · [Course index](../../Course/README.md)
 **Overview** — A cloud provider lets you request resources such as computing power and storage when needed. You choose capacity and configuration while the provider operates the underlying facilities. Usage and time can both affect the bill.
 
 **Example** — A test server used for two hours can be released after the test. A retained disk still occupies storage even when the server is gone.
+
+**Three parts of the cloud model** — Self-service means requesting a resource without waiting for a hardware purchase. Elastic capacity lets you adjust how much you run. Metering records consumption such as compute time, stored data or transferred bytes.
 
 **Practice** — Compare renting a VM for a short test with purchasing a physical server. What keeps costing money after the test?
 
@@ -47,6 +51,14 @@ Classes 89–96 · AWS in progress · [Course index](../../Course/README.md)
 
 **Example** — A cloud storefront that queries an on-site inventory database depends on the link between them. If the link fails, cached product pages may still load while stock checks fail.
 
+| Model | Who uses the infrastructure? | Example |
+| --- | --- | --- |
+| Public cloud | Multiple customers use a provider’s cloud with isolated accounts | Private application in an AWS VPC |
+| Private cloud | One organization uses a dedicated cloud environment | Internal self-service infrastructure |
+| Hybrid cloud | Connected private and public environments | AWS web tier connected to an on-site system |
+
+A private subnet in AWS is still part of a public cloud deployment. Public cloud describes the provider model. Public access describes who can reach a particular resource.
+
 **Practice** — A company keeps its existing database on site and runs the web layer in AWS. Identify the network dependency between the two.
 
 ## Class 92 Traditional data centers
@@ -56,6 +68,8 @@ Classes 89–96 · AWS in progress · [Course index](../../Course/README.md)
 **Overview** — Owning hardware involves purchasing, installation, power, cooling, spare parts and replacement. Planning for peak traffic can leave unused machines during normal periods. Cloud capacity still requires quota and availability planning.
 
 **Example** — For a failed drive, the provider replaces the hardware. The application owner still checks whether a recent backup exists and tests that the restored data is usable.
+
+**Cost vocabulary** — Capital expenditure (CapEx) includes buying equipment upfront. Operating expenditure (OpEx) includes ongoing costs such as power and service usage. Compare costs over the same time period, including spare capacity, maintenance and staff effort.
 
 **Practice** — List the tasks involved in replacing a failed disk locally. Which tasks remain when you use managed storage?
 
@@ -72,6 +86,8 @@ Classes 89–96 · AWS in progress · [Course index](../../Course/README.md)
 | IaaS | EC2 virtual machine | Your team patches the guest OS | OS, runtime, application and data |
 | PaaS | Managed application runtime | Provider for the managed platform | Code, dependencies, settings and data |
 | SaaS | Hosted email | Vendor | Accounts, sharing and retention settings |
+
+**Two separate choices** — Deployment models describe where infrastructure is provided. Service models describe which layers the provider operates. A virtual server can be both public cloud and IaaS. In each model, identify who controls access, data retention and backups.
 
 **Practice** — Compare patching a web server on EC2 with using a hosted collaboration tool. Who maintains the operating system?
 
@@ -90,6 +106,8 @@ Classes 89–96 · AWS in progress · [Course index](../../Course/README.md)
 | Stay online during an outage | High availability | Successful requests during the outage |
 | Restore a corrupted database | Disaster recovery | Downtime and data lost |
 
+**Two recovery targets** — Recovery time objective (RTO) asks how quickly service must return. Recovery point objective (RPO) asks how much recent data loss is acceptable. For an outage at 14:00, a 30-minute RTO targets restoration by 14:30. A five-minute RPO calls for recoverable data through at least 13:55.
+
 **Practice** — A site adds workers during a sale and removes them overnight. That shows elasticity. A second zone addresses a different risk.
 
 ## Class 95 Benefits and trade-offs
@@ -99,6 +117,8 @@ Classes 89–96 · AWS in progress · [Course index](../../Course/README.md)
 **Overview** — Self-service shortens provisioning time and makes repeatable experiments easier. Metered resources can also turn forgotten disks, gateways and idle environments into ongoing costs.
 
 **Example** — A one-day demo can leave a gateway running for weeks. Give every component an owner and record whether to retain it or remove it after the demo.
+
+**Cleanup check** — List the server, attached storage, retained snapshots and networking resources separately. Mark which data must be preserved. Compare the remaining inventory with billing after usage records update.
 
 **Practice** — For each lab resource, record an owner, purpose and cleanup time. Include resources that survive a VM shutdown.
 
@@ -115,6 +135,8 @@ Classes 89–96 · AWS in progress · [Course index](../../Course/README.md)
 | Virtual server | EC2 | Azure Virtual Machines | Compute Engine |
 | Object storage | S3 | Blob Storage | Cloud Storage |
 | Managed MySQL | RDS for MySQL | Azure Database for MySQL | Cloud SQL for MySQL |
+
+**Decision exercise** — For the bookstore, rule out providers that cannot meet the required location or database features. Compare latency, backup recovery, operational skills and total monthly cost for the remaining options.
 
 **Practice** — Compare EC2, Azure Virtual Machines and Compute Engine on one workload. Include disks and outbound traffic in the comparison.
 
