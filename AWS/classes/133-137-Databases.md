@@ -1,48 +1,96 @@
 # RDS and EpicBooks
 
-[Previous](125-132-Compute.md) · [AWS index](../README.md) · [Assignments](../Assignments.md) · [Next](138-145-Scaling.md)
+[Previous](125-132-Compute.md) · [All 64 classes](README.md) · [AWS home](../README.md) · [Assignments](../Assignments.md) · [Next](138-145-Scaling.md)
 
 **Learning goal** — Distinguish application, connection and data problems.
 
 Classes 133–137 · AWS in progress · [Course index](../../Course/README.md)
 
+## Topics
+
+| Class and topic | Time | What you’ll learn |
+| --- | --- | --- |
+| [133 · Data types and storage](#class-133-data-types-and-storage) | 5 min | Choose storage based on the shape and use of each record. |
+| [134 · Relational databases](#class-134-relational-databases) | 5 min | Use keys and constraints to connect books to reviews. |
+| [135 · Managed databases with RDS](#class-135-managed-databases-with-rds) | 7 min | Separate RDS operations from application responsibilities. |
+| [136 · RDS setup](#class-136-rds-setup) | 12 min | Configure a database the application can reach privately. |
+| [137 · EpicBooks monolith deployment](#class-137-epicbooks-monolith-deployment) | 25 min | Prove EpicBooks can read and persist a change. |
+
 ## Class 133 Data types and storage
 
-*5 min* · **Structured records fit defined fields, semi-structured documents can vary by item and unstructured files hold content such as images.**
+*5 min* · [Back to topics](#topics)
 
-Access patterns and consistency requirements guide the storage choice.
+**Overview** — Structured records fit defined fields, semi-structured documents can vary by item and unstructured files hold content such as images. Access patterns and consistency requirements guide the storage choice.
+
+**Example** — A cover image is retrieved by key. Review rows need filtering by book and sorting by time. JSON event logs may have optional fields that vary between events.
 
 **Practice** — For a book review app, separate cover images, review records and diagnostic logs. Explain the queries required for each.
 
 ## Class 134 Relational databases
 
-*5 min* · **Tables represent entities.**
+*5 min* · [Back to topics](#topics)
 
-Primary keys identify rows, foreign keys connect related data and transactions group changes that must succeed together. Indexes can speed reads while adding write overhead.
+**Overview** — Tables represent entities. Primary keys identify rows, foreign keys connect related data and transactions group changes that must succeed together. Indexes can speed reads while adding write overhead.
+
+**Example** — A review for book 42 should reference an existing book row. A foreign key enforces that relationship even if the application misses a validation check.
+
+```mermaid
+erDiagram
+    BOOK ||--o{ REVIEW : receives
+    READER ||--o{ REVIEW : writes
+    BOOK {
+        int book_id PK
+        string title
+    }
+    REVIEW {
+        int review_id PK
+        int book_id FK
+        int reader_id FK
+        int rating
+    }
+    READER {
+        int reader_id PK
+        string display_name
+    }
+```
+
+One book can have zero or many reviews. Each review links to one book and one reader. **PK** identifies a row. **FK** refers to a row in another table.
 
 **Practice** — Sketch a books table and a reviews table linked by book ID. Decide how to avoid storing a review for a nonexistent book.
 
 ## Class 135 Managed databases with RDS
 
-*7 min* · **RDS manages infrastructure tasks for database engines.**
+*7 min* · [Back to topics](#topics)
 
-The application team still owns schema design, access, queries and recovery requirements. Backups and a standby solve different failures.
+**Overview** — RDS manages infrastructure tasks for database engines. The application team still owns schema design, access, queries and recovery requirements. Backups and a standby solve different failures.
+
+**Example** — RDS can handle infrastructure maintenance while a missing index still makes a query slow. Inspect the query plan and access pattern before resizing the database.
+
+| Failure | Recovery option | Verify |
+| --- | --- | --- |
+| Primary instance unavailable | Multi-AZ failover when configured | App reconnects and reads a known row |
+| Valid but unwanted deletion | Restore to a point before deletion if available | Check recovered rows and reconcile later changes |
+| Slow query | Inspect query plan and indexes | Compare latency for the same input |
 
 **Practice** — Explain why an accidental data change may require a restore even when the standby is healthy.
 
 ## Class 136 RDS setup
 
-*12 min* · **Choose the engine, size, storage, subnet group, connectivity and backup settings.**
+*12 min* · [Back to topics](#topics)
 
-Use a private database endpoint and a restricted application access path. Check cost before selecting a deployment option.
+**Overview** — Choose the engine, size, storage, subnet group, connectivity and backup settings. Use a private database endpoint and a restricted application access path. Check cost before selecting a deployment option.
+
+**Example** — For a MySQL lab, compare the endpoint, configured port, database name and application network access. A running database can still reject the application login.
 
 **Practice** — Confirm the endpoint, port and database name from the application environment. Keep database credentials outside source control and screenshots.
 
 ## Class 137 EpicBooks monolith deployment
 
-*25 min* · **A monolith can run as one application and use a separate MySQL database.**
+*25 min* · [Back to topics](#topics)
 
-Configuration must connect the process to the correct endpoint, credentials and initialized schema.
+**Overview** — A monolith can run as one application and use a separate MySQL database. Configuration must connect the process to the correct endpoint, credentials and initialized schema.
+
+**Example** — Change a test book’s title and retrieve it in a new request. If the old value returns, check the write result, active database and any cached response.
 
 **Practice** — Check the service locally, then load a record, save a test change and read it again. Separate network timeouts, authentication errors and missing tables in your notes.
 
@@ -61,4 +109,4 @@ The endpoint replied. Review the username, secret version and database permissio
 
 [RDS Multi-AZ deployments](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.MultiAZ.html)
 
-[Previous](125-132-Compute.md) · [AWS index](../README.md) · [Assignments](../Assignments.md) · [Next](138-145-Scaling.md)
+[Previous](125-132-Compute.md) · [All 64 classes](README.md) · [AWS home](../README.md) · [Assignments](../Assignments.md) · [Next](138-145-Scaling.md)

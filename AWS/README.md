@@ -6,7 +6,9 @@
 
 [Open the course](https://www.udemy.com/course/devops-for-beginners-docker-k8s-cloud-cicd-4-projects/) · [Seven assignments](Assignments.md) · [Learning journal](../README.md)
 
-Start at [89 · Introduction](classes/89-96-Foundations.md). Each class has a key idea and a practical check. The nine groups below are study aids within one Udemy section. Use your lesson number to find the matching guide.
+**[Browse all 64 class overviews](classes/README.md)** · [View AWS architecture diagrams](architecture-diagrams/Diagrams.md)
+
+Start at [89 · Introduction](classes/89-96-Foundations.md). Each class has an overview, an example or study prompt, and a practical check. The nine groups below are study aids within one Udemy section. Use your lesson number to find the matching guide.
 
 | Classes | Study guide | What to learn |
 | --- | --- | --- |
