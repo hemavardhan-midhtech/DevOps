@@ -1,0 +1,283 @@
+# DevOps · Class directory
+
+[Learning journal](../README.md) · [Tools and workflows](Tools.md) · [SRE course](../SRE/docs/README.md) · [Daily log](../DAILY.md)
+
+**152 numbered classes and readings through AWS.** Choose a section to browse the lesson list. Open a class to see its main idea, a short explanation and a practical check. Each guide ends with a review question.
+
+![Course map from setup through the capstone](Map.svg)
+
+## Study by section
+
+| Section | Classes | Learning goal |
+| --- | --- | --- |
+| [01 · Start Here](../Start-Here/Classes.md) | 1–9 | Prepare the editor, shell and account for a first lab. |
+| [02 · Networking and tools](../Essentials/Classes.md) | 10–21 | Trace a browser request and ask a troubleshooting question with useful evidence. |
+| [03 · Linux](../Linux/Classes.md) | 22–39 | Check a web host from its operating system to the response sent to a browser. |
+| [04 · Bash](../Bash/Classes.md) | 40–50 | Turn individual Linux checks into a report that preserves warnings and failures. |
+| [05 · Git and GitHub](../Git/Classes.md) | 51–75 | Trace a change through staging, review, conflict resolution and verification. |
+| [06 · DevOps Lifecycle](../DevOps-Lifecycle/Classes.md) | 76–88 | Follow a requirement from a backlog item to a production check. |
+| [07 · AWS Cloud](../AWS/README.md) | 89–152 | Build a mental model of identity, networking, compute, storage and resilient services. |
+
+## Class directory
+
+Open a group below. Durations are rounded values from the [Udemy course](https://www.udemy.com/course/devops-for-beginners-docker-k8s-cloud-cicd-4-projects/).
+
+<details>
+<summary><strong>1–9 · Start Here</strong></summary>
+
+- [01 · What you will build](../Start-Here/Classes.md#class-01-what-you-will-build) · 11 min
+- [02 · Course roadmap](../Start-Here/Classes.md#class-02-course-roadmap) · 9 min
+- [03 · A DevOps engineer’s work](../Start-Here/Classes.md#class-03-a-devops-engineers-work) · 6 min
+- [04 · Tools, accounts and costs](../Start-Here/Classes.md#class-04-tools-accounts-and-costs) · 7 min
+- [05 · Windows setup](../Start-Here/Classes.md#class-05-windows-setup) · 3 min
+- [06 · macOS setup](../Start-Here/Classes.md#class-06-macos-setup) · 4 min
+- [07 · AWS account readiness](../Start-Here/Classes.md#class-07-aws-account-readiness) · 8 min
+- [08 · First server](../Start-Here/Classes.md#class-08-first-server) · 10 min
+- [09 · AI as a study partner](../Start-Here/Classes.md#class-09-ai-as-a-study-partner) · 7 min
+
+</details>
+
+<details>
+<summary><strong>10–21 · Networking and tools</strong></summary>
+
+- [10 · Getting oriented](../Essentials/Classes.md#class-10-getting-oriented) · 2 min
+- [11 · Learning through practice](../Essentials/Classes.md#class-11-learning-through-practice) · 3 min
+- [12 · Community support](../Essentials/Classes.md#class-12-community-support) · 1 min
+- [13 · Internet and networking](../Essentials/Classes.md#class-13-internet-and-networking) · 18 min
+- [14 · Application architecture](../Essentials/Classes.md#class-14-application-architecture) · 15 min
+- [15 · Domains and DNS](../Essentials/Classes.md#class-15-domains-and-dns) · 15 min
+- [16 · VS Code](../Essentials/Classes.md#class-16-vs-code) · 3 min
+- [17 · Using ChatGPT](../Essentials/Classes.md#class-17-using-chatgpt) · 8 min
+- [18 · Coding assistant access](../Essentials/Classes.md#class-18-coding-assistant-access) · 1 min
+- [19 · Alternative model providers](../Essentials/Classes.md#class-19-alternative-model-providers) · 5 min
+- [20 · AI-assisted troubleshooting](../Essentials/Classes.md#class-20-ai-assisted-troubleshooting) · 29 min
+- [21 · Writing effective questions](../Essentials/Classes.md#class-21-writing-effective-questions) · 2 min
+
+</details>
+
+<details>
+<summary><strong>22–39 · Linux</strong></summary>
+
+- [22 · Linux in DevOps](../Linux/Classes.md#class-22-linux-in-devops) · 6 min
+- [23 · Optional replay](../Linux/Classes.md#class-23-optional-replay) · 1 min
+- [24 · Kernel, shell and distribution](../Linux/Classes.md#class-24-kernel-shell-and-distribution) · 19 min
+- [25 · Linux virtual machine](../Linux/Classes.md#class-25-linux-virtual-machine) · 11 min
+- [26 · Required course notice](../Linux/Classes.md#class-26-required-course-notice) · 1 min
+- [27 · Begin the Nginx project](../Linux/Classes.md#class-27-begin-the-nginx-project) · 19 min
+- [28 · Service control](../Linux/Classes.md#class-28-service-control) · 9 min
+- [29 · File navigation](../Linux/Classes.md#class-29-file-navigation) · 20 min
+- [30 · Filesystem hierarchy](../Linux/Classes.md#class-30-filesystem-hierarchy) · 17 min
+- [31 · Publish the site](../Linux/Classes.md#class-31-publish-the-site) · 25 min
+- [32 · Editors, packages and sudo](../Linux/Classes.md#class-32-editors-packages-and-sudo) · 35 min
+- [33 · Permissions and ACLs](../Linux/Classes.md#class-33-permissions-and-acls) · 28 min
+- [34 · Users and groups](../Linux/Classes.md#class-34-users-and-groups) · 20 min
+- [35 · Archives and compression](../Linux/Classes.md#class-35-archives-and-compression) · 19 min
+- [36 · Processes](../Linux/Classes.md#class-36-processes) · 20 min
+- [37 · Network checks](../Linux/Classes.md#class-37-network-checks) · 26 min
+- [38 · System health](../Linux/Classes.md#class-38-system-health) · 19 min
+- [39 · First shell automation](../Linux/Classes.md#class-39-first-shell-automation) · 18 min
+
+</details>
+
+<details>
+<summary><strong>40–50 · Bash</strong></summary>
+
+- [40 · Shell and Bash](../Bash/Classes.md#class-40-shell-and-bash) · 6 min
+- [41 · Bash environment](../Bash/Classes.md#class-41-bash-environment) · 4 min
+- [42 · Before installing WSL](../Bash/Classes.md#class-42-before-installing-wsl) · 1 min
+- [43 · Ubuntu under WSL](../Bash/Classes.md#class-43-ubuntu-under-wsl) · 8 min
+- [44 · First Bash script](../Bash/Classes.md#class-44-first-bash-script) · 9 min
+- [45 · Variables and arguments](../Bash/Classes.md#class-45-variables-and-arguments) · 7 min
+- [46 · Arrays](../Bash/Classes.md#class-46-arrays) · 4 min
+- [47 · Loops](../Bash/Classes.md#class-47-loops) · 6 min
+- [48 · Writing reports](../Bash/Classes.md#class-48-writing-reports) · 7 min
+- [49 · Conditionals](../Bash/Classes.md#class-49-conditionals) · 8 min
+- [50 · Functions](../Bash/Classes.md#class-50-functions) · 6 min
+
+</details>
+
+<details>
+<summary><strong>51–75 · Git and GitHub</strong></summary>
+
+- [51 · Git workflow overview](../Git/Classes.md#class-51-git-workflow-overview) · 7 min
+- [52 · Optional Git replay](../Git/Classes.md#class-52-optional-git-replay) · 1 min
+- [53 · Version control](../Git/Classes.md#class-53-version-control) · 6 min
+- [54 · Why teams use Git](../Git/Classes.md#class-54-why-teams-use-git) · 7 min
+- [55 · Git installation](../Git/Classes.md#class-55-git-installation) · 4 min
+- [56 · Repository structure](../Git/Classes.md#class-56-repository-structure) · 7 min
+- [57 · Initialize a repository](../Git/Classes.md#class-57-initialize-a-repository) · 9 min
+- [58 · Author identity](../Git/Classes.md#class-58-author-identity) · 14 min
+- [59 · Adding files](../Git/Classes.md#class-59-adding-files) · 4 min
+- [60 · Status](../Git/Classes.md#class-60-status) · 9 min
+- [61 · Staging](../Git/Classes.md#class-61-staging) · 4 min
+- [62 · Committing](../Git/Classes.md#class-62-committing) · 5 min
+- [63 · History](../Git/Classes.md#class-63-history) · 9 min
+- [64 · Branches](../Git/Classes.md#class-64-branches) · 8 min
+- [65 · Switching branches](../Git/Classes.md#class-65-switching-branches) · 10 min
+- [66 · Merging](../Git/Classes.md#class-66-merging) · 5 min
+- [67 · GitHub introduction](../Git/Classes.md#class-67-github-introduction) · 6 min
+- [68 · GitHub features](../Git/Classes.md#class-68-github-features) · 8 min
+- [69 · Account setup](../Git/Classes.md#class-69-account-setup) · 9 min
+- [70 · Authentication](../Git/Classes.md#class-70-authentication) · 3 min
+- [71 · Linking a remote](../Git/Classes.md#class-71-linking-a-remote) · 10 min
+- [72 · Synchronizing changes](../Git/Classes.md#class-72-synchronizing-changes) · 6 min
+- [73 · Pushing commits](../Git/Classes.md#class-73-pushing-commits) · 4 min
+- [74 · Cloning](../Git/Classes.md#class-74-cloning) · 4 min
+- [75 · Pull requests](../Git/Classes.md#class-75-pull-requests) · 2 min
+
+</details>
+
+<details>
+<summary><strong>76–88 · DevOps Lifecycle</strong></summary>
+
+- [76 · Lifecycle overview](../DevOps-Lifecycle/Classes.md#class-76-lifecycle-overview) · 1 min
+- [77 · Optional lifecycle replay](../DevOps-Lifecycle/Classes.md#class-77-optional-lifecycle-replay) · 1 min
+- [78 · Software development lifecycle](../DevOps-Lifecycle/Classes.md#class-78-software-development-lifecycle) · 13 min
+- [79 · SDLC challenges](../DevOps-Lifecycle/Classes.md#class-79-sdlc-challenges) · 6 min
+- [80 · Agile delivery](../DevOps-Lifecycle/Classes.md#class-80-agile-delivery) · 9 min
+- [81 · Scrum framework](../DevOps-Lifecycle/Classes.md#class-81-scrum-framework) · 12 min
+- [82 · Scrum events and artifacts](../DevOps-Lifecycle/Classes.md#class-82-scrum-events-and-artifacts) · 13 min
+- [83 · Jira profile](../DevOps-Lifecycle/Classes.md#class-83-jira-profile) · 6 min
+- [84 · Jira Scrum project](../DevOps-Lifecycle/Classes.md#class-84-jira-scrum-project) · 18 min
+- [85 · DevOps responsibilities](../DevOps-Lifecycle/Classes.md#class-85-devops-responsibilities) · 11 min
+- [86 · Continuous integration](../DevOps-Lifecycle/Classes.md#class-86-continuous-integration) · 12 min
+- [87 · Continuous delivery](../DevOps-Lifecycle/Classes.md#class-87-continuous-delivery) · 7 min
+- [88 · Continuous deployment](../DevOps-Lifecycle/Classes.md#class-88-continuous-deployment) · 4 min
+
+</details>
+
+<details>
+<summary><strong>89–96 · AWS · Cloud fundamentals</strong></summary>
+
+- [89 · AWS section introduction](../AWS/classes/89-96-Foundations.md#class-89-aws-section-introduction) · 2 min
+- [90 · Cloud computing](../AWS/classes/89-96-Foundations.md#class-90-cloud-computing) · 7 min
+- [91 · Deployment models](../AWS/classes/89-96-Foundations.md#class-91-deployment-models) · 5 min
+- [92 · Traditional data centers](../AWS/classes/89-96-Foundations.md#class-92-traditional-data-centers) · 5 min
+- [93 · Service models](../AWS/classes/89-96-Foundations.md#class-93-service-models) · 6 min
+- [94 · Core cloud concepts](../AWS/classes/89-96-Foundations.md#class-94-core-cloud-concepts) · 6 min
+- [95 · Benefits and trade-offs](../AWS/classes/89-96-Foundations.md#class-95-benefits-and-trade-offs) · 7 min
+- [96 · Comparing providers](../AWS/classes/89-96-Foundations.md#class-96-comparing-providers) · 3 min
+
+</details>
+
+<details>
+<summary><strong>97–106 · AWS · Account, billing and CLI</strong></summary>
+
+- [97 · AWS accounts](../AWS/classes/97-106-Account-and-CLI.md#class-97-aws-accounts) · 4 min
+- [98 · Account setup](../AWS/classes/97-106-Account-and-CLI.md#class-98-account-setup) · 5 min
+- [99 · Free Tier and costs](../AWS/classes/97-106-Account-and-CLI.md#class-99-free-tier-and-costs) · 4 min
+- [100 · Account protection](../AWS/classes/97-106-Account-and-CLI.md#class-100-account-protection) · 6 min
+- [101 · MFA and passwords](../AWS/classes/97-106-Account-and-CLI.md#class-101-mfa-and-passwords) · 5 min
+- [102 · Ways to interact with AWS](../AWS/classes/97-106-Account-and-CLI.md#class-102-ways-to-interact-with-aws) · 8 min
+- [103 · Management Console](../AWS/classes/97-106-Account-and-CLI.md#class-103-management-console) · 9 min
+- [104 · Install the AWS CLI](../AWS/classes/97-106-Account-and-CLI.md#class-104-install-the-aws-cli) · 3 min
+- [105 · Use the AWS CLI](../AWS/classes/97-106-Account-and-CLI.md#class-105-use-the-aws-cli) · 4 min
+- [106 · VS Code and the CLI](../AWS/classes/97-106-Account-and-CLI.md#class-106-vs-code-and-the-cli) · 4 min
+
+</details>
+
+<details>
+<summary><strong>107–112 · AWS · Regions and IAM</strong></summary>
+
+- [107 · Regions and Availability Zones](../AWS/classes/107-112-Regions-and-IAM.md#class-107-regions-and-availability-zones) · 14 min
+- [108 · Identity and Access Management](../AWS/classes/107-112-Regions-and-IAM.md#class-108-identity-and-access-management) · 7 min
+- [109 · Users, groups and roles](../AWS/classes/107-112-Regions-and-IAM.md#class-109-users-groups-and-roles) · 9 min
+- [110 · IAM user and group exercise](../AWS/classes/107-112-Regions-and-IAM.md#class-110-iam-user-and-group-exercise) · 8 min
+- [111 · Sign-in and role creation](../AWS/classes/107-112-Regions-and-IAM.md#class-111-sign-in-and-role-creation) · 5 min
+- [112 · IAM policies](../AWS/classes/107-112-Regions-and-IAM.md#class-112-iam-policies) · 10 min
+
+</details>
+
+<details>
+<summary><strong>113–119 · AWS · S3, websites and EBS</strong></summary>
+
+- [113 · S3 object storage](../AWS/classes/113-119-Storage.md#class-113-s3-object-storage) · 7 min
+- [114 · Availability, durability and replication](../AWS/classes/113-119-Storage.md#class-114-availability-durability-and-replication) · 6 min
+- [115 · Storage classes](../AWS/classes/113-119-Storage.md#class-115-storage-classes) · 10 min
+- [116 · Bucket demonstration](../AWS/classes/113-119-Storage.md#class-116-bucket-demonstration) · 7 min
+- [117 · Static website concepts](../AWS/classes/113-119-Storage.md#class-117-static-website-concepts) · 12 min
+- [118 · Static website lab](../AWS/classes/113-119-Storage.md#class-118-static-website-lab) · 9 min
+- [119 · Elastic Block Store](../AWS/classes/113-119-Storage.md#class-119-elastic-block-store) · 6 min
+
+</details>
+
+<details>
+<summary><strong>120–124 · AWS · VPC networking</strong></summary>
+
+- [120 · Networking overview](../AWS/classes/120-124-Networking.md#class-120-networking-overview) · 1 min
+- [121 · Virtual Private Cloud](../AWS/classes/120-124-Networking.md#class-121-virtual-private-cloud) · 4 min
+- [122 · Routes, internet gateways and NAT](../AWS/classes/120-124-Networking.md#class-122-routes-internet-gateways-and-nat) · 8 min
+- [123 · Design public and private subnets](../AWS/classes/120-124-Networking.md#class-123-design-public-and-private-subnets) · 10 min
+- [124 · Security groups and network ACLs](../AWS/classes/120-124-Networking.md#class-124-security-groups-and-network-acls) · 6 min
+
+</details>
+
+<details>
+<summary><strong>125–132 · AWS · EC2 and React</strong></summary>
+
+- [125 · AWS compute choices](../AWS/classes/125-132-Compute.md#class-125-aws-compute-choices) · 4 min
+- [126 · Virtual machines](../AWS/classes/125-132-Compute.md#class-126-virtual-machines) · 6 min
+- [127 · EC2 fundamentals](../AWS/classes/125-132-Compute.md#class-127-ec2-fundamentals) · 4 min
+- [128 · EC2 components](../AWS/classes/125-132-Compute.md#class-128-ec2-components) · 6 min
+- [129 · Instance families and sizes](../AWS/classes/125-132-Compute.md#class-129-instance-families-and-sizes) · 9 min
+- [130 · First instance launch](../AWS/classes/125-132-Compute.md#class-130-first-instance-launch) · 14 min
+- [131 · SSH and the HTTP service](../AWS/classes/125-132-Compute.md#class-131-ssh-and-the-http-service) · 8 min
+- [132 · Run a React site on a VM](../AWS/classes/125-132-Compute.md#class-132-run-a-react-site-on-a-vm) · 19 min
+
+</details>
+
+<details>
+<summary><strong>133–137 · AWS · RDS and EpicBooks</strong></summary>
+
+- [133 · Data types and storage](../AWS/classes/133-137-Databases.md#class-133-data-types-and-storage) · 5 min
+- [134 · Relational databases](../AWS/classes/133-137-Databases.md#class-134-relational-databases) · 5 min
+- [135 · Managed databases with RDS](../AWS/classes/133-137-Databases.md#class-135-managed-databases-with-rds) · 7 min
+- [136 · RDS setup](../AWS/classes/133-137-Databases.md#class-136-rds-setup) · 12 min
+- [137 · EpicBooks monolith deployment](../AWS/classes/133-137-Databases.md#class-137-epicbooks-monolith-deployment) · 25 min
+
+</details>
+
+<details>
+<summary><strong>138–145 · AWS · Scaling and load balancing</strong></summary>
+
+- [138 · Why scale automatically](../AWS/classes/138-145-Scaling.md#class-138-why-scale-automatically) · 7 min
+- [139 · EC2 Auto Scaling groups](../AWS/classes/138-145-Scaling.md#class-139-ec2-auto-scaling-groups) · 4 min
+- [140 · Scaling policies](../AWS/classes/138-145-Scaling.md#class-140-scaling-policies) · 8 min
+- [141 · Launch templates and older configurations](../AWS/classes/138-145-Scaling.md#class-141-launch-templates-and-older-configurations) · 6 min
+- [142 · Load balancing basics](../AWS/classes/138-145-Scaling.md#class-142-load-balancing-basics) · 3 min
+- [143 · Elastic Load Balancing choices](../AWS/classes/138-145-Scaling.md#class-143-elastic-load-balancing-choices) · 5 min
+- [144 · Listeners, target groups and health](../AWS/classes/138-145-Scaling.md#class-144-listeners-target-groups-and-health) · 5 min
+- [145 · Instructor update before deployment](../AWS/classes/138-145-Scaling.md#class-145-instructor-update-before-deployment) · 1 min
+
+</details>
+
+<details>
+<summary><strong>146–152 · AWS · Two-tier and three-tier applications</strong></summary>
+
+- [146 · Two-tier deployment](../AWS/classes/146-152-Applications.md#class-146-two-tier-deployment) · 1 h 10 min
+- [147 · Debug the two-tier deployment](../AWS/classes/146-152-Applications.md#class-147-debug-the-two-tier-deployment) · 16 min
+- [148 · High availability I · Identify failure points](../AWS/classes/146-152-Applications.md#class-148-high-availability-i-identify-failure-points) · 30 min
+- [149 · High availability II · Replace application instances](../AWS/classes/146-152-Applications.md#class-149-high-availability-ii-replace-application-instances) · 38 min
+- [150 · High availability III · Database recovery](../AWS/classes/146-152-Applications.md#class-150-high-availability-iii-database-recovery) · 20 min
+- [151 · Book Review architecture](../AWS/classes/146-152-Applications.md#class-151-book-review-architecture) · 11 min
+- [152 · Deploy the Book Review application](../AWS/classes/146-152-Applications.md#class-152-deploy-the-book-review-application) · 1 h 24 min
+
+</details>
+
+## Matching older notes to the player
+
+Udemy added nine setup classes before Essentials. For the original classes 1–79, **add nine** to find the current number. The [December 16 course outline](../README.md#course-progress) uses the updated numbering. Older PDFs, project records and daily log entries retain their original references.
+
+| Topic | Original | Current |
+| --- | --- | --- |
+| Essentials | 1–12 | 10–21 |
+| Linux | 13–30 | 22–39 |
+| Bash | 31–41 | 40–50 |
+| Git | 42–66 | 51–75 |
+| Lifecycle | 67–79 | 76–88 |
+
+## Scope
+
+These original summaries use the December 16, 2026 course sidebar, earlier lesson notes and repository examples. They are study aids, not a transcript. Practice prompts describe suggested work. The exact instructor notices in classes 26, 42 and 145 should be read in Udemy. For AWS classes 148–150 the focus of each part is suggested. Quizzes are excluded. [AWS assignments](../AWS/Assignments.md) are separate.
+
+The new setup section remains unreviewed. Sections 2–6 are completed, AWS is in progress and [sections 8–14](Tools.md#coming-up) are on the roadmap.

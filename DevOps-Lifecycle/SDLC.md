@@ -1,12 +1,12 @@
 # Software development lifecycle
 
-[Section 5](README.md) · Lessons 67–70 · [Next: Agile](Agile.md)
+[Section 6](README.md) · Lessons 76–79 · [Next: Agile](Agile.md)
 
-## 67–68 · Introduction and optional replay
+## 76–77 · Introduction and optional replay
 
 Start with a user need. An operator wants one trustworthy summary of each scheduled server check. Use the optional replay to review where a team should catch a problem before it reaches users.
 
-## 69 · How a change reaches users
+## 78 · How a change reaches users
 
 **The SDLC connects a requirement to evidence that the delivered change works.** Teams may combine or revisit these activities. This example groups them into six stages.
 
@@ -21,7 +21,7 @@ Start with a user need. An operator wants one trustworthy summary of each schedu
 | Deploy | Install one scheduled entry in the lab | One matching entry in `crontab -l` |
 | Operate | Compare reports and backups across two intervals | Timestamps, complete summaries and matching backups |
 
-## 70 · Where problems enter the lifecycle
+## 79 · Where problems enter the lifecycle
 
 - **Unclear requirements.** “The script works” leaves overlap undefined. Specify the expected result when a second run starts.
 - **Late feedback.** A single manual run cannot expose every scheduling problem. Add the [lock exercise](../Bash/Cron-and-Troubleshooting.md) during testing.

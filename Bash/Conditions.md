@@ -1,6 +1,6 @@
 # Conditions and exit codes
 
-[Topic index](README.md) · Lesson 40
+[Topic index](README.md) · Lesson 49
 
 Decide what should happen at the exact limit before writing the alert. The two practice scripts intentionally illustrate different comparisons.
 

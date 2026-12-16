@@ -1,5 +1,7 @@
 # Linux for DevOps
 
+[Course index](../Course/README.md) · [Classes 22–39](Classes.md) · [Previous section](../Essentials/README.md) · [Next section](../Bash/README.md)
+
 [Learning journal](../README.md) · [Course notes](../Sessions.md#linux) · [Illustrated Linux guide (PDF)](docs/Linux-for-DevOps.pdf)
 
 **A website is unavailable. Where do you start?** Use the checks below to identify the host, inspect its resources and trace a request from the listening port to the application.

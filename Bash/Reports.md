@@ -1,6 +1,6 @@
 # Reports and redirection
 
-[Topic index](README.md) · Lesson 39
+[Topic index](README.md) · Lesson 48
 
 A report should still show why a check failed when nobody was watching the terminal.
 

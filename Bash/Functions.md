@@ -1,6 +1,6 @@
 # Functions and combined results
 
-[Topic index](README.md) · Lesson 41
+[Topic index](README.md) · Lesson 50
 
 A function names a reusable check. Use `local` to keep its temporary values separate. Use `return` to give the caller a status and let the remaining checks run.
 

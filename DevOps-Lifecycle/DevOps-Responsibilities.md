@@ -1,6 +1,6 @@
 # What a DevOps engineer does
 
-[Section 5](README.md) · Lesson 76 · [Previous · Jira](Jira.md) · [Next · CI/CD](CI-CD.md)
+[Section 6](README.md) · Lesson 85 · [Previous · Jira](Jira.md) · [Next · CI/CD](CI-CD.md)
 
 **A change is easier to operate when the team knows what changed, how it was tested and how to recover.** DevOps engineers help developers and operators build those checks into everyday work.
 

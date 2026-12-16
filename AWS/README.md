@@ -1,5 +1,7 @@
 # AWS Cloud · Section 7
 
+[Course index](../Course/README.md) · [Tools and workflows](../Course/Tools.md) · [Previous section](../DevOps-Lifecycle/README.md)
+
 **In progress since December 16, 2026** · 64 numbered classes · 11 h 8 min on Udemy
 
 [Open the course](https://www.udemy.com/course/devops-for-beginners-docker-k8s-cloud-cicd-4-projects/) · [Seven assignments](Assignments.md) · [Learning journal](../README.md)
@@ -37,7 +39,7 @@ flowchart TD
 
 ## Study notes and limits
 
-- The December 16 player shows **Start Here** before Essentials. AWS is now Section 7. Earlier study notes keep the numbers used when they were written.
+- The December 16 player shows **Start Here** before Essentials. AWS is now Section 7. Earlier PDFs and daily entries retain their [original numbers](../Course/README.md#matching-older-notes-to-the-player).
 - The class sequence and rounded durations come from the signed-in Udemy outline. These are original topic summaries and practice prompts. They do not reproduce the videos or establish completion.
 - **Before lesson 146**, open the instructor’s update in 145. Its exact instructions were unavailable in the outline. The focus areas for 148–150 are suggested study topics.
 - Quizzes are omitted. The assignments are practice briefs, separate from the numbered lessons.

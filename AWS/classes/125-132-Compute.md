@@ -2,55 +2,84 @@
 
 [Previous](120-124-Networking.md) · [AWS index](../README.md) · [Assignments](../Assignments.md) · [Next](133-137-Databases.md)
 
-**Lessons 125–132** · Explain why a running VM can still serve a broken website.
+**Learning goal** — Explain why a running VM can still serve a broken website.
 
-## 125 · AWS compute choices
+Classes 125–132 · AWS in progress · [Course index](../../Course/README.md)
 
-*4min* · EC2 provides virtual machines. Containers package an application and its dependencies. Lambda runs code in response to events. Choose by runtime requirements, control, scaling and operational effort.
+## Class 125 AWS compute choices
+
+*4 min* · **EC2 provides virtual machines.**
+
+Containers package an application and its dependencies. Lambda runs code in response to events. Choose by runtime requirements, control, scaling and operational effort.
 
 **Practice** — Compare hosting a long-running web process with reacting to a new report upload. Decide who manages the operating system in each design.
 
-## 126 · Virtual machines
+## Class 126 Virtual machines
 
-*6min* · A virtual machine has its own guest operating system, virtual CPUs, memory, network interfaces and storage. Its resources come from an underlying host.
+*6 min* · **A virtual machine has its own guest operating system, virtual CPUs, memory, network interfaces and storage.**
+
+Its resources come from an underlying host.
 
 **Practice** — Compare `uname -sr`, `nproc` and `free -h` on the intended machine. Record which environment produced each reading.
 
-## 127 · EC2 fundamentals
+## Class 127 EC2 fundamentals
 
-*4min* · An EC2 instance is a virtual server launched from an image. Stopping an EBS-backed instance can leave storage charges. Terminating it can delete volumes according to their settings.
+*4 min* · **An EC2 instance is a virtual server launched from an image.**
+
+Stopping an EBS-backed instance can leave storage charges. Terminating it can delete volumes according to their settings.
 
 **Practice** — Before changing state, identify durable data, attached storage and any address the application depends on.
 
-## 128 · EC2 components
+## Class 128 EC2 components
 
-*6min* · An AMI supplies the starting image. Instance type sets capacity. Subnet, security groups and addresses control connectivity. A role provides application access to AWS. User data can automate initial setup.
+*6 min* · **An AMI supplies the starting image.**
+
+Instance type sets capacity. Subnet, security groups and addresses control connectivity. A role provides application access to AWS. User data can automate initial setup.
 
 **Practice** — Write a launch checklist. Keep credentials out of user data. Decide which settings must be identical when replacing an instance.
 
-## 129 · Instance families and sizes
+## Class 129 Instance families and sizes
 
-*9min* · General-purpose, compute-optimized and memory-optimized families target different constraints. Select capacity from measurements. Burstable types also require attention to sustained CPU demand.
+*9 min* · **General-purpose, compute-optimized and memory-optimized families target different constraints.**
+
+Select capacity from measurements. Burstable types also require attention to sustained CPU demand.
 
 **Practice** — Compare latency, CPU, memory and storage wait during a test. A larger CPU will not resolve every slow database call.
 
-## 130 · First instance launch
+## Class 130 First instance launch
 
-*14min* · Review Region, image, type, networking, storage and cost together. Wait for status checks, then independently verify that the application is ready.
+*14 min* · **Review Region, image, type, networking, storage and cost together.**
+
+Wait for status checks, then independently verify that the application is ready.
 
 **Practice** — Record the intended access method, expected service port and teardown plan. A running instance can still have an unavailable web server.
 
-## 131 · SSH and the HTTP service
+## Class 131 SSH and the HTTP service
 
-*8min* · Remote access depends on the image’s login user, the approved access path and correct credentials. The Apache service commonly uses `httpd` on Amazon Linux and `apache2` on Ubuntu.
+*8 min* · **Remote access depends on the image’s login user, the approved access path and correct credentials.**
+
+The Apache service commonly uses `httpd` on Amazon Linux and `apache2` on Ubuntu.
 
 **Practice** — On your authorized lab host, check `systemctl is-active httpd` or its Ubuntu equivalent. Compare `curl -I http://127.0.0.1/` with the intended site URL.
 
-## 132 · Run a React site on a VM
+## Class 132 Run a React site on a VM
 
-*19min* · Use the project’s build command to produce browser assets. Configure the web server to serve the actual output directory. A development server and a production static build have different operating requirements.
+*19 min* · **Use the project’s build command to produce browser assets.**
+
+Configure the web server to serve the actual output directory. A development server and a production static build have different operating requirements.
 
 **Practice** — Verify the page, JavaScript bundle, CSS and a refreshed client-side route. A blank page with HTTP 200 can mean the assets failed to load.
+
+## Check your understanding
+
+What does a local HTTP 200 leave untested?
+
+<details>
+<summary>Show answer</summary>
+
+The public route, hostname, TLS, browser assets and application behavior can still fail.
+
+</details>
 
 ## AWS references
 

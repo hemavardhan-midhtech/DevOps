@@ -1,6 +1,6 @@
 # Arrays and loops
 
-[Topic index](README.md) · Lessons 37–38
+[Topic index](README.md) · Lessons 46–47
 
 An array holds several values. A loop applies the same action to each one. Use this pattern when monitoring several directories.
 

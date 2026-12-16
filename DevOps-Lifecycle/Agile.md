@@ -1,6 +1,6 @@
 # Agile software development
 
-[Section 5](README.md) · Lesson 71 · [Next: Scrum](Scrum.md)
+[Section 6](README.md) · Lesson 80 · [Next: Scrum](Scrum.md)
 
 **Deliver a small useful change, observe what happens and use the result to decide what to do next.** The team can change its plan while keeping the user’s goal in view.
 

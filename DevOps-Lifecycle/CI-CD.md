@@ -1,10 +1,10 @@
 # Continuous integration, delivery and deployment
 
-[Section 5](README.md) · Lessons 77–79 · [Previous · DevOps responsibilities](DevOps-Responsibilities.md)
+[Section 6](README.md) · Lessons 86–88 · [Previous · DevOps responsibilities](DevOps-Responsibilities.md)
 
 ![CI checks feed two alternative release paths, one with a release decision and one automated](images/CI-CD.svg)
 
-## 77 · Continuous integration
+## 86 · Continuous integration
 
 **Integrate small changes frequently and test each change automatically.** If a check fails, fix the problem before promoting that revision. For the monitor, run these checks from the repository root in Bash on Linux or WSL.
 
@@ -20,11 +20,11 @@
 
 The syntax check looks for parsing errors. The [offline test](../Projects/server-health/test.sh) checks healthy, warning and failed scenarios. Running these commands locally demonstrates the checks a CI system could run.
 
-## 78 · Continuous delivery
+## 87 · Continuous delivery
 
 Keep a tested version ready to release. For example, package the scripts from one commit, verify them in a staging environment and record the rollback version. A team member can decide when to promote that version to production.
 
-## 79 · Continuous deployment
+## 88 · Continuous deployment
 
 An eligible change goes to production automatically after all required checks pass. The team needs reliable tests, monitoring and a recovery procedure. For this monitor, verify that the next scheduled report arrives and contains one complete summary.
 

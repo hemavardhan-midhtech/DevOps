@@ -1,5 +1,7 @@
 # Git & GitHub for DevOps
 
+[Course index](../Course/README.md) · [Classes 51–75](Classes.md) · [Previous section](../Bash/README.md) · [Next section](../DevOps-Lifecycle/README.md)
+
 [Learning journal](../README.md) · [Course notes](Course.md#git-and-github) · [Git mini-project](Server-Health-Mini-Project.md)
 
 **What changed, who reviewed it, and how can we verify it?** Follow a disk warning rule from a local edit through two pull requests, then use Git history to investigate the result.

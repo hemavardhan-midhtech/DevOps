@@ -1,6 +1,6 @@
 # Write and run a first health check
 
-[Topic index](README.md) · Lesson 35
+[Topic index](README.md) · Lesson 44
 
 Start with two read-only checks. Paste this block into Bash. It creates a script in a temporary directory and prints a short report.
 

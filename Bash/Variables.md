@@ -1,6 +1,6 @@
 # Variables and arguments
 
-[Topic index](README.md) · Lesson 36
+[Topic index](README.md) · Lesson 45
 
 A variable gives a setting a name. Assign it before building values that depend on it. Use quotes when reading it so spaces stay together.
 

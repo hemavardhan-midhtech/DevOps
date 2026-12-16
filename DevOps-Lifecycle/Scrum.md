@@ -1,8 +1,8 @@
 # Scrum framework and its elements
 
-[Section 5](README.md) · Lessons 72–73 · [Previous: Agile](Agile.md)
+[Section 6](README.md) · Lessons 81–82 · [Previous: Agile](Agile.md)
 
-## 72 · How Scrum works
+## 81 · How Scrum works
 
 **Scrum helps a team inspect results and adapt its plan while working toward a shared goal.** Transparency makes progress visible, inspection reveals gaps and adaptation changes the plan. The five values are commitment, focus, openness, respect and courage.
 
@@ -16,7 +16,7 @@
 | Scrum Master | Help the team understand Scrum and improve its effectiveness | Help remove a blocker preventing a repeatable test |
 | Developers | Plan and deliver a usable Increment that meets the Definition of Done | Implement locking, test it and document how to run it |
 
-## 73 · Events, artifacts and commitments
+## 82 · Events, artifacts and commitments
 
 The **Sprint** lasts one month or less and contains the other four events. The time limits below are maximums for a one-month Sprint. Shorter Sprints usually have shorter planning, review and retrospective meetings.
 

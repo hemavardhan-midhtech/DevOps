@@ -1,12 +1,12 @@
 # Jira and sprint planning
 
-[Section 5](README.md) · [Previous · Scrum](Scrum.md) · [Next · DevOps responsibilities](DevOps-Responsibilities.md)
+[Section 6](README.md) · [Previous · Scrum](Scrum.md) · [Next · DevOps responsibilities](DevOps-Responsibilities.md)
 
-## 74 · Account and profile
+## 83 · Account and profile
 
 Use the account invited to the correct Jira site. Check the display name teammates will see, the time zone used for planning and your notification preferences. Confirm you can access the team’s workspace and board before creating new work.
 
-## 75 · Organize a Scrum project
+## 84 · Organize a Scrum project
 
 **Start with an outcome the team can verify.** In this example the operator needs one trustworthy health report every five minutes.
 

@@ -1,11 +1,12 @@
 # DevOps & Site Reliability Engineering
 
-I’m learning how to run a Linux service, automate health checks with Bash, and use Git to review and test changes.
+[Class directory](Course/README.md) · [Tools and workflows](Course/Tools.md) · [Projects](#projects) · [SRE course](SRE/docs/README.md) · [Daily log](DAILY.md)
 
-[Projects](#projects) · [Course progress](#course-progress) · [SRE notes](#sre-notes) · [Reference library](#reference-library) · [Daily log](DAILY.md)
+[![Course path from local setup to the capstone. Sections 2 to 6 completed, AWS in progress.](Course/Map.svg)](Course/README.md)
 
-> **Learning progress · AWS Cloud in progress**<br>
-> Five sections completed. [AWS Cloud](AWS/README.md) is Section 7 in the updated Udemy course.
+**Currently studying [AWS Cloud](AWS/README.md)** · Jump to [classes 89–152](AWS/README.md) or [seven practice assignments](AWS/Assignments.md).
+
+**New here?** Start with the [Linux host checks](Linux/README.md), see how [Bash automates them](Bash/README.md), then follow the [Git review](Git/Server-Health-Mini-Project.md) that changed a warning threshold.
 
 ## Projects
 
@@ -46,17 +47,17 @@ Two branches changed the same disk warning threshold. [PR #1](https://github.com
 
 [DevOps for Beginners on Udemy](https://www.udemy.com/course/devops-for-beginners-docker-k8s-cloud-cicd-4-projects/) · [12-week study plan (PDF)](Resources/DevOps-Study-Guide.pdf) · [Daily log](DAILY.md)
 
-| Section | Topic | Progress | Study material |
+| Classes | Topic | Progress | Study material |
 | --- | --- | --- | --- |
-| 01 | Start Here | Unreviewed | Added in the current outline |
-| 02 | [Networking and tools](Sessions.md#essentials) | Completed | [Guide (PDF)](Essentials/docs/Networking-and-Tools.pdf) |
-| 03 | [Linux](Linux/README.md) | Completed | [Guide (PDF)](Linux/docs/Linux-for-DevOps.pdf) |
-| 04 | [Bash](Bash/README.md) | Completed | [Guide (PDF)](Bash/docs/Bash-Scripting.pdf) |
-| 05 | [Git and GitHub](Git/README.md) | Lessons completed | [Commands (HTML)](Git/Git_Commands_Color_Enhanced.html) |
-| 06 | [DevOps Lifecycle](DevOps-Lifecycle/README.md) | Completed | [Scrum](DevOps-Lifecycle/Scrum.md) · [Jira](DevOps-Lifecycle/Jira.md) · [CI/CD](DevOps-Lifecycle/CI-CD.md) |
-| 07 | [AWS Cloud](AWS/README.md) | **In progress** | [Classes 89–152](AWS/README.md) · [Assignments](AWS/Assignments.md) |
+| [1–9](Start-Here/Classes.md) | [Start Here](Start-Here/README.md) | Unreviewed | [Setup guide](Start-Here/Classes.md) |
+| [10–21](Essentials/Classes.md) | [Networking and tools](Essentials/README.md) | Completed | [Guide (PDF)](Essentials/docs/Networking-and-Tools.pdf) |
+| [22–39](Linux/Classes.md) | [Linux](Linux/README.md) | Completed | [Guide (PDF)](Linux/docs/Linux-for-DevOps.pdf) |
+| [40–50](Bash/Classes.md) | [Bash](Bash/README.md) | Completed | [Guide (PDF)](Bash/docs/Bash-Scripting.pdf) |
+| [51–75](Git/Classes.md) | [Git and GitHub](Git/README.md) | Lessons completed | [Commands (HTML)](Git/Git_Commands_Color_Enhanced.html) |
+| [76–88](DevOps-Lifecycle/Classes.md) | [DevOps Lifecycle](DevOps-Lifecycle/README.md) | Completed | [Scrum](DevOps-Lifecycle/Scrum.md) · [Jira](DevOps-Lifecycle/Jira.md) · [CI/CD](DevOps-Lifecycle/CI-CD.md) |
+| [89–152](AWS/README.md) | [AWS Cloud](AWS/README.md) | **In progress** | [Classes 89–152](AWS/README.md) · [Assignments](AWS/Assignments.md) |
 
-Earlier numbering · [Lessons 1–41](Sessions.md) · [Lessons 42–79](Git/Course.md)
+[Browse all 152 classes](Course/README.md#class-directory) · [Match older lesson numbers](Course/README.md#matching-older-notes-to-the-player)
 
 <details>
 <summary>View the Scrum example for the monitoring project</summary>

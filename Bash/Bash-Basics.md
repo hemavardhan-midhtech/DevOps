@@ -1,6 +1,6 @@
 # Bash basics and WSL
 
-[Topic index](README.md) · Lessons 31, 32 and 34
+[Topic index](README.md) · Lessons 40, 41 and 43
 
 The terminal is the window where you type. The shell reads commands. Bash is a shell that also supports scripts, arrays and functions. WSL runs a Linux environment on Windows.
 

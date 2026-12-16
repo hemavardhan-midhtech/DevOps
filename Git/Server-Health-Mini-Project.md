@@ -1,6 +1,6 @@
 # Git mini-project · Disk warning thresholds
 
-**Both GitHub pull requests merged** · [Git lessons 42–66](Course.md) · [Monitor](../Projects/server-health/README.md) · [SRE scenario 3](../SRE/docs/SRE-Real-World-Scenarios.md)
+**Both GitHub pull requests merged** · [Git lessons 51–75](Course.md) · [Monitor](../Projects/server-health/README.md) · [SRE scenario 3](../SRE/docs/SRE-Real-World-Scenarios.md)
 
 ## Published workflow · December 15, 2026
 
