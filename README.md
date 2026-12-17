@@ -4,7 +4,7 @@
 
 [![Course path from local setup to the capstone. Sections 2 to 6 completed, AWS in progress.](Course/Map.svg)](Course/README.md)
 
-**AWS progress** · Completed through [121 · Virtual Private Cloud](AWS/classes/120-124-Networking.md#class-121-virtual-private-cloud) · 33 of 64 classes · [Next · 122 · Routes, internet gateways and NAT](AWS/classes/120-124-Networking.md#class-122-routes-internet-gateways-and-nat)
+**AWS progress** · Completed through [131 · SSH and Apache](AWS/classes/125-132-Compute.md#class-131-ssh-and-the-http-service) · 43 of 64 classes · [Next · 132 · React on a VM](AWS/classes/125-132-Compute.md#class-132-run-a-react-site-on-a-vm)
 
 [AWS overview](AWS/README.md) · [All AWS classes](AWS/classes/README.md) · [Practice assignments](AWS/Assignments.md)
 

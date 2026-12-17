@@ -1,183 +1,57 @@
-# EC2 (Elastic Compute Cloud)
+# Amazon EC2 · Elastic Compute Cloud
 
-## What is EC2?
+[Compute classes](classes/125-132-Compute.md) · [SSH and Apache](classes/125-132-Compute.md#class-131-ssh-and-the-http-service) · [Networking](classes/120-124-Networking.md)
 
-Amazon EC2 provides scalable virtual servers in the cloud.
+An EC2 instance is a virtual server. For the course web server, distinguish the path an administrator uses to reach Linux from the path a visitor uses to reach the application.
 
-Used to host:
+## EC2 Architecture
 
-* Applications
-* APIs
-* Jenkins
-* Docker
-* Kubernetes Nodes
+![Visitors reach the application through a load balancer. Administrators have a separate optional bastion path.](architecture-diagrams/vpc-subnets.svg)
 
----
+| Path | Common port | What a successful connection establishes |
+| --- | --- | --- |
+| SSH | TCP 22 | An authorized user can open a shell. |
+| HTTP | TCP 80 | An HTTP server answers. Check the response body too. |
+| HTTPS | TCP 443 | The client can negotiate TLS and request the site. |
 
-# EC2 Architecture
+## Key components
 
-User
-↓
-Internet
-↓
-Security Group
-↓
-EC2 Instance
+- **AMI and instance type** determine the starting image and available compute. [Compare families](classes/125-132-Compute.md#class-129-instance-families-and-sizes).
+- **Security groups** filter traffic on network interfaces. Network ACLs filter traffic at subnet boundaries.
+- **Key pair** supports OS login. An instance role supports access to AWS services.
+- **Elastic IP** is an allocated public IPv4 address that can be associated with a supported resource. Review charges while allocated.
+- **Elastic Block Store (EBS)** provides persistent volumes. [Review volume retention and recovery](classes/113-119-Storage.md#class-119-elastic-block-store).
 
----
+## EC2 Lifecycle
 
-# Key Components
+A new instance moves from pending to running. An EBS-backed instance can stop and start again. Termination permanently ends that instance. [Compare reboot, stop and termination](classes/125-132-Compute.md#class-127-ec2-fundamentals).
 
-## AMI
+## AWS CLI commands
 
-Amazon Machine Image
-
-Templates used to launch instances.
-
-Examples:
-
-* Ubuntu
-* Amazon Linux
-* RedHat
-
----
-
-## Instance Types
-
-General Purpose:
-
-t2.micro
-
-Compute Optimized:
-
-c5.large
-
-Memory Optimized:
-
-r5.large
-
----
-
-## Security Groups
-
-Virtual Firewall.
-
-Controls:
-
-* Inbound Traffic
-* Outbound Traffic
-
-Example:
-
-SSH → Port 22
-
-HTTP → Port 80
-
-HTTPS → Port 443
-
----
-
-## Key Pair
-
-Used for SSH access.
-
-Public Key
-
-Private Key
-
----
-
-## Elastic IP
-
-Static Public IP.
-
----
-
-## EBS
-
-Elastic Block Storage
-
-Persistent storage attached to EC2.
-
----
-
-# EC2 Lifecycle
-
-Pending
-↓
-Running
-↓
-Stopping
-↓
-Stopped
-↓
-Terminated
-
----
-
-# AWS CLI Commands
-
-Launch Instance:
+For an existing authorized profile, replace the example Region if needed. This read-only query displays instance IDs, types and states locally.
 
 ```bash
-aws ec2 run-instances
+aws ec2 describe-instances --profile lab --region ap-south-1 \
+  --query 'Reservations[].Instances[].[InstanceId,InstanceType,State.Name]' --output table
 ```
 
-List Instances:
+| Operation | Before using it |
+| --- | --- |
+| `run-instances` | Review AMI, type, network, storage, access and cost. |
+| `stop-instances` | Verify the instance IDs and impact on users. |
+| `start-instances` | Confirm addressing and application readiness after startup. |
+| `terminate-instances` | Confirm the exact IDs, authorization, backups and volume deletion settings. |
 
-```bash
-aws ec2 describe-instances
-```
+## SSH Access
 
-Stop Instance:
+[Class 131](classes/125-132-Compute.md#class-131-ssh-and-the-http-service) covers the private key, AMI username, Apache installation, service status and HTTP tests.
 
-```bash
-aws ec2 stop-instances
-```
+## Interview questions
 
-Start Instance:
+**Can EC2 pass status checks while a site is down?** Yes. Apache may have failed or the site may point to the wrong document root.
 
-```bash
-aws ec2 start-instances
-```
+**Can a VM reach S3 using an SSH key?** AWS API access requires an authorized identity such as a role session. The OS key authenticates the SSH login.
 
-Terminate Instance:
+## Hands-on lab
 
-```bash
-aws ec2 terminate-instances
-```
-
----
-
-# SSH Access
-
-```bash
-ssh -i key.pem ubuntu@public-ip
-```
-
----
-
-# Interview Questions
-
-Q: Difference between Security Group and NACL?
-
-A: Security Group is instance-level. NACL is subnet-level.
-
-Q: What is AMI?
-
-A: Template used to launch EC2 instances.
-
-Q: What is EBS?
-
-A: Persistent block storage for EC2.
-
----
-
-# Hands-On Lab
-
-1. Launch EC2
-2. Create Key Pair
-3. Configure Security Group
-4. SSH into Instance
-5. Install Nginx
-6. Create AMI
+Use the [launch checklist](classes/125-132-Compute.md#class-130-first-instance-launch), connect through your approved access path and verify Apache locally and from the intended client. As an optional extension, compare with Nginx on a separate test instance or port. If creating a reusable AMI, remove sensitive data first and account for retained snapshots.

@@ -4,7 +4,7 @@
 
 **Learning goal** — Trace a request across subnets and access controls.
 
-Classes 120–121 completed · [Next class · 122](#class-122-routes-internet-gateways-and-nat) · [Course index](../../Course/README.md)
+Classes 120–124 completed · [EC2 and React](125-132-Compute.md) · [Course index](../../Course/README.md)
 
 ## Topics
 
@@ -94,6 +94,17 @@ flowchart TD
 
 The most specific matching route wins. [Compare the incoming web request](../architecture-diagrams/Diagrams.md#1-public-and-private-subnets-in-a-vpc) · [AWS routing examples](https://docs.aws.amazon.com/vpc/latest/userguide/route-table-options.html)
 
+### Follow the destination
+
+| Component | Job | Common mistake |
+| --- | --- | --- |
+| Subnet association | Selects the subnet’s route table, using the VPC main table if there is no explicit association | Editing a table the subnet never uses |
+| Internet gateway (IGW) | Connects the VPC to the internet | Assuming a route alone gives a VM a public IPv4 address |
+| Public NAT gateway | Translates outbound connections for private resources and passes back replies | Expecting unsolicited inbound SSH through NAT |
+| Default IPv4 route | Matches destinations without a more specific route | Sending internal database traffic through NAT unnecessarily |
+
+**Worked example** — A VM at `10.0.11.25` connects to a database at `10.0.21.8`. Both the local /16 and default /0 match, so the longer /16 wins. A public package server outside the VPC follows the default route in this example. For a zonal public NAT gateway, check its Elastic IP and the public subnet’s route to the IGW.
+
 **Practice** — Trace an outbound update request. A NAT gateway can incur hourly and processing charges. Decide whether the lab needs one before provisioning.
 
 ## Class 123 Design public and private subnets
@@ -103,6 +114,29 @@ The most specific matching route wins. [Compare the incoming web request](../arc
 **Overview** — Separate the public entry point from application and database resources. Route table associations determine the actual path. A subnet name alone has no routing effect.
 
 **Example** — A private database can receive traffic from the app over the VPC local route. The database needs no direct internet route for that connection.
+
+### Plan the network before creating it
+
+Use one VPC with CIDR `10.0.0.0/16`. Each row represents two non-overlapping subnets, one in each Availability Zone.
+
+| Tier | Zone A | Zone B | IPv4 default route |
+| --- | --- | --- | --- |
+| Public load balancer | `10.0.1.0/24` | `10.0.2.0/24` | Internet gateway |
+| Private application | `10.0.11.0/24` | `10.0.12.0/24` | NAT if outbound internet is required |
+| Isolated database | `10.0.21.0/24` | `10.0.22.0/24` | None |
+
+![Public load balancer and optional administrator path lead to the private app tier, which connects to the database.](../architecture-diagrams/vpc-subnets.svg)
+
+**Lab sequence** — In an approved sandbox, choose the Region and CIDR, create the VPC and subnets, attach the IGW, then associate the correct route table with each subnet. Inspect the effective routes before adding any billable NAT resources. With zonal NAT gateways, using a gateway in each app subnet’s own zone avoids a dependency on another zone for updates.
+
+**Review** — A subnet named `private-app` has a direct IGW route. How should you classify it?
+
+<details>
+<summary>Show answer</summary>
+
+It is a public subnet by routing. An individual VM still needs public addressing for direct IPv4 internet connectivity, traffic rules that permit the connection and a listening service.
+
+</details>
 
 **Practice** — Draw two Availability Zones. Place an internet-facing load balancer across public subnets and the database in private subnets. Mark which routes permit outbound access.
 
@@ -120,6 +154,18 @@ The most specific matching route wins. [Compare the incoming web request](../arc
 | Rules | Combined allow rules | First matching numbered allow or deny |
 | Replies | Automatically allowed for tracked connections | Evaluate the reverse direction separately |
 
+### Write the traffic rules from the request path
+
+| Receiving service | Example inbound TCP port | Allowed source |
+| --- | --- | --- |
+| HTTPS listener | 443 | Intended client networks |
+| Application | 8080 | Load balancer security group |
+| MySQL database | 3306 | Application security group |
+
+The sending side also needs outbound permissions. Referencing the application security group as the database source lets replacement app instances use the same rule when they receive that group.
+
+**Troubleshooting example** — If the app connects from temporary port 51000 to database port 3306, the reply travels from 3306 back to 51000. Inspect both subnet ACLs in both directions. The client’s temporary port varies. An earlier matching deny in a numbered ACL wins over a later allow. Use VPC Flow Logs to look for rejected traffic, then compare the matching interfaces and rules.
+
 **Practice** — Map web traffic from the load balancer to the app and database traffic from the app to the database. Avoid exposing the database directly to the internet.
 
 ## Check your understanding
@@ -134,6 +180,8 @@ Check the route to an internet gateway, instance addressing and traffic controls
 </details>
 
 ## AWS references
+
+[NAT gateways](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html) · [VPC traffic controls](https://docs.aws.amazon.com/vpc/latest/userguide/infrastructure-security.html)
 
 [VPC concepts](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html) · [Subnet sizing](https://docs.aws.amazon.com/vpc/latest/userguide/subnet-sizing.html) · [VPC security](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Security.html)
 

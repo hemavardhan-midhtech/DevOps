@@ -2,7 +2,7 @@
 
 [AWS home](../README.md) · [Architecture diagrams](../architecture-diagrams/Diagrams.md) · [Assignments](../Assignments.md)
 
-**AWS progress** · Completed through [121 · Virtual Private Cloud](120-124-Networking.md#class-121-virtual-private-cloud) · 33 of 64 classes · [Next · 122 · Routes, internet gateways and NAT](120-124-Networking.md#class-122-routes-internet-gateways-and-nat)
+**AWS progress** · Completed through [131 · SSH and Apache](125-132-Compute.md#class-131-ssh-and-the-http-service) · 43 of 64 classes · [Next · 132 · React on a VM](125-132-Compute.md#class-132-run-a-react-site-on-a-vm)
 
 Choose a topic to jump to its explanation, example and practice exercise. The nine groups follow Section 7 in course order. The topic names are shortened for revision.
 

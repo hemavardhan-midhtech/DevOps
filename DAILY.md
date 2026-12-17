@@ -3,7 +3,8 @@
 ## 2026-12-17
 
 - Completed AWS lessons through [121 · Virtual Private Cloud](AWS/classes/120-124-Networking.md#class-121-virtual-private-cloud). Topics covered include [S3 and EBS](AWS/classes/113-119-Storage.md), network troubleshooting, VPCs, subnets and CIDR ranges.
-- Next lesson — [122 · Routes, internet gateways and NAT](AWS/classes/120-124-Networking.md#class-122-routes-internet-gateways-and-nat).
+- Completed [122–124 · VPC routing and access controls](AWS/classes/120-124-Networking.md#class-122-routes-internet-gateways-and-nat) and [125–131 · Compute, EC2, SSH and Apache](AWS/classes/125-132-Compute.md#class-125-aws-compute-choices).
+- Next lesson — [132 · Deploy React on a VM](AWS/classes/125-132-Compute.md#class-132-run-a-react-site-on-a-vm).
 
 ## 2026-12-16
 
