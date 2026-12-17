@@ -6,7 +6,7 @@
 
 Classes 113–119 · AWS in progress · [Course index](../../Course/README.md)
 
-**Current topic** · S3 (113–118) · [CLI practice and revision](../S3.md) · [EBS follows in 119](#class-119-elastic-block-store)
+**Lessons completed** · [S3 revision](../S3.md) · [EBS](#class-119-elastic-block-store) · [Networking](120-124-Networking.md)
 
 ## Topics
 
@@ -224,6 +224,28 @@ No. Preserve an error response for missing assets. A private origin may produce 
 
 **Overview** — An EBS volume provides block storage for EC2. A filesystem can live on it. A volume and its instance must share an Availability Zone. Snapshots support restoration to a new volume.
 
+### How an EBS volume becomes usable
+
+| Layer | What it means | Read-only Linux check |
+| --- | --- | --- |
+| Volume | A virtual disk attached to an EC2 instance in the same Availability Zone | `lsblk` shows the device and any partitions. |
+| Filesystem | The structure Linux uses to organize data on the device | `lsblk -f` shows detected filesystem types and UUIDs. |
+| Mount point | The directory where a filesystem becomes accessible | `findmnt -T /var/log` identifies the filesystem holding the logs. |
+| Capacity | Space available to the application | `df -h /var/log` shows usage for that filesystem. |
+
+### Which volume type fits?
+
+| Type | Workload | Metric to watch |
+| --- | --- | --- |
+| General Purpose SSD (gp3) | Boot disks and everyday application storage | Latency and operations per second (IOPS) |
+| Provisioned IOPS SSD (io2) | Databases needing sustained random reads and writes | IOPS and tail latency |
+| Throughput Optimized HDD (st1) | Large sequential scans of frequently used data | MiB transferred per second |
+| Cold HDD (sc1) | Infrequently accessed sequential data | Cost and acceptable read time |
+
+**IOPS vs throughput** — At 1,000 operations per second, 4 KiB per operation transfers about 3.9 MiB/s. At 64 KiB per operation, the same operation count transfers 62.5 MiB/s. Match the disk to the workload and check the EC2 instance’s own limits.
+
+**Recovery** — Stopping an EBS-backed instance retains its EBS volumes and storage charges. On termination, each volume’s DeleteOnTermination setting matters. A snapshot captures a point in time. Coordinate writes for application consistency, restore to a new volume in the desired zone and verify the files before relying on it.
+
 **Example** — A volume can appear in `lsblk` before it appears in `df -h`. Check the mount point and filesystem before writing data or formatting an existing disk.
 
 | Question | S3 | EBS |
@@ -233,6 +255,13 @@ No. Preserve an error response for missing assets. A private origin may produce 
 | How can I recover data? | Earlier versions if versioning was enabled | Restore a snapshot to a new volume |
 
 **Practice** — Compare `lsblk` with `df -h`. The first lists block devices and the second reports mounted filesystems. Review the volume’s termination behavior.
+
+<details>
+<summary>Why might the monitor still report a full root disk after adding a volume?</summary>
+
+Attaching a volume leaves existing paths unchanged. If the monitor writes under `/var/log`, check which filesystem backs that path. An unused volume adds no space to the root filesystem. Inspect existing data before formatting or mounting anything.
+
+</details>
 
 ## Check your understanding
 
@@ -246,6 +275,8 @@ Use EBS for a block volume. S3 suits objects accessed by key, such as archived r
 </details>
 
 ## AWS references
+
+- [EBS volumes](https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volumes.html) · [Volume types](https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volume-types.html) · [Snapshots](https://docs.aws.amazon.com/ebs/latest/userguide/ebs-snapshots.html)
 
 - [S3 basics](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html) · [Bucket names](https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucketnamingrules.html)
 - [Versioning](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Versioning.html) · [Replication](https://docs.aws.amazon.com/AmazonS3/latest/userguide/replication.html)

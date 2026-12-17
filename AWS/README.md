@@ -4,7 +4,7 @@
 
 **In progress since December 16, 2026** · 64 numbered classes · 11 h 8 min on Udemy
 
-**Latest completed classes** · [107–112 · Regions and IAM](classes/107-112-Regions-and-IAM.md) · [Current topic · S3](classes/113-119-Storage.md#class-113-s3-object-storage)
+**AWS progress** · Completed through [121 · Virtual Private Cloud](classes/120-124-Networking.md#class-121-virtual-private-cloud) · 33 of 64 classes · [Next · 122 · Routes, internet gateways and NAT](classes/120-124-Networking.md#class-122-routes-internet-gateways-and-nat)
 
 [Open the course](https://www.udemy.com/course/devops-for-beginners-docker-k8s-cloud-cicd-4-projects/) · [Seven assignments](Assignments.md) · [Learning journal](../README.md)
 

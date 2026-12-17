@@ -1,31 +1,16 @@
 # VPC (Virtual Private Cloud)
 
+[Class 121 · VPC and CIDR](classes/120-124-Networking.md#class-121-virtual-private-cloud) · [Class 122 · Routing](classes/120-124-Networking.md#class-122-routes-internet-gateways-and-nat)
+
 ## What is VPC?
 
-A Virtual Private Cloud is a logically isolated network in AWS.
+A VPC is a logically isolated network within one AWS Region. You choose its address ranges, design subnets across Availability Zones and control the routes and traffic rules.
 
-Allows you to control:
+## VPC Architecture
 
-* IP Address Range
-* Subnets
-* Routing
-* Security
+![Web traffic reaches private application instances through the load balancer. Administrative access follows a separate path.](architecture-diagrams/vpc-subnets.svg)
 
----
-
-# VPC Architecture
-
-Internet
-↓
-Internet Gateway
-↓
-VPC
-├── Public Subnet
-└── Private Subnet
-
----
-
-# CIDR Block
+## CIDR Block
 
 Defines IP Range.
 
@@ -41,7 +26,7 @@ Provides:
 
 ---
 
-# Subnets
+## Subnets
 
 ## Public Subnet
 
@@ -65,7 +50,7 @@ Examples:
 
 ---
 
-# Internet Gateway
+## Internet Gateway
 
 Allows internet communication.
 
@@ -73,7 +58,7 @@ Attach to VPC.
 
 ---
 
-# Route Table
+## Route Table
 
 Determines traffic flow.
 
@@ -85,7 +70,7 @@ Target: Internet Gateway
 
 ---
 
-# NAT Gateway
+## NAT Gateway
 
 Allows private subnet access to internet.
 
@@ -98,38 +83,28 @@ Without exposing servers publicly.
 
 ---
 
-# Network ACL
+## Network ACL
 
 Subnet-level firewall.
 
-Supports:
-
-Allow
-Deny
-
-Rules
+Evaluates ordered allow and deny rules separately for inbound and outbound traffic.
 
 ---
 
-# Security Group
+## Security Group
 
-Instance-level firewall.
-
-Supports:
-
-Allow Only
+Stateful allow rules apply to network interfaces.
 
 ---
 
-# VPC Flow Logs
+## VPC Flow Logs
 
-Capture network traffic.
+Record network traffic metadata for troubleshooting.
 
-Used for troubleshooting.
 
 ---
 
-# AWS CLI Commands
+## AWS CLI Commands
 
 List VPCs:
 
@@ -151,7 +126,7 @@ aws ec2 describe-route-tables
 
 ---
 
-# Interview Questions
+## Interview Questions
 
 Q: What is a VPC?
 
@@ -159,7 +134,7 @@ A: A logically isolated virtual network in AWS.
 
 Q: Difference between Public and Private Subnet?
 
-A: Public subnet has internet access; private subnet does not.
+A public subnet has a direct route to an internet gateway. A private subnet can use a NAT gateway for outbound IPv4 internet access.
 
 Q: Why use NAT Gateway?
 
@@ -174,7 +149,7 @@ A:
 
 ---
 
-# Hands-On Lab
+## Hands-On Lab
 
 1. Create VPC
 2. Create Public Subnet

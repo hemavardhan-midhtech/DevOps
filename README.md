@@ -4,7 +4,9 @@
 
 [![Course path from local setup to the capstone. Sections 2 to 6 completed, AWS in progress.](Course/Map.svg)](Course/README.md)
 
-**Currently studying [AWS Cloud](AWS/README.md) · [Amazon S3](AWS/S3.md)** · Completed [107–112 · Regions and IAM](AWS/classes/107-112-Regions-and-IAM.md) · [All classes 89–152](AWS/classes/README.md) or [seven practice assignments](AWS/Assignments.md).
+**AWS progress** · Completed through [121 · Virtual Private Cloud](AWS/classes/120-124-Networking.md#class-121-virtual-private-cloud) · 33 of 64 classes · [Next · 122 · Routes, internet gateways and NAT](AWS/classes/120-124-Networking.md#class-122-routes-internet-gateways-and-nat)
+
+[AWS overview](AWS/README.md) · [All AWS classes](AWS/classes/README.md) · [Practice assignments](AWS/Assignments.md)
 
 **New here?** Start with the [Linux host checks](Linux/README.md), see how [Bash automates them](Bash/README.md), then follow the [Git review](Git/Server-Health-Mini-Project.md) that changed a warning threshold.
 

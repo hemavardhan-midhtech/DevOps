@@ -4,7 +4,7 @@
 
 **Learning goal** — Trace a request across subnets and access controls.
 
-Classes 120–124 · AWS in progress · [Course index](../../Course/README.md)
+Classes 120–121 completed · [Next class · 122](#class-122-routes-internet-gateways-and-nat) · [Course index](../../Course/README.md)
 
 ## Topics
 
@@ -24,6 +24,15 @@ Classes 120–124 · AWS in progress · [Course index](../../Course/README.md)
 
 **Example** — For `https://books.example/reviews`, the browser resolves the host, connects on port 443 and negotiates TLS before requesting the path. A 404 means an HTTP server answered.
 
+| Stage | What success establishes | If it fails |
+| --- | --- | --- |
+| DNS lookup | The hostname resolves to an address. | Verify the spelling and DNS record. |
+| TCP connection | A listener accepts a connection on the destination port. | Check the route, traffic rules and listening process. |
+| TLS handshake | The client establishes an encrypted session and validates the server certificate. | Check the certificate name, validity and trust chain. |
+| HTTP request | A web server or intermediary responds. | Inspect the status, response body and request path. |
+
+**S3 connection** — A 403 AccessDenied response means an HTTP endpoint answered. For a static website, verify the endpoint type, exact object key, index document and applicable access policies. With CloudFront, also check origin access control. A 403 alone cannot establish whether the key exists. [Review the S3 lab](113-119-Storage.md#class-118-static-website-lab).
+
 **Practice** — For an application URL, label its host, protocol, port and path. Decide which observation would distinguish DNS failure from an HTTP error.
 
 ## Class 121 Virtual Private Cloud
@@ -32,9 +41,32 @@ Classes 120–124 · AWS in progress · [Course index](../../Course/README.md)
 
 **Overview** — A VPC is an isolated virtual network with an address range. Subnets divide the address space into zones and routing domains. Plan nonoverlapping ranges for networks that may later connect.
 
+### Build an address plan
+
+A **Virtual Private Cloud (VPC)** spans one Region. Each subnet belongs to one Availability Zone. An EC2 network interface receives a private address from its subnet. A route table chooses where traffic goes, while security rules decide which traffic may pass.
+
+**CIDR** stands for Classless Inter-Domain Routing. In an IPv4 address, the number after the slash gives the count of fixed network bits. The remaining bits determine the size of the range.
+
+| Scope | CIDR block | Address range | Total addresses |
+| --- | --- | --- | ---: |
+| Regional VPC | `10.0.0.0/16` | 10.0.0.0 through 10.0.255.255 | 65,536 |
+| App subnet in zone A | `10.0.1.0/24` | 10.0.1.0 through 10.0.1.255 | 256 |
+| App subnet in zone B | `10.0.2.0/24` | 10.0.2.0 through 10.0.2.255 | 256 |
+
+A /24 leaves eight bits for addresses, giving 2⁸ = 256. For these ordinary AWS subnets, AWS reserves the first four and the last address. That leaves **251 assignable addresses per subnet** before any resources use them.
+
+![A regional load balancer distributes traffic to applications in two separate subnets and Availability Zones.](../architecture-diagrams/mumbai-availability-zones.svg)
+
 **Example** — Two /24 subnets inside a /16 can occupy different zones. Assigning overlapping ranges would make it impossible to tell which subnet owns a destination.
 
 **Practice** — Inside `10.0.0.0/16`, sketch two distinct subnets such as `10.0.1.0/24` and `10.0.2.0/24`.
+
+<details>
+<summary>Can we also add 10.0.1.128/25 to this VPC alongside the two example subnets?</summary>
+
+No. It spans 10.0.1.128 through 10.0.1.255, which is inside the first subnet. A free range such as 10.0.3.0/25 would fit. It has 128 addresses and 123 assignable addresses after reservations.
+
+</details>
 
 ## Class 122 Routes, internet gateways and NAT
 
@@ -103,6 +135,6 @@ Check the route to an internet gateway, instance addressing and traffic controls
 
 ## AWS references
 
-[VPC security](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Security.html)
+[VPC concepts](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html) · [Subnet sizing](https://docs.aws.amazon.com/vpc/latest/userguide/subnet-sizing.html) · [VPC security](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Security.html)
 
 [Previous](113-119-Storage.md) · [All 64 classes](README.md) · [AWS home](../README.md) · [Assignments](../Assignments.md) · [Next](125-132-Compute.md)

@@ -1,5 +1,10 @@
 # Daily practice log
 
+## 2026-12-17
+
+- Completed AWS lessons through [121 · Virtual Private Cloud](AWS/classes/120-124-Networking.md#class-121-virtual-private-cloud). Topics covered include [S3 and EBS](AWS/classes/113-119-Storage.md), network troubleshooting, VPCs, subnets and CIDR ranges.
+- Next lesson — [122 · Routes, internet gateways and NAT](AWS/classes/120-124-Networking.md#class-122-routes-internet-gateways-and-nat).
+
 ## 2026-12-16
 
 - Started [AWS Cloud](AWS/README.md). The current Udemy outline places it in Section 7. [Lessons 89–96](AWS/classes/89-96-Foundations.md) cover cloud fundamentals.
