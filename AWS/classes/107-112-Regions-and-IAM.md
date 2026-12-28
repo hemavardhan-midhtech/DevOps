@@ -4,7 +4,7 @@
 
 **Learning goal** — Separate resource location from permission to access it.
 
-Classes 107–112 · Completed December 16, 2026 · AWS in progress · [Course index](../../Course/README.md)
+Guide 107–112 · Udemy 110–115 · Lessons completed · [Course index](../../Course/README.md)
 
 **Quick revision** · [Policy types](#policy-types-by-purpose) · [Managed and inline policies](#managed-and-inline-identity-policies) · [Policy JSON](#writer-policy) · [Decision flow](#how-aws-reaches-a-decision)
 
@@ -21,7 +21,7 @@ Classes 107–112 · Completed December 16, 2026 · AWS in progress · [Course i
 
 ## Class 107 Regions and Availability Zones
 
-*14 min* · [Back to topics](#topics)
+*14 min* · Udemy 110 · [Back to topics](#topics)
 
 **Overview** — Choose a Region for your workload, then choose how to spread its components across Availability Zones (AZs). The Region answers **where your application runs**. The zone layout helps determine **what survives a local outage**.
 
@@ -50,7 +50,7 @@ Return to the original Region and verify the account and filters. EC2 instances 
 
 ## Class 108 Identity and Access Management
 
-*7 min* · [Back to topics](#topics)
+*7 min* · Udemy 111 · [Back to topics](#topics)
 
 **Overview** — AWS Identity and Access Management (IAM) helps control **who can do what, on which resource, under which conditions**. Consider a teammate who needs to open a server-health report.
 
@@ -89,7 +89,7 @@ flowchart TD
 
 ## Class 109 Users, groups and roles
 
-*9 min* · [Back to topics](#topics)
+*9 min* · Udemy 112 · [Back to topics](#topics)
 
 **Overview** — An IAM user identifies one account identity. An IAM user group distributes permissions to its member users. A role provides a set of permissions that a trusted caller can assume temporarily.
 
@@ -127,7 +127,7 @@ Use an approved temporary read-only role session through the organization’s si
 
 ## Class 110 IAM user and group exercise
 
-*8 min* · [Back to topics](#topics)
+*8 min* · Udemy 113 · [Back to topics](#topics)
 
 **Overview** — Compare the same request before and after a user joins a group. Keep the identity, object and action fixed so you can see what changed.
 
@@ -172,7 +172,7 @@ The reader policy includes GetObject for matching objects. Browsing keys require
 
 ## Class 111 Sign-in and role creation
 
-*5 min* · [Back to topics](#topics)
+*5 min* · Udemy 114 · [Back to topics](#topics)
 
 **Overview** — A person signs in using the method their organization provides. Applications on EC2 can use a role without a person signing in on the server.
 
@@ -231,7 +231,7 @@ Check the active identity locally with `aws sts get-caller-identity` in the work
 
 ## Class 112 IAM policies
 
-*10 min* · [Back to topics](#topics)
+*10 min* · Udemy 115 · [Back to topics](#topics)
 
 **Overview** — A policy is a set of statements AWS evaluates for a request. First ask **where the policy applies**. Then ask **who manages it and whether it can be reused**. These are separate ways of classifying policies.
 

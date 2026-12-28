@@ -4,7 +4,7 @@
 
 **Learning goal** — Explain why a running VM can still serve a broken website.
 
-Classes 125–131 completed · [Next · 132 · React](#class-132-run-a-react-site-on-a-vm) · [Course index](../../Course/README.md)
+Guide 125–132 · Udemy 128–135 · Lessons completed · [Course index](../../Course/README.md)
 
 ## Topics
 
@@ -21,7 +21,7 @@ Classes 125–131 completed · [Next · 132 · React](#class-132-run-a-react-sit
 
 ## Class 125 AWS compute choices
 
-*4 min* · [Back to topics](#topics)
+*4 min* · Udemy 128 · [Back to topics](#topics)
 
 **Overview** — EC2 provides virtual machines. Containers package an application and its dependencies. Lambda runs code in response to events. Choose by runtime requirements, control, scaling and operational effort.
 
@@ -39,7 +39,7 @@ Classes 125–131 completed · [Next · 132 · React](#class-132-run-a-react-sit
 
 ## Class 126 Virtual machines
 
-*6 min* · [Back to topics](#topics)
+*6 min* · Udemy 129 · [Back to topics](#topics)
 
 **Overview** — A virtual machine has its own guest operating system, virtual CPUs, memory, network interfaces and storage. Its resources come from an underlying host.
 
@@ -61,7 +61,7 @@ A hypervisor shares physical hardware among virtual machines. Each VM runs its o
 
 ## Class 127 EC2 fundamentals
 
-*4 min* · [Back to topics](#topics)
+*4 min* · Udemy 130 · [Back to topics](#topics)
 
 **Overview** — An EC2 instance is a virtual server launched from an image. Stopping an EBS-backed instance can leave storage charges. Terminating it can delete volumes according to their settings.
 
@@ -79,7 +79,7 @@ A hypervisor shares physical hardware among virtual machines. Each VM runs its o
 
 ## Class 128 EC2 components
 
-*6 min* · [Back to topics](#topics)
+*6 min* · Udemy 131 · [Back to topics](#topics)
 
 **Overview** — An AMI supplies the starting image. Instance type sets capacity. Subnet, security groups and addresses control connectivity. A role provides application access to AWS. User data can automate initial setup.
 
@@ -102,7 +102,7 @@ A hypervisor shares physical hardware among virtual machines. Each VM runs its o
 
 ## Class 129 Instance families and sizes
 
-*9 min* · [Back to topics](#topics)
+*9 min* · Udemy 132 · [Back to topics](#topics)
 
 **Overview** — General-purpose, compute-optimized and memory-optimized families target different constraints. Select capacity from measurements. Burstable types also require attention to sustained CPU demand.
 
@@ -125,7 +125,7 @@ In `m7i.large`, M identifies the general-purpose family, 7 is the generation, i 
 
 ## Class 130 First instance launch
 
-*14 min* · [Back to topics](#topics)
+*14 min* · Udemy 133 · [Back to topics](#topics)
 
 **Overview** — Review Region, image, type, networking, storage and cost together. Wait for status checks, then independently verify that the application is ready.
 
@@ -160,7 +160,7 @@ flowchart TD
 
 ## Class 131 SSH and the HTTP service
 
-*8 min* · [Back to topics](#topics)
+*8 min* · Udemy 134 · [Back to topics](#topics)
 
 **Overview** — Remote access depends on the image’s login user, the approved access path and correct credentials. The Apache service commonly uses `httpd` on Amazon Linux and `apache2` on Ubuntu.
 
@@ -219,7 +219,7 @@ The service is running now. Its unit is not enabled for automatic startup throug
 
 ## Class 132 Run a React site on a VM
 
-*19 min* · [Back to topics](#topics)
+*19 min* · Udemy 135 · [Back to topics](#topics)
 
 **Overview** — Use the project’s build command to produce browser assets. Configure the web server to serve the actual output directory. A development server and a production static build have different operating requirements.
 
@@ -230,6 +230,8 @@ The service is running now. Its unit is not enabled for automatic startup throug
 | Empty page | Browser network panel | JavaScript bundle loads with the right content type |
 | Missing styles | CSS request path | URL matches a deployed file |
 | Refresh fails on a nested route | Web server routing | Client routes return the app shell while asset requests return files |
+
+**Deployment check** — Inspect package.json for the production build script. Serve the generated directory and verify the JS and CSS URLs. A browser refresh on a nested route also tests the server’s fallback configuration.
 
 **Practice** — Verify the page, JavaScript bundle, CSS and a refreshed client-side route. A blank page with HTTP 200 can mean the assets failed to load.
 

@@ -2,15 +2,17 @@
 
 [Course index](../Course/README.md) · [Tools and workflows](../Course/Tools.md) · [Previous section](../DevOps-Lifecycle/README.md)
 
-**In progress since December 16, 2026** · 64 numbered classes · 11 h 8 min on Udemy
+**Completed December 17, 2026** · 64 numbered classes · 11 h 8 min on Udemy
 
-**AWS progress** · Completed through [131 · SSH and Apache](classes/125-132-Compute.md#class-131-ssh-and-the-http-service) · 43 of 64 classes · [Next · 132 · React on a VM](classes/125-132-Compute.md#class-132-run-a-react-site-on-a-vm)
+**AWS complete** · 64 numbered lessons · [Current Udemy numbers 92–155](classes/README.md) · December 17, 2026
+
+**Numbering** — The guide ranges below use the original 89–152 numbering. Add three for the December 28 player.
 
 [Open the course](https://www.udemy.com/course/devops-for-beginners-docker-k8s-cloud-cicd-4-projects/) · [Seven assignments](Assignments.md) · [Learning journal](../README.md)
 
 **[Browse all 64 class overviews](classes/README.md)** · [View AWS architecture diagrams](architecture-diagrams/Diagrams.md)
 
-Start at [89 · Introduction](classes/89-96-Foundations.md). Each class has an overview, an example or study prompt, and a practical check. The nine groups below are study aids within one Udemy section. Use your lesson number to find the matching guide.
+Choose a guide below by its December 16 number, or use the [current lesson lookup](classes/README.md). Each class includes a practical check. Assignment results are tracked separately.
 
 | Classes | Study guide | What to learn |
 | --- | --- | --- |

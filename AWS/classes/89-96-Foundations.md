@@ -4,7 +4,7 @@
 
 **Learning goal** — Explain what changes when a workload moves from a data center to cloud services.
 
-Classes 89–96 · AWS in progress · [Course index](../../Course/README.md)
+Guide 89–96 · Udemy 92–99 · Lessons completed · [Course index](../../Course/README.md)
 
 ## Topics
 
@@ -21,7 +21,7 @@ Classes 89–96 · AWS in progress · [Course index](../../Course/README.md)
 
 ## Class 89 AWS section introduction
 
-*2 min* · [Back to topics](#topics)
+*2 min* · Udemy 92 · [Back to topics](#topics)
 
 **Overview** — Follow one application from a static page to a service with a database and multiple copies of the app. At each step, identify what changed and which failure the new component addresses.
 
@@ -33,7 +33,7 @@ Classes 89–96 · AWS in progress · [Course index](../../Course/README.md)
 
 ## Class 90 Cloud computing
 
-*7 min* · [Back to topics](#topics)
+*7 min* · Udemy 93 · [Back to topics](#topics)
 
 **Overview** — A cloud provider lets you request resources such as computing power and storage when needed. You choose capacity and configuration while the provider operates the underlying facilities. Usage and time can both affect the bill.
 
@@ -45,7 +45,7 @@ Classes 89–96 · AWS in progress · [Course index](../../Course/README.md)
 
 ## Class 91 Deployment models
 
-*5 min* · [Back to topics](#topics)
+*5 min* · Udemy 94 · [Back to topics](#topics)
 
 **Overview** — A public cloud offers provider-operated infrastructure to many customers. A private cloud serves one organization. A hybrid design connects separate environments so workloads or data can move between them.
 
@@ -63,7 +63,7 @@ A private subnet in AWS is still part of a public cloud deployment. Public cloud
 
 ## Class 92 Traditional data centers
 
-*5 min* · [Back to topics](#topics)
+*5 min* · Udemy 95 · [Back to topics](#topics)
 
 **Overview** — Owning hardware involves purchasing, installation, power, cooling, spare parts and replacement. Planning for peak traffic can leave unused machines during normal periods. Cloud capacity still requires quota and availability planning.
 
@@ -75,7 +75,7 @@ A private subnet in AWS is still part of a public cloud deployment. Public cloud
 
 ## Class 93 Service models
 
-*6 min* · [Back to topics](#topics)
+*6 min* · Udemy 96 · [Back to topics](#topics)
 
 **Overview** — Infrastructure as a Service gives you a machine to manage. A platform service manages more of the runtime. Software as a Service provides a finished application. Responsibility for identities and access still matters in each model.
 
@@ -93,7 +93,7 @@ A private subnet in AWS is still part of a public cloud deployment. Public cloud
 
 ## Class 94 Core cloud concepts
 
-*6 min* · [Back to topics](#topics)
+*6 min* · Udemy 97 · [Back to topics](#topics)
 
 **Overview** — Scalability is the ability to handle growth. Elasticity adjusts capacity as demand changes. High availability reduces interruptions, while disaster recovery restores service after a serious loss.
 
@@ -112,7 +112,7 @@ A private subnet in AWS is still part of a public cloud deployment. Public cloud
 
 ## Class 95 Benefits and trade-offs
 
-*7 min* · [Back to topics](#topics)
+*7 min* · Udemy 98 · [Back to topics](#topics)
 
 **Overview** — Self-service shortens provisioning time and makes repeatable experiments easier. Metered resources can also turn forgotten disks, gateways and idle environments into ongoing costs.
 
@@ -124,7 +124,7 @@ A private subnet in AWS is still part of a public cloud deployment. Public cloud
 
 ## Class 96 Comparing providers
 
-*3 min* · [Back to topics](#topics)
+*3 min* · Udemy 99 · [Back to topics](#topics)
 
 **Overview** — Compare AWS, Azure and Google Cloud by the capability you need. Similar service names do not guarantee identical access rules, quotas, regions or costs.
 

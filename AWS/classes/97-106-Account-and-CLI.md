@@ -4,7 +4,7 @@
 
 **Learning goal** — Identify the active account and profile before you provision anything.
 
-Classes 97–106 · AWS in progress · [Course index](../../Course/README.md)
+Guide 97–106 · Udemy 100–109 · Lessons completed · [Course index](../../Course/README.md)
 
 ## Topics
 
@@ -23,7 +23,7 @@ Classes 97–106 · AWS in progress · [Course index](../../Course/README.md)
 
 ## Class 97 AWS accounts
 
-*4 min* · [Back to topics](#topics)
+*4 min* · Udemy 100 · [Back to topics](#topics)
 
 **Overview** — An account separates resources, permissions and charges. One account can contain resources in several Regions. Switching Region does not switch accounts.
 
@@ -41,7 +41,7 @@ Classes 97–106 · AWS in progress · [Course index](../../Course/README.md)
 
 ## Class 98 Account setup
 
-*5 min* · [Back to topics](#topics)
+*5 min* · Udemy 101 · [Back to topics](#topics)
 
 **Overview** — Account setup involves identity verification, contact details and a choice of plan. If an approved lab account already exists, confirm its permitted use and recovery arrangements before creating another.
 
@@ -53,7 +53,7 @@ Classes 97–106 · AWS in progress · [Course index](../../Course/README.md)
 
 ## Class 99 Free Tier and costs
 
-*4 min* · [Back to topics](#topics)
+*4 min* · Udemy 102 · [Back to topics](#topics)
 
 **Overview** — Eligibility depends on the account, offer, service and limits. Check remaining credits, dates and usage in Billing. An AWS Budgets notification can arrive after charges accrue and does not by itself cap spending.
 
@@ -73,7 +73,7 @@ Check [AWS account plans](https://docs.aws.amazon.com/awsaccountbilling/latest/a
 
 ## Class 100 Account protection
 
-*6 min* · [Back to topics](#topics)
+*6 min* · Udemy 103 · [Back to topics](#topics)
 
 **Overview** — Protect the root account and reserve it for tasks that require it. Prefer temporary credentials for daily access. Give each workload only the permissions it needs.
 
@@ -85,7 +85,7 @@ Check [AWS account plans](https://docs.aws.amazon.com/awsaccountbilling/latest/a
 
 ## Class 101 MFA and passwords
 
-*5 min* · [Back to topics](#topics)
+*5 min* · Udemy 104 · [Back to topics](#topics)
 
 **Overview** — Multi-factor authentication adds a separate proof of identity. An IAM account password policy applies to IAM user console passwords. Federated identities follow the identity provider’s rules.
 
@@ -104,7 +104,7 @@ Two passwords still represent the same factor type. A password and a separate ha
 
 ## Class 102 Ways to interact with AWS
 
-*8 min* · [Back to topics](#topics)
+*8 min* · Udemy 105 · [Back to topics](#topics)
 
 **Overview** — The AWS Management Console supports visual exploration. The CLI makes a sequence reproducible. SDKs let programs call AWS APIs. All depend on the effective identity, permissions and service endpoint.
 
@@ -121,7 +121,7 @@ Two passwords still represent the same factor type. A password and a separate ha
 
 ## Class 103 Management Console
 
-*9 min* · [Back to topics](#topics)
+*9 min* · Udemy 106 · [Back to topics](#topics)
 
 **Overview** — Use the service search, verify the account and Region, then inspect the resource list and active filters. A resource can appear missing when you are viewing a different Region.
 
@@ -133,7 +133,7 @@ Two passwords still represent the same factor type. A password and a separate ha
 
 ## Class 104 Install the AWS CLI
 
-*3 min* · [Back to topics](#topics)
+*3 min* · Udemy 107 · [Back to topics](#topics)
 
 **Overview** — Use the official AWS CLI v2 installer for the operating system where the command will run. Windows and Ubuntu under WSL can have different binaries and profiles.
 
@@ -150,7 +150,7 @@ Check for an `aws-cli/2` version when using CLI v2. A successful version check w
 
 ## Class 105 Use the AWS CLI
 
-*4 min* · [Back to topics](#topics)
+*4 min* · Udemy 108 · [Back to topics](#topics)
 
 **Overview** — Commands combine a service, an operation and optional parameters. A named profile selects credentials and settings. Use a read-only operation to confirm context before making any change.
 
@@ -178,7 +178,7 @@ aws ec2 describe-instances --profile lab --region ap-south-1 \
 
 ## Class 106 VS Code and the CLI
 
-*4 min* · [Back to topics](#topics)
+*4 min* · Udemy 109 · [Back to topics](#topics)
 
 **Overview** — The integrated terminal inherits the environment of the selected shell. A Windows VS Code session and a WSL workspace can resolve different configuration files. A terminal and an extension may select different profiles.
 

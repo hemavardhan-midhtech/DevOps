@@ -4,7 +4,8 @@
 
 - Completed AWS lessons through [121 · Virtual Private Cloud](AWS/classes/120-124-Networking.md#class-121-virtual-private-cloud). Topics covered include [S3 and EBS](AWS/classes/113-119-Storage.md), network troubleshooting, VPCs, subnets and CIDR ranges.
 - Completed [122–124 · VPC routing and access controls](AWS/classes/120-124-Networking.md#class-122-routes-internet-gateways-and-nat) and [125–131 · Compute, EC2, SSH and Apache](AWS/classes/125-132-Compute.md#class-125-aws-compute-choices).
-- Next lesson — [132 · Deploy React on a VM](AWS/classes/125-132-Compute.md#class-132-run-a-react-site-on-a-vm).
+- Completed the remaining [AWS lessons](AWS/classes/README.md) through the Book Review deployment, covering React, RDS, load balancing, scaling and high availability. Recorded retrospectively on December 28.
+- Review goal — Revisit [two-tier deployment, debugging and the final application](AWS/classes/146-152-Applications.md) and trace a review from the browser to persistent storage.
 
 ## 2026-12-16
 

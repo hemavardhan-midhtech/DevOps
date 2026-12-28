@@ -4,7 +4,7 @@
 
 **Learning goal** — Trace a request across subnets and access controls.
 
-Classes 120–124 completed · [EC2 and React](125-132-Compute.md) · [Course index](../../Course/README.md)
+Guide 120–124 · Udemy 123–127 · Lessons completed · [EC2 and React](125-132-Compute.md) · [Course index](../../Course/README.md)
 
 ## Topics
 
@@ -18,7 +18,7 @@ Classes 120–124 completed · [EC2 and React](125-132-Compute.md) · [Course in
 
 ## Class 120 Networking overview
 
-*1 min* · [Back to topics](#topics)
+*1 min* · Udemy 123 · [Back to topics](#topics)
 
 **Overview** — A request needs a destination, a route and an application listening on the expected port. DNS maps a name to an address. TCP and HTTP answer different questions about the connection.
 
@@ -37,7 +37,7 @@ Classes 120–124 completed · [EC2 and React](125-132-Compute.md) · [Course in
 
 ## Class 121 Virtual Private Cloud
 
-*4 min* · [Back to topics](#topics)
+*4 min* · Udemy 124 · [Back to topics](#topics)
 
 **Overview** — A VPC is an isolated virtual network with an address range. Subnets divide the address space into zones and routing domains. Plan nonoverlapping ranges for networks that may later connect.
 
@@ -70,7 +70,7 @@ No. It spans 10.0.1.128 through 10.0.1.255, which is inside the first subnet. A 
 
 ## Class 122 Routes, internet gateways and NAT
 
-*8 min* · [Back to topics](#topics)
+*8 min* · Udemy 125 · [Back to topics](#topics)
 
 **Overview** — A route table chooses the next hop for a destination. A public subnet has a direct route to an internet gateway. For outbound IPv4 internet access, a private subnet can use a public NAT gateway in a public subnet.
 
@@ -109,7 +109,7 @@ The most specific matching route wins. [Compare the incoming web request](../arc
 
 ## Class 123 Design public and private subnets
 
-*10 min* · [Back to topics](#topics)
+*10 min* · Udemy 126 · [Back to topics](#topics)
 
 **Overview** — Separate the public entry point from application and database resources. Route table associations determine the actual path. A subnet name alone has no routing effect.
 
@@ -142,7 +142,7 @@ It is a public subnet by routing. An individual VM still needs public addressing
 
 ## Class 124 Security groups and network ACLs
 
-*6 min* · [Back to topics](#topics)
+*6 min* · Udemy 127 · [Back to topics](#topics)
 
 **Overview** — Security groups are stateful and attach to network interfaces. Network ACLs are stateless subnet controls with ordered allow and deny rules. For ACLs, check both directions of a connection.
 

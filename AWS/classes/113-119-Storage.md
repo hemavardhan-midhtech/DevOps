@@ -4,7 +4,7 @@
 
 **Learning goal** — Choose object or block storage and explain where each file lives.
 
-Classes 113–119 · AWS in progress · [Course index](../../Course/README.md)
+Guide 113–119 · Udemy 116–122 · Lessons completed · [Course index](../../Course/README.md)
 
 **Lessons completed** · [S3 revision](../S3.md) · [EBS](#class-119-elastic-block-store) · [Networking](120-124-Networking.md)
 
@@ -22,7 +22,7 @@ Classes 113–119 · AWS in progress · [Course index](../../Course/README.md)
 
 ## Class 113 S3 object storage
 
-*7 min* · [Back to topics](#topics)
+*7 min* · Udemy 116 · [Back to topics](#topics)
 
 **Overview** — Amazon Simple Storage Service (S3) stores data as objects. Your Bash monitor creates a local report. If you upload a copy to S3, an authorized reader can fetch it by name even after the original server is gone.
 
@@ -53,7 +53,7 @@ Keep the bucket and change the key, for example from `reports/2026/12/16.txt` to
 
 ## Class 114 Availability, durability and replication
 
-*6 min* · [Back to topics](#topics)
+*6 min* · Udemy 117 · [Back to topics](#topics)
 
 **Overview** — Ask three questions during an incident. Can we read the report now? Has the data survived? Can we recover the revision we need?
 
@@ -94,7 +94,7 @@ The empty report may replicate too. Look for a retained earlier version, confirm
 
 ## Class 115 Storage classes
 
-*10 min* · [Back to topics](#topics)
+*10 min* · Udemy 118 · [Back to topics](#topics)
 
 **Overview** — Start with the longest acceptable wait for a read. Then compare frequency, resilience, object size, minimum billable duration and retrieval costs.
 
@@ -128,7 +128,7 @@ No. Compare Standard-IA and Glacier Instant Retrieval for immediate reads. Inclu
 
 ## Class 116 Bucket demonstration
 
-*7 min* · [Back to topics](#topics)
+*7 min* · Udemy 119 · [Back to topics](#topics)
 
 **Overview** — Create a private location, upload one harmless sample, then prove the intended reader can fetch the exact bytes. This walkthrough describes an optional lab using your approved AWS environment.
 
@@ -162,7 +162,7 @@ No. A missing object can return 403 when the caller lacks ListBucket. A caller w
 
 ## Class 117 Static website concepts
 
-*12 min* · [Back to topics](#topics)
+*12 min* · Udemy 120 · [Back to topics](#topics)
 
 **Overview** — S3 serves built files such as HTML, CSS, JavaScript and images. The browser executes client-side JavaScript. A server-side API still needs a separate runtime for tasks such as saving a review.
 
@@ -189,7 +189,7 @@ Compare the current S3 object with the response served by CloudFront and the bro
 
 ## Class 118 Static website lab
 
-*9 min* · [Back to topics](#topics)
+*9 min* · Udemy 121 · [Back to topics](#topics)
 
 **Overview** — For [assignment 21](../Assignments.md), publish only the portfolio build. Keep health reports and configuration backups separate. This example uses HTTPS with a private S3 origin. Check pricing before creating a distribution.
 
@@ -220,7 +220,7 @@ No. Preserve an error response for missing assets. A private origin may produce 
 
 ## Class 119 Elastic Block Store
 
-*6 min* · [Back to topics](#topics)
+*6 min* · Udemy 122 · [Back to topics](#topics)
 
 **Overview** — An EBS volume provides block storage for EC2. A filesystem can live on it. A volume and its instance must share an Availability Zone. Snapshots support restoration to a new volume.
 
