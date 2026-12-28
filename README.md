@@ -2,11 +2,11 @@
 
 [Class directory](Course/README.md) · [Tools and workflows](Course/Tools.md) · [Projects](#projects) · [SRE course](SRE/docs/README.md) · [Daily log](DAILY.md)
 
-[![Course path from local setup to the capstone. Sections 2 to 6 completed, AWS in progress.](Course/Map.svg)](Course/README.md)
+[![Course path from local setup to the capstone. Sections 2 to 8 completed, Terraform in progress.](Course/Map.svg)](Course/README.md)
 
-**AWS progress** · Completed through [131 · SSH and Apache](AWS/classes/125-132-Compute.md#class-131-ssh-and-the-http-service) · 43 of 64 classes · [Next · 132 · React on a VM](AWS/classes/125-132-Compute.md#class-132-run-a-react-site-on-a-vm)
+**Completed through [169 · Why Terraform?](Terraform/README.md#class-169-why-terraform)** · Next lesson · 170 · Installing Terraform
 
-[AWS overview](AWS/README.md) · [All AWS classes](AWS/classes/README.md) · [Practice assignments](AWS/Assignments.md)
+[AWS](AWS/README.md) · [Azure](Azure/README.md) · [Terraform](Terraform/README.md) · [Practice assignments](AWS/Assignments.md)
 
 **New here?** Start with the [Linux host checks](Linux/README.md), see how [Bash automates them](Bash/README.md), then follow the [Git review](Git/Server-Health-Mini-Project.md) that changed a warning threshold.
 
@@ -59,9 +59,13 @@ Two branches changed the same disk warning threshold. [PR #1](https://github.com
 | [40–50](Bash/Classes.md) | [Bash](Bash/README.md) | Completed | [Guide (PDF)](Bash/docs/Bash-Scripting.pdf) |
 | [51–75](Git/Classes.md) | [Git and GitHub](Git/README.md) | Lessons completed | [Commands (HTML)](Git/Git_Commands_Color_Enhanced.html) |
 | [76–88](DevOps-Lifecycle/Classes.md) | [DevOps Lifecycle](DevOps-Lifecycle/README.md) | Completed | [Scrum](DevOps-Lifecycle/Scrum.md) · [Jira](DevOps-Lifecycle/Jira.md) · [CI/CD](DevOps-Lifecycle/CI-CD.md) |
-| [89–152](AWS/README.md) | [AWS Cloud](AWS/README.md) | **In progress** | [Classes 89–152](AWS/classes/README.md) · [Assignments](AWS/Assignments.md) |
+| [92–155](AWS/classes/README.md) | [AWS Cloud](AWS/README.md) | Lessons completed | [Number lookup](AWS/classes/README.md) · [Assignments](AWS/Assignments.md) |
+| [156–166](Azure/README.md#topics) | [Azure Cloud](Azure/README.md) | Lessons completed | [Bookstore diagram](Azure/bookstore.svg) |
+| [167–169](Terraform/README.md#topics) | [Terraform](Terraform/README.md) | Through 169 | [Why Terraform?](Terraform/README.md#class-169-why-terraform) |
 
-[Browse all 152 classes](Course/README.md#class-directory) · [Match older lesson numbers](Course/README.md#matching-older-notes-to-the-player)
+Sections 1–6 retain their original guide numbers. AWS onward uses the December 28 player numbers.
+
+[Browse the class directory](Course/README.md#class-directory) · [Match older lesson numbers](Course/README.md#matching-older-notes-to-the-player)
 
 <details>
 <summary>View the Scrum example for the monitoring project</summary>
@@ -71,12 +75,10 @@ Two branches changed the same disk warning threshold. [PR #1](https://github.com
 </details>
 
 <details>
-<summary>Upcoming sections 8–14 and planned projects</summary>
+<summary>Upcoming sections 10–14 and planned projects</summary>
 
 | Section | Topic | Status |
 | --- | --- | --- |
-| 8 | Azure Cloud | Not started |
-| 9 | Terraform and infrastructure as code | Not started |
 | 10 | Ansible configuration management | Not started |
 | 11 | CI/CD with Azure DevOps | Not started |
 | 12 | Docker | Not started |

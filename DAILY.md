@@ -1,5 +1,10 @@
 # Daily practice log
 
+## 2026-12-26
+
+- Week ending Saturday, December 26 · Completed [Azure Cloud, 156–166](Azure/README.md) and [Terraform, 167–169](Terraform/README.md#class-169-why-terraform). Reviewed identity, resource groups, networking, compute, storage, databases and infrastructure as code.
+- Next lesson · 170 · Installing Terraform. This weekly entry records the progress reported on December 28.
+
 ## 2026-12-17
 
 - Completed AWS lessons through [121 · Virtual Private Cloud](AWS/classes/120-124-Networking.md#class-121-virtual-private-cloud). Topics covered include [S3 and EBS](AWS/classes/113-119-Storage.md), network troubleshooting, VPCs, subnets and CIDR ranges.

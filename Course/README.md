@@ -2,7 +2,7 @@
 
 [Learning journal](../README.md) · [Tools and workflows](Tools.md) · [SRE course](../SRE/docs/README.md) · [Daily log](../DAILY.md)
 
-**152 numbered classes and readings through AWS.** Choose a section to browse the lesson list. Open a class to see its main idea, a short explanation and a practical check. Each guide ends with a review question.
+**Study guides through session 169 · Why Terraform?** Choose a section to browse the lesson list. Open a class to see its main idea, a short explanation and a practical check. Each guide ends with a review question.
 
 ![Course map from setup through the capstone](Map.svg)
 
@@ -16,11 +16,13 @@
 | [04 · Bash](../Bash/Classes.md) | 40–50 | Turn individual Linux checks into a report that preserves warnings and failures. |
 | [05 · Git and GitHub](../Git/Classes.md) | 51–75 | Trace a change through staging, review, conflict resolution and verification. |
 | [06 · DevOps Lifecycle](../DevOps-Lifecycle/Classes.md) | 76–88 | Follow a requirement from a backlog item to a production check. |
-| [07 · AWS Cloud](../AWS/README.md) | 89–152 | Build a mental model of identity, networking, compute, storage and resilient services. |
+| [07 · AWS Cloud](../AWS/README.md) | 92–155 | Trace a deployment from the web tier to a durable database. |
+| [08 · Azure Cloud](../Azure/README.md) | 156–166 | Map the same workload to Azure services and access scopes. |
+| [09 · Terraform](../Terraform/README.md) | 167–169 | Explain how a plan relates configuration, state and cloud resources. |
 
 ## Class directory
 
-Expand a section to see its classes. Completed sections 2–6 include an overview, an example and a practice task for every class. [Browse the 64 AWS overviews](../AWS/classes/README.md) or [review the separate SRE course](../SRE/docs/README.md#class-directory). Durations are rounded values from the [Udemy course](https://www.udemy.com/course/devops-for-beginners-docker-k8s-cloud-cicd-4-projects/).
+Expand a section to see its classes. Completed sections 2–8 include an overview, an example and a practice task for every class. [Browse the 64 AWS overviews](../AWS/classes/README.md) or [review the separate SRE course](../SRE/docs/README.md#class-directory). Durations are rounded values from the [Udemy course](https://www.udemy.com/course/devops-for-beginners-docker-k8s-cloud-cicd-4-projects/).
 
 <details>
 <summary><strong>1–9 · Start Here</strong></summary>
@@ -157,128 +159,158 @@ Expand a section to see its classes. Completed sections 2–6 include an overvie
 </details>
 
 <details>
-<summary><strong>89–96 · AWS · Cloud fundamentals</strong></summary>
+<summary><strong>92–99 · AWS · Cloud fundamentals</strong></summary>
 
-- [89 · AWS section introduction](../AWS/classes/89-96-Foundations.md#class-89-aws-section-introduction) · 2 min
-- [90 · Cloud computing](../AWS/classes/89-96-Foundations.md#class-90-cloud-computing) · 7 min
-- [91 · Deployment models](../AWS/classes/89-96-Foundations.md#class-91-deployment-models) · 5 min
-- [92 · Traditional data centers](../AWS/classes/89-96-Foundations.md#class-92-traditional-data-centers) · 5 min
-- [93 · Service models](../AWS/classes/89-96-Foundations.md#class-93-service-models) · 6 min
-- [94 · Core cloud concepts](../AWS/classes/89-96-Foundations.md#class-94-core-cloud-concepts) · 6 min
-- [95 · Benefits and trade-offs](../AWS/classes/89-96-Foundations.md#class-95-benefits-and-trade-offs) · 7 min
-- [96 · Comparing providers](../AWS/classes/89-96-Foundations.md#class-96-comparing-providers) · 3 min
-
-</details>
-
-<details>
-<summary><strong>97–106 · AWS · Account, billing and CLI</strong></summary>
-
-- [97 · AWS accounts](../AWS/classes/97-106-Account-and-CLI.md#class-97-aws-accounts) · 4 min
-- [98 · Account setup](../AWS/classes/97-106-Account-and-CLI.md#class-98-account-setup) · 5 min
-- [99 · Free Tier and costs](../AWS/classes/97-106-Account-and-CLI.md#class-99-free-tier-and-costs) · 4 min
-- [100 · Account protection](../AWS/classes/97-106-Account-and-CLI.md#class-100-account-protection) · 6 min
-- [101 · MFA and passwords](../AWS/classes/97-106-Account-and-CLI.md#class-101-mfa-and-passwords) · 5 min
-- [102 · Ways to interact with AWS](../AWS/classes/97-106-Account-and-CLI.md#class-102-ways-to-interact-with-aws) · 8 min
-- [103 · Management Console](../AWS/classes/97-106-Account-and-CLI.md#class-103-management-console) · 9 min
-- [104 · Install the AWS CLI](../AWS/classes/97-106-Account-and-CLI.md#class-104-install-the-aws-cli) · 3 min
-- [105 · Use the AWS CLI](../AWS/classes/97-106-Account-and-CLI.md#class-105-use-the-aws-cli) · 4 min
-- [106 · VS Code and the CLI](../AWS/classes/97-106-Account-and-CLI.md#class-106-vs-code-and-the-cli) · 4 min
+- [92 · AWS section introduction](../AWS/classes/89-96-Foundations.md#class-89-aws-section-introduction) · 2 min
+- [93 · Cloud computing](../AWS/classes/89-96-Foundations.md#class-90-cloud-computing) · 7 min
+- [94 · Deployment models](../AWS/classes/89-96-Foundations.md#class-91-deployment-models) · 5 min
+- [95 · Traditional data centers](../AWS/classes/89-96-Foundations.md#class-92-traditional-data-centers) · 5 min
+- [96 · Service models](../AWS/classes/89-96-Foundations.md#class-93-service-models) · 6 min
+- [97 · Core cloud concepts](../AWS/classes/89-96-Foundations.md#class-94-core-cloud-concepts) · 6 min
+- [98 · Benefits and trade-offs](../AWS/classes/89-96-Foundations.md#class-95-benefits-and-trade-offs) · 7 min
+- [99 · Comparing providers](../AWS/classes/89-96-Foundations.md#class-96-comparing-providers) · 3 min
 
 </details>
 
 <details>
-<summary><strong>107–112 · AWS · Regions and IAM</strong></summary>
+<summary><strong>100–109 · AWS · Account, billing and CLI</strong></summary>
 
-- [107 · Regions and Availability Zones](../AWS/classes/107-112-Regions-and-IAM.md#class-107-regions-and-availability-zones) · 14 min
-- [108 · Identity and Access Management](../AWS/classes/107-112-Regions-and-IAM.md#class-108-identity-and-access-management) · 7 min
-- [109 · Users, groups and roles](../AWS/classes/107-112-Regions-and-IAM.md#class-109-users-groups-and-roles) · 9 min
-- [110 · IAM user and group exercise](../AWS/classes/107-112-Regions-and-IAM.md#class-110-iam-user-and-group-exercise) · 8 min
-- [111 · Sign-in and role creation](../AWS/classes/107-112-Regions-and-IAM.md#class-111-sign-in-and-role-creation) · 5 min
-- [112 · IAM policies](../AWS/classes/107-112-Regions-and-IAM.md#class-112-iam-policies) · 10 min
-
-</details>
-
-<details>
-<summary><strong>113–119 · AWS · S3, websites and EBS</strong></summary>
-
-- [113 · S3 object storage](../AWS/classes/113-119-Storage.md#class-113-s3-object-storage) · 7 min
-- [114 · Availability, durability and replication](../AWS/classes/113-119-Storage.md#class-114-availability-durability-and-replication) · 6 min
-- [115 · Storage classes](../AWS/classes/113-119-Storage.md#class-115-storage-classes) · 10 min
-- [116 · Bucket demonstration](../AWS/classes/113-119-Storage.md#class-116-bucket-demonstration) · 7 min
-- [117 · Static website concepts](../AWS/classes/113-119-Storage.md#class-117-static-website-concepts) · 12 min
-- [118 · Static website lab](../AWS/classes/113-119-Storage.md#class-118-static-website-lab) · 9 min
-- [119 · Elastic Block Store](../AWS/classes/113-119-Storage.md#class-119-elastic-block-store) · 6 min
+- [100 · AWS accounts](../AWS/classes/97-106-Account-and-CLI.md#class-97-aws-accounts) · 4 min
+- [101 · Account setup](../AWS/classes/97-106-Account-and-CLI.md#class-98-account-setup) · 5 min
+- [102 · Free Tier and costs](../AWS/classes/97-106-Account-and-CLI.md#class-99-free-tier-and-costs) · 4 min
+- [103 · Account protection](../AWS/classes/97-106-Account-and-CLI.md#class-100-account-protection) · 6 min
+- [104 · MFA and passwords](../AWS/classes/97-106-Account-and-CLI.md#class-101-mfa-and-passwords) · 5 min
+- [105 · Ways to interact with AWS](../AWS/classes/97-106-Account-and-CLI.md#class-102-ways-to-interact-with-aws) · 8 min
+- [106 · Management Console](../AWS/classes/97-106-Account-and-CLI.md#class-103-management-console) · 9 min
+- [107 · Install the AWS CLI](../AWS/classes/97-106-Account-and-CLI.md#class-104-install-the-aws-cli) · 3 min
+- [108 · Use the AWS CLI](../AWS/classes/97-106-Account-and-CLI.md#class-105-use-the-aws-cli) · 4 min
+- [109 · VS Code and the CLI](../AWS/classes/97-106-Account-and-CLI.md#class-106-vs-code-and-the-cli) · 4 min
 
 </details>
 
 <details>
-<summary><strong>120–124 · AWS · VPC networking</strong></summary>
+<summary><strong>110–115 · AWS · Regions and IAM</strong></summary>
 
-- [120 · Networking overview](../AWS/classes/120-124-Networking.md#class-120-networking-overview) · 1 min
-- [121 · Virtual Private Cloud](../AWS/classes/120-124-Networking.md#class-121-virtual-private-cloud) · 4 min
-- [122 · Routes, internet gateways and NAT](../AWS/classes/120-124-Networking.md#class-122-routes-internet-gateways-and-nat) · 8 min
-- [123 · Design public and private subnets](../AWS/classes/120-124-Networking.md#class-123-design-public-and-private-subnets) · 10 min
-- [124 · Security groups and network ACLs](../AWS/classes/120-124-Networking.md#class-124-security-groups-and-network-acls) · 6 min
-
-</details>
-
-<details>
-<summary><strong>125–132 · AWS · EC2 and React</strong></summary>
-
-- [125 · AWS compute choices](../AWS/classes/125-132-Compute.md#class-125-aws-compute-choices) · 4 min
-- [126 · Virtual machines](../AWS/classes/125-132-Compute.md#class-126-virtual-machines) · 6 min
-- [127 · EC2 fundamentals](../AWS/classes/125-132-Compute.md#class-127-ec2-fundamentals) · 4 min
-- [128 · EC2 components](../AWS/classes/125-132-Compute.md#class-128-ec2-components) · 6 min
-- [129 · Instance families and sizes](../AWS/classes/125-132-Compute.md#class-129-instance-families-and-sizes) · 9 min
-- [130 · First instance launch](../AWS/classes/125-132-Compute.md#class-130-first-instance-launch) · 14 min
-- [131 · SSH and the HTTP service](../AWS/classes/125-132-Compute.md#class-131-ssh-and-the-http-service) · 8 min
-- [132 · Run a React site on a VM](../AWS/classes/125-132-Compute.md#class-132-run-a-react-site-on-a-vm) · 19 min
+- [110 · Regions and Availability Zones](../AWS/classes/107-112-Regions-and-IAM.md#class-107-regions-and-availability-zones) · 14 min
+- [111 · Identity and Access Management](../AWS/classes/107-112-Regions-and-IAM.md#class-108-identity-and-access-management) · 7 min
+- [112 · Users, groups and roles](../AWS/classes/107-112-Regions-and-IAM.md#class-109-users-groups-and-roles) · 9 min
+- [113 · IAM user and group exercise](../AWS/classes/107-112-Regions-and-IAM.md#class-110-iam-user-and-group-exercise) · 8 min
+- [114 · Sign-in and role creation](../AWS/classes/107-112-Regions-and-IAM.md#class-111-sign-in-and-role-creation) · 5 min
+- [115 · IAM policies](../AWS/classes/107-112-Regions-and-IAM.md#class-112-iam-policies) · 10 min
 
 </details>
 
 <details>
-<summary><strong>133–137 · AWS · RDS and EpicBooks</strong></summary>
+<summary><strong>116–122 · AWS · S3, websites and EBS</strong></summary>
 
-- [133 · Data types and storage](../AWS/classes/133-137-Databases.md#class-133-data-types-and-storage) · 5 min
-- [134 · Relational databases](../AWS/classes/133-137-Databases.md#class-134-relational-databases) · 5 min
-- [135 · Managed databases with RDS](../AWS/classes/133-137-Databases.md#class-135-managed-databases-with-rds) · 7 min
-- [136 · RDS setup](../AWS/classes/133-137-Databases.md#class-136-rds-setup) · 12 min
-- [137 · EpicBooks monolith deployment](../AWS/classes/133-137-Databases.md#class-137-epicbooks-monolith-deployment) · 25 min
-
-</details>
-
-<details>
-<summary><strong>138–145 · AWS · Scaling and load balancing</strong></summary>
-
-- [138 · Why scale automatically](../AWS/classes/138-145-Scaling.md#class-138-why-scale-automatically) · 7 min
-- [139 · EC2 Auto Scaling groups](../AWS/classes/138-145-Scaling.md#class-139-ec2-auto-scaling-groups) · 4 min
-- [140 · Scaling policies](../AWS/classes/138-145-Scaling.md#class-140-scaling-policies) · 8 min
-- [141 · Launch templates and older configurations](../AWS/classes/138-145-Scaling.md#class-141-launch-templates-and-older-configurations) · 6 min
-- [142 · Load balancing basics](../AWS/classes/138-145-Scaling.md#class-142-load-balancing-basics) · 3 min
-- [143 · Elastic Load Balancing choices](../AWS/classes/138-145-Scaling.md#class-143-elastic-load-balancing-choices) · 5 min
-- [144 · Listeners, target groups and health](../AWS/classes/138-145-Scaling.md#class-144-listeners-target-groups-and-health) · 5 min
-- [145 · Instructor update before deployment](../AWS/classes/138-145-Scaling.md#class-145-instructor-update-before-deployment) · 1 min
+- [116 · S3 object storage](../AWS/classes/113-119-Storage.md#class-113-s3-object-storage) · 7 min
+- [117 · Availability, durability and replication](../AWS/classes/113-119-Storage.md#class-114-availability-durability-and-replication) · 6 min
+- [118 · Storage classes](../AWS/classes/113-119-Storage.md#class-115-storage-classes) · 10 min
+- [119 · Bucket demonstration](../AWS/classes/113-119-Storage.md#class-116-bucket-demonstration) · 7 min
+- [120 · Static website concepts](../AWS/classes/113-119-Storage.md#class-117-static-website-concepts) · 12 min
+- [121 · Static website lab](../AWS/classes/113-119-Storage.md#class-118-static-website-lab) · 9 min
+- [122 · Elastic Block Store](../AWS/classes/113-119-Storage.md#class-119-elastic-block-store) · 6 min
 
 </details>
 
 <details>
-<summary><strong>146–152 · AWS · Two-tier and three-tier applications</strong></summary>
+<summary><strong>123–127 · AWS · VPC networking</strong></summary>
 
-- [146 · Two-tier deployment](../AWS/classes/146-152-Applications.md#class-146-two-tier-deployment) · 1 h 10 min
-- [147 · Debug the two-tier deployment](../AWS/classes/146-152-Applications.md#class-147-debug-the-two-tier-deployment) · 16 min
-- [148 · High availability I · Identify failure points](../AWS/classes/146-152-Applications.md#class-148-high-availability-i-identify-failure-points) · 30 min
-- [149 · High availability II · Replace application instances](../AWS/classes/146-152-Applications.md#class-149-high-availability-ii-replace-application-instances) · 38 min
-- [150 · High availability III · Database recovery](../AWS/classes/146-152-Applications.md#class-150-high-availability-iii-database-recovery) · 20 min
-- [151 · Book Review architecture](../AWS/classes/146-152-Applications.md#class-151-book-review-architecture) · 11 min
-- [152 · Deploy the Book Review application](../AWS/classes/146-152-Applications.md#class-152-deploy-the-book-review-application) · 1 h 24 min
+- [123 · Networking overview](../AWS/classes/120-124-Networking.md#class-120-networking-overview) · 1 min
+- [124 · Virtual Private Cloud](../AWS/classes/120-124-Networking.md#class-121-virtual-private-cloud) · 4 min
+- [125 · Routes, internet gateways and NAT](../AWS/classes/120-124-Networking.md#class-122-routes-internet-gateways-and-nat) · 8 min
+- [126 · Design public and private subnets](../AWS/classes/120-124-Networking.md#class-123-design-public-and-private-subnets) · 10 min
+- [127 · Security groups and network ACLs](../AWS/classes/120-124-Networking.md#class-124-security-groups-and-network-acls) · 6 min
 
 </details>
+
+<details>
+<summary><strong>128–135 · AWS · EC2 and React</strong></summary>
+
+- [128 · AWS compute choices](../AWS/classes/125-132-Compute.md#class-125-aws-compute-choices) · 4 min
+- [129 · Virtual machines](../AWS/classes/125-132-Compute.md#class-126-virtual-machines) · 6 min
+- [130 · EC2 fundamentals](../AWS/classes/125-132-Compute.md#class-127-ec2-fundamentals) · 4 min
+- [131 · EC2 components](../AWS/classes/125-132-Compute.md#class-128-ec2-components) · 6 min
+- [132 · Instance families and sizes](../AWS/classes/125-132-Compute.md#class-129-instance-families-and-sizes) · 9 min
+- [133 · First instance launch](../AWS/classes/125-132-Compute.md#class-130-first-instance-launch) · 14 min
+- [134 · SSH and the HTTP service](../AWS/classes/125-132-Compute.md#class-131-ssh-and-the-http-service) · 8 min
+- [135 · Run a React site on a VM](../AWS/classes/125-132-Compute.md#class-132-run-a-react-site-on-a-vm) · 19 min
+
+</details>
+
+<details>
+<summary><strong>136–140 · AWS · RDS and EpicBooks</strong></summary>
+
+- [136 · Data types and storage](../AWS/classes/133-137-Databases.md#class-133-data-types-and-storage) · 5 min
+- [137 · Relational databases](../AWS/classes/133-137-Databases.md#class-134-relational-databases) · 5 min
+- [138 · Managed databases with RDS](../AWS/classes/133-137-Databases.md#class-135-managed-databases-with-rds) · 7 min
+- [139 · RDS setup](../AWS/classes/133-137-Databases.md#class-136-rds-setup) · 12 min
+- [140 · EpicBooks monolith deployment](../AWS/classes/133-137-Databases.md#class-137-epicbooks-monolith-deployment) · 25 min
+
+</details>
+
+<details>
+<summary><strong>141–148 · AWS · Scaling and load balancing</strong></summary>
+
+- [141 · Why scale automatically](../AWS/classes/138-145-Scaling.md#class-138-why-scale-automatically) · 7 min
+- [142 · EC2 Auto Scaling groups](../AWS/classes/138-145-Scaling.md#class-139-ec2-auto-scaling-groups) · 4 min
+- [143 · Scaling policies](../AWS/classes/138-145-Scaling.md#class-140-scaling-policies) · 8 min
+- [144 · Launch templates and older configurations](../AWS/classes/138-145-Scaling.md#class-141-launch-templates-and-older-configurations) · 6 min
+- [145 · Load balancing basics](../AWS/classes/138-145-Scaling.md#class-142-load-balancing-basics) · 3 min
+- [146 · Elastic Load Balancing choices](../AWS/classes/138-145-Scaling.md#class-143-elastic-load-balancing-choices) · 5 min
+- [147 · Listeners, target groups and health](../AWS/classes/138-145-Scaling.md#class-144-listeners-target-groups-and-health) · 5 min
+- [148 · Instructor update before deployment](../AWS/classes/138-145-Scaling.md#class-145-instructor-update-before-deployment) · 1 min
+
+</details>
+
+<details>
+<summary><strong>149–155 · AWS · Two-tier and three-tier applications</strong></summary>
+
+- [149 · Two-tier deployment](../AWS/classes/146-152-Applications.md#class-146-two-tier-deployment) · 1 h 10 min
+- [150 · Debug the two-tier deployment](../AWS/classes/146-152-Applications.md#class-147-debug-the-two-tier-deployment) · 16 min
+- [151 · High availability I · Identify failure points](../AWS/classes/146-152-Applications.md#class-148-high-availability-i-identify-failure-points) · 30 min
+- [152 · High availability II · Replace application instances](../AWS/classes/146-152-Applications.md#class-149-high-availability-ii-replace-application-instances) · 38 min
+- [153 · High availability III · Database recovery](../AWS/classes/146-152-Applications.md#class-150-high-availability-iii-database-recovery) · 20 min
+- [154 · Book Review architecture](../AWS/classes/146-152-Applications.md#class-151-book-review-architecture) · 11 min
+- [155 · Deploy the Book Review application](../AWS/classes/146-152-Applications.md#class-152-deploy-the-book-review-application) · 1 h 24 min
+
+</details>
+
+
+### Azure · 156–166
+
+| Lesson | Time | What you’ll learn |
+| --- | --- | --- |
+| [156 · Azure introduction](../Azure/README.md#class-156-azure-introduction) | 3 min | Follow a request across Azure services. |
+| [157 · Live session replay](../Azure/README.md#class-157-live-session-replay) | 1 min | Use the replay to reconstruct one decision. |
+| [158 · Azure account](../Azure/README.md#class-158-azure-account) | 21 min | Separate identity, billing and resource scope. |
+| [159 · Create Azure account I](../Azure/README.md#class-159-create-azure-account-i) | 2 min | Check the environment before registration. |
+| [160 · Create Azure account II](../Azure/README.md#class-160-create-azure-account-ii) | 2 min | Verify access and cost visibility after setup. |
+| [161 · Azure global infrastructure](../Azure/README.md#class-161-azure-global-infrastructure) | 13 min | Distinguish a Region from an availability zone. |
+| [162 · Azure architecture and resource management](../Azure/README.md#class-162-azure-architecture-and-resource-management) | 10 min | Choose where to group resources and assign access. |
+| [163 · Azure compute](../Azure/README.md#class-163-azure-compute) | 34 min | Choose a runtime by operational responsibility. |
+| [164 · Azure networking](../Azure/README.md#class-164-azure-networking) | 37 min | Trace inbound and outbound paths separately. |
+| [165 · Azure storage](../Azure/README.md#class-165-azure-storage) | 18 min | Choose storage from the application’s access pattern. |
+| [166 · Azure databases](../Azure/README.md#class-166-azure-databases) | 13 min | Use query patterns to select a database. |
+
+### Terraform · 167–169
+
+| Lesson | Time | What you’ll learn |
+| --- | --- | --- |
+| [167 · Terraform introduction](../Terraform/README.md#class-167-terraform-introduction) | 4 min | Connect a cloud object to its Terraform address. |
+| [168 · Infrastructure as Code](../Terraform/README.md#class-168-infrastructure-as-code) | 12 min | Describe the desired state and review differences. |
+| [169 · Why Terraform](../Terraform/README.md#class-169-why-terraform) | 10 min | Evaluate repeatability, reviewability and provider differences. |
 
 ## Matching older notes to the player
 
-Udemy added nine setup classes before Essentials. For the original classes 1–79, **add nine** to find the current number. The [December 16 course outline](../README.md#course-progress) uses the updated numbering. Older PDFs, project records and daily log entries retain their original references.
+**December 28 update** — Sections 1–6 retain the earlier guide numbers. The AWS links above use current player numbers 92–155. The linked AWS files preserve their original headings and display the player number next to the duration. Subtract three from an AWS player number to find its older guide number. For example, the last AWS deployment is player 155 and guide 152. [Compare all 64 pairs](../AWS/classes/README.md).
 
-| Topic | Original | Current |
+### December 16 numbering
+
+
+Udemy added nine setup classes before Essentials. For the original classes 1–79, **add nine** to find the December 16 number. The [December 16 course outline](../README.md#course-progress) uses the updated numbering. Older PDFs, project records and daily log entries retain their original references.
+
+| Topic | Original | December 16 |
 | --- | --- | --- |
 | Essentials | 1–12 | 10–21 |
 | Linux | 13–30 | 22–39 |
@@ -290,4 +322,4 @@ Udemy added nine setup classes before Essentials. For the original classes 1–7
 
 These original summaries use the December 16, 2026 course sidebar, earlier lesson notes and repository examples. They are study aids, not a transcript. Practice prompts describe suggested work. The exact instructor notices in classes 26, 42 and 145 should be read in Udemy. For AWS classes 148–150 the focus of each part is suggested. Quizzes are excluded. [AWS assignments](../AWS/Assignments.md) are separate.
 
-The new setup section remains unreviewed. Sections 2–6 are completed, AWS is in progress and [sections 8–14](Tools.md#coming-up) are on the roadmap.
+The new setup section remains unreviewed. Sections 2–8 are completed. Section 9 is complete through lesson 169. [Sections 10–14](Tools.md#coming-up) are on the roadmap.

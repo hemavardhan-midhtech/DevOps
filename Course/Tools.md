@@ -42,14 +42,18 @@ The locked manual run passed. Verification over two scheduled intervals is still
 | Can the service survive a failure? | [Load balancing and Auto Scaling](../AWS/classes/138-145-Scaling.md) | Check healthy targets, replacement capacity and the user journey. |
 | How can I observe the result? | [CloudWatch reference](../AWS/Cloudwatch.md) | Define a signal for a missing or failed run. |
 
+## Cloud and infrastructure practice
+
+[Azure 156–166](../Azure/README.md) · [Terraform 167–169](../Terraform/README.md)
+
+Compare the network and compute resources for the bookstore in both clouds. Then describe what a Terraform plan should show if you change one resource.
+
 ## Coming up
 
-These are future course topics. The current notes stop at AWS.
+Continue with session 170, Installing Terraform.
 
 | Section | Tool or topic | Question for the next lab |
 | --- | --- | --- |
-| 08 | Azure | How do access, compute and networking compare across providers? |
-| 09 | Terraform | Which resources would a proposed change create or replace? |
 | 10 | Ansible | Can I configure a second host consistently? |
 | 11 | Azure DevOps | Which pipeline stage should stop a faulty build? |
 | 12 | Docker | How do I package the application with its dependencies? |
