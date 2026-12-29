@@ -2,7 +2,7 @@
 
 [Learning journal](../README.md) · [Tools and workflows](Tools.md) · [SRE course](../SRE/docs/README.md) · [Daily log](../DAILY.md)
 
-**Study guides through session 169 · Why Terraform?** Choose a section to browse the lesson list. Open a class to see its main idea, a short explanation and a practical check. Each guide ends with a review question.
+**Study guides through session 178 · Terraform providers** Choose a section to browse the lesson list. Open a class to see its main idea, a short explanation and a practical check. Each guide ends with a review question.
 
 ![Course map from setup through the capstone](Map.svg)
 
@@ -18,7 +18,7 @@
 | [06 · DevOps Lifecycle](../DevOps-Lifecycle/Classes.md) | 76–88 | Follow a requirement from a backlog item to a production check. |
 | [07 · AWS Cloud](../AWS/README.md) | 92–155 | Trace a deployment from the web tier to a durable database. |
 | [08 · Azure Cloud](../Azure/README.md) | 156–166 | Map the same workload to Azure services and access scopes. |
-| [09 · Terraform](../Terraform/README.md) | 167–169 | Explain how a plan relates configuration, state and cloud resources. |
+| [09 · Terraform](../Terraform/README.md) | 167–178 | Read an Azure configuration, diagnose errors and explain state and providers. |
 
 ## Class directory
 
@@ -293,13 +293,22 @@ Expand a section to see its classes. Completed sections 2–8 include an overvie
 | [165 · Azure storage](../Azure/README.md#class-165-azure-storage) | 18 min | Choose storage from the application’s access pattern. |
 | [166 · Azure databases](../Azure/README.md#class-166-azure-databases) | 13 min | Use query patterns to select a database. |
 
-### Terraform · 167–169
+### Terraform · 167–178
 
 | Lesson | Time | What you’ll learn |
 | --- | --- | --- |
 | [167 · Terraform introduction](../Terraform/README.md#class-167-terraform-introduction) | 4 min | Connect a cloud object to its Terraform address. |
 | [168 · Infrastructure as Code](../Terraform/README.md#class-168-infrastructure-as-code) | 12 min | Describe the desired state and review differences. |
 | [169 · Why Terraform](../Terraform/README.md#class-169-why-terraform) | 10 min | Evaluate repeatability, reviewability and provider differences. |
+| [170 · Installing Terraform](../Terraform/README.md#class-170-installing-terraform) | 2:07 | Verify which Terraform executable your shell uses. |
+| [171 · First Terraform script](../Terraform/README.md#class-171-first-terraform-script) | 38:17 | Read a configuration and follow a change from initialization to cleanup. |
+| [172 · Terraform for Azure](../Terraform/README.md#class-172-terraform-for-azure) | 20:01 | Explain which identity acts in which subscription. |
+| [173 · Create an Azure storage account](../Terraform/README.md#class-173-create-an-azure-storage-account) | 17:05 | Connect a storage account to its resource group. |
+| [174 · Terraform resources](../Terraform/README.md#class-174-terraform-resources) | 5:12 | Distinguish a Terraform address from a remote object name. |
+| [175 · Debugging Terraform](../Terraform/README.md#class-175-debugging-terraform) | 2:28 | Use the first failing command to narrow down the problem. |
+| [176 · Troubleshooting practice](../Terraform/README.md#class-176-troubleshooting-practice) | 3:19 | Correct a broken reference and verify the fix. |
+| [177 · Terraform state](../Terraform/README.md#class-177-terraform-state) | 20:25 | Explain how Terraform recognizes existing infrastructure. |
+| [178 · Terraform providers](../Terraform/README.md#class-178-terraform-providers) | 11:06 | Separate provider requirements from provider configuration. |
 
 ## Matching older notes to the player
 
@@ -322,4 +331,4 @@ Udemy added nine setup classes before Essentials. For the original classes 1–7
 
 These original summaries use the December 16, 2026 course sidebar, earlier lesson notes and repository examples. They are study aids, not a transcript. Practice prompts describe suggested work. The exact instructor notices in classes 26, 42 and 145 should be read in Udemy. For AWS classes 148–150 the focus of each part is suggested. Quizzes are excluded. [AWS assignments](../AWS/Assignments.md) are separate.
 
-The new setup section remains unreviewed. Sections 2–8 are completed. Section 9 is complete through lesson 169. [Sections 10–14](Tools.md#coming-up) are on the roadmap.
+The new setup section remains unreviewed. Sections 2–8 are completed. Section 9 is complete through lesson 178. [Sections 10–14](Tools.md#coming-up) are on the roadmap.

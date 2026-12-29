@@ -4,7 +4,7 @@
 
 [![Course path from local setup to the capstone. Sections 2 to 8 completed, Terraform in progress.](Course/Map.svg)](Course/README.md)
 
-**Completed through [169 · Why Terraform?](Terraform/README.md#class-169-why-terraform)** · Next lesson · 170 · Installing Terraform
+**Completed through [178 · Terraform providers](Terraform/README.md#class-178-terraform-providers)** · Next lesson · 179 · Multi-cloud setup in Terraform
 
 [AWS](AWS/README.md) · [Azure](Azure/README.md) · [Terraform](Terraform/README.md) · [Practice assignments](AWS/Assignments.md)
 
@@ -61,7 +61,7 @@ Two branches changed the same disk warning threshold. [PR #1](https://github.com
 | [76–88](DevOps-Lifecycle/Classes.md) | [DevOps Lifecycle](DevOps-Lifecycle/README.md) | Completed | [Scrum](DevOps-Lifecycle/Scrum.md) · [Jira](DevOps-Lifecycle/Jira.md) · [CI/CD](DevOps-Lifecycle/CI-CD.md) |
 | [92–155](AWS/classes/README.md) | [AWS Cloud](AWS/README.md) | Lessons completed | [Number lookup](AWS/classes/README.md) · [Assignments](AWS/Assignments.md) |
 | [156–166](Azure/README.md#topics) | [Azure Cloud](Azure/README.md) | Lessons completed | [Bookstore diagram](Azure/bookstore.svg) |
-| [167–169](Terraform/README.md#topics) | [Terraform](Terraform/README.md) | Through 169 | [Why Terraform?](Terraform/README.md#class-169-why-terraform) |
+| [167–178](Terraform/README.md#topics) | [Terraform](Terraform/README.md) | Through 178 | [Azure example](Terraform/README.md#read-the-azure-configuration) |
 
 Sections 1–6 retain their original guide numbers. AWS onward uses the December 28 player numbers.
 

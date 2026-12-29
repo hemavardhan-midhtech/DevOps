@@ -1,5 +1,11 @@
 # Daily practice log
 
+## 2026-12-29
+
+- Completed Terraform [170–174](Terraform/README.md#class-170-installing-terraform) covering installation, the first configuration, Azure authentication, storage accounts and resource references.
+- Completed [175–178](Terraform/README.md#class-175-debugging-terraform) covering troubleshooting, state and providers.
+- Next lesson · 179 · Multi-cloud setup in Terraform.
+
 ## 2026-12-28
 
 ### DevOps project · DailyWorks

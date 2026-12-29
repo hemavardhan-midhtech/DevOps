@@ -44,13 +44,13 @@ The locked manual run passed. Verification over two scheduled intervals is still
 
 ## Cloud and infrastructure practice
 
-[Azure 156–166](../Azure/README.md) · [Terraform 167–169](../Terraform/README.md)
+[Azure 156–166](../Azure/README.md) · [Terraform 167–178](../Terraform/README.md)
 
 Compare the network and compute resources for the bookstore in both clouds. Then describe what a Terraform plan should show if you change one resource.
 
 ## Coming up
 
-Continue with session 170, Installing Terraform.
+Continue with session 179, Multi-cloud setup in Terraform.
 
 | Section | Tool or topic | Question for the next lab |
 | --- | --- | --- |
