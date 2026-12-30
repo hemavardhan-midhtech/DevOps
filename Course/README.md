@@ -2,7 +2,7 @@
 
 [Learning journal](../README.md) · [Tools and workflows](Tools.md) · [SRE course](../SRE/docs/README.md) · [Daily log](../DAILY.md)
 
-**Study guides through session 178 · Terraform providers** Choose a section to browse the lesson list. Open a class to see its main idea, a short explanation and a practical check. Each guide ends with a review question.
+**Study guides through session 198 · Understanding inventory** Choose a section to browse the lesson list. Open a class to see its main idea, a short explanation and a practical check. Each guide ends with a review question.
 
 ![Course map from setup through the capstone](Map.svg)
 
@@ -18,11 +18,12 @@
 | [06 · DevOps Lifecycle](../DevOps-Lifecycle/Classes.md) | 76–88 | Follow a requirement from a backlog item to a production check. |
 | [07 · AWS Cloud](../AWS/README.md) | 92–155 | Trace a deployment from the web tier to a durable database. |
 | [08 · Azure Cloud](../Azure/README.md) | 156–166 | Map the same workload to Azure services and access scopes. |
-| [09 · Terraform](../Terraform/README.md) | 167–178 | Read an Azure configuration, diagnose errors and explain state and providers. |
+| [09 · Terraform](../Terraform/README.md) | 167–188 | Provision reusable multi-cloud infrastructure with variables, state and modules. |
+| [10 · Ansible](../Ansible/README.md) | 189–198 | Configure the control environment, SSH and inventory for managed hosts. |
 
 ## Class directory
 
-Expand a section to see its classes. Completed sections 2–8 include an overview, an example and a practice task for every class. [Browse the 64 AWS overviews](../AWS/classes/README.md) or [review the separate SRE course](../SRE/docs/README.md#class-directory). Durations are rounded values from the [Udemy course](https://www.udemy.com/course/devops-for-beginners-docker-k8s-cloud-cicd-4-projects/).
+Expand a section to see its classes. Completed lessons in sections 2–10 include an overview, an example and a practice task for every class. [Browse the 64 AWS overviews](../AWS/classes/README.md) or [review the separate SRE course](../SRE/docs/README.md#class-directory). Durations are rounded values from the [Udemy course](https://www.udemy.com/course/devops-for-beginners-docker-k8s-cloud-cicd-4-projects/).
 
 <details>
 <summary><strong>1–9 · Start Here</strong></summary>
@@ -293,7 +294,7 @@ Expand a section to see its classes. Completed sections 2–8 include an overvie
 | [165 · Azure storage](../Azure/README.md#class-165-azure-storage) | 18 min | Choose storage from the application’s access pattern. |
 | [166 · Azure databases](../Azure/README.md#class-166-azure-databases) | 13 min | Use query patterns to select a database. |
 
-### Terraform · 167–178
+### Terraform · 167–188
 
 | Lesson | Time | What you’ll learn |
 | --- | --- | --- |
@@ -309,8 +310,36 @@ Expand a section to see its classes. Completed sections 2–8 include an overvie
 | [176 · Troubleshooting practice](../Terraform/README.md#class-176-troubleshooting-practice) | 3:19 | Correct a broken reference and verify the fix. |
 | [177 · Terraform state](../Terraform/README.md#class-177-terraform-state) | 20:25 | Explain how Terraform recognizes existing infrastructure. |
 | [178 · Terraform providers](../Terraform/README.md#class-178-terraform-providers) | 11:06 | Separate provider requirements from provider configuration. |
+| [179 · Multi-cloud setup in Terraform](../Terraform/README.md#class-179-multi-cloud-setup-in-terraform) | 11:18 | Configure independent AWS and Azure providers in one root module. |
+| [180 · Create infrastructure for a React application](../Terraform/README.md#class-180-create-infrastructure-for-a-react-application) | 4:36 | Trace the dependencies for an Azure VM serving React. |
+| [181 · Multi-region setup in Terraform](../Terraform/README.md#class-181-multi-region-setup-in-terraform) | 8:25 | Use provider aliases and choose resource locations explicitly. |
+| [182 · Terraform variables](../Terraform/README.md#class-182-terraform-variables) | 36:04 | Define typed inputs, reusable locals and outputs. |
+| [183 · Dynamic variables in Terraform](../Terraform/README.md#class-183-dynamic-variables-in-terraform) | 22:36 | Supply environment-specific values without duplicating infrastructure. |
+| [184 · Conditional expressions](../Terraform/README.md#class-184-conditional-expressions) | 16:14 | Select values and optionally create resources. |
+| [185 · Terraform built-in functions](../Terraform/README.md#class-185-terraform-built-in-functions) | 15:36 | Transform inputs and enforce consistent naming. |
+| [186 · Terraform modules](../Terraform/README.md#class-186-terraform-modules) | 8:34 | Break infrastructure into reusable, versioned building blocks. |
+| [187 · Creating your first Terraform module](../Terraform/README.md#class-187-creating-your-first-terraform-module) | 9:58 | Build a network module with an explicit interface. |
+| [188 · Guided lab VM using a VNet module](../Terraform/README.md#class-188-guided-lab-vm-using-a-vnet-module) | 12:07 | Connect a VM to a module-created subnet. |
+
+### Ansible · 189–198
+
+| Lesson | Time | What you’ll learn |
+| --- | --- | --- |
+| [189 · Ansible configuration management](../Ansible/README.md#class-189-ansible-configuration-management) | 3:07 | Explain where Ansible fits after provisioning. |
+| [190 · Why Ansible matters](../Ansible/README.md#class-190-why-ansible-matters) | 21:14 | Understand agentless, repeatable host configuration. |
+| [191 · Ansible vs Python vs Shell](../Ansible/README.md#class-191-ansible-vs-python-vs-shell) | 7:39 | Choose an automation tool for the problem. |
+| [192 · How Ansible works](../Ansible/README.md#class-192-how-ansible-works) | 13:36 | Follow a task from the control node to managed hosts. |
+| [193 · Installing Ansible on Linux](../Ansible/README.md#class-193-installing-ansible-on-linux) | 8:40 | Prepare a Linux control node and verify commands. |
+| [194 · Installing Ansible on Windows](../Ansible/README.md#class-194-installing-ansible-on-windows) | 7:59 | Use WSL as a Linux control environment. |
+| [195 · Ansible installation steps](../Ansible/README.md#class-195-ansible-installation-steps) | 3:30 | Confirm dependencies and executable paths before automation. |
+| [196 · Setting up your development environment](../Ansible/README.md#class-196-setting-up-your-development-environment) | 4:19 | Organize a source-controlled automation workspace. |
+| [197 · Setting up SSH access](../Ansible/README.md#class-197-setting-up-ssh-access) | 22:07 | Authenticate to hosts safely using SSH keys. |
+| [198 · Understanding inventory](../Ansible/README.md#class-198-understanding-inventory) | 28:53 | Group hosts and inspect their connection variables. |
 
 ## Matching older notes to the player
+
+**December 30 update** — Numbering is reconstructed from the December 28 player baseline (Terraform starts at 167) and the December 30 public Udemy curriculum: 22 timed Terraform lectures followed by Ansible. Direct verification of the signed-in player on December 30 was unavailable. Untimed assignments/quizzes are not numbered or marked complete.
+
 
 **December 28 update** — Sections 1–6 retain the earlier guide numbers. The AWS links above use current player numbers 92–155. The linked AWS files preserve their original headings and display the player number next to the duration. Subtract three from an AWS player number to find its older guide number. For example, the last AWS deployment is player 155 and guide 152. [Compare all 64 pairs](../AWS/classes/README.md).
 
@@ -331,4 +360,4 @@ Udemy added nine setup classes before Essentials. For the original classes 1–7
 
 These original summaries use the December 16, 2026 course sidebar, earlier lesson notes and repository examples. They are study aids, not a transcript. Practice prompts describe suggested work. The exact instructor notices in classes 26, 42 and 145 should be read in Udemy. For AWS classes 148–150 the focus of each part is suggested. Quizzes are excluded. [AWS assignments](../AWS/Assignments.md) are separate.
 
-The new setup section remains unreviewed. Sections 2–8 are completed. Section 9 is complete through lesson 178. [Sections 10–14](Tools.md#coming-up) are on the roadmap.
+The new setup section remains unreviewed. Sections 2–8 are completed. Section 9 lessons 167–188 are complete; section 10 is complete through 198. Assignment completion remains unconfirmed. [Remaining sections](Tools.md#coming-up) are on the roadmap.

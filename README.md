@@ -2,11 +2,11 @@
 
 [Class directory](Course/README.md) · [Tools and workflows](Course/Tools.md) · [Projects](#projects) · [SRE course](SRE/docs/README.md) · [Daily log](DAILY.md)
 
-[![Course path from local setup to the capstone. Sections 2 to 8 completed, Terraform in progress.](Course/Map.svg)](Course/README.md)
+[![Course path from local setup to the capstone. Sections 2 to 9 lessons completed, Ansible in progress.](Course/Map.svg)](Course/README.md)
 
-**Completed through [178 · Terraform providers](Terraform/README.md#class-178-terraform-providers)** · Next lesson · 179 · Multi-cloud setup in Terraform
+**Completed through [198 · Understanding inventory](Ansible/README.md#class-198-understanding-inventory)** · December 30, 2026 · Next lesson · 199 · Configure passwordless SSH using Terraform
 
-[AWS](AWS/README.md) · [Azure](Azure/README.md) · [Terraform](Terraform/README.md) · [Practice assignments](AWS/Assignments.md)
+[AWS](AWS/README.md) · [Azure](Azure/README.md) · [Terraform](Terraform/README.md) · [Ansible](Ansible/README.md) · [Practice assignments](AWS/Assignments.md)
 
 **New here?** Start with the [Linux host checks](Linux/README.md), see how [Bash automates them](Bash/README.md), then follow the [Git review](Git/Server-Health-Mini-Project.md) that changed a warning threshold.
 
@@ -61,9 +61,10 @@ Two branches changed the same disk warning threshold. [PR #1](https://github.com
 | [76–88](DevOps-Lifecycle/Classes.md) | [DevOps Lifecycle](DevOps-Lifecycle/README.md) | Completed | [Scrum](DevOps-Lifecycle/Scrum.md) · [Jira](DevOps-Lifecycle/Jira.md) · [CI/CD](DevOps-Lifecycle/CI-CD.md) |
 | [92–155](AWS/classes/README.md) | [AWS Cloud](AWS/README.md) | Lessons completed | [Number lookup](AWS/classes/README.md) · [Assignments](AWS/Assignments.md) |
 | [156–166](Azure/README.md#topics) | [Azure Cloud](Azure/README.md) | Lessons completed | [Bookstore diagram](Azure/bookstore.svg) |
-| [167–178](Terraform/README.md#topics) | [Terraform](Terraform/README.md) | Through 178 | [Azure example](Terraform/README.md#read-the-azure-configuration) |
+| [167–188](Terraform/README.md#topics) | [Terraform](Terraform/README.md) | Lessons completed | [Network module](Terraform/examples/network/README.md) |
+| [189–198](Ansible/README.md#topics) | [Ansible](Ansible/README.md) | Through 198 | [Inventory exercise](Ansible/examples/README.md) |
 
-Sections 1–6 retain their original guide numbers. AWS onward uses the December 28 player numbers.
+Sections 1–6 retain their original guide numbers. AWS onward follows the December 28 player baseline. Sessions 179–198 are mapped from the December 30 public curriculum; signed-in player verification was unavailable. Lesson progress does not confirm assignment completion.
 
 [Browse the class directory](Course/README.md#class-directory) · [Match older lesson numbers](Course/README.md#matching-older-notes-to-the-player)
 
@@ -75,11 +76,11 @@ Sections 1–6 retain their original guide numbers. AWS onward uses the December
 </details>
 
 <details>
-<summary>Upcoming sections 10–14 and planned projects</summary>
+<summary>Remaining sections and planned projects</summary>
 
 | Section | Topic | Status |
 | --- | --- | --- |
-| 10 | Ansible configuration management | Not started |
+| 10 | Ansible configuration management | In progress (next 199) |
 | 11 | CI/CD with Azure DevOps | Not started |
 | 12 | Docker | Not started |
 | 13 | Kubernetes | Not started |

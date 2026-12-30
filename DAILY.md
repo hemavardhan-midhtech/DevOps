@@ -1,5 +1,13 @@
 # Daily practice log
 
+## 2026-12-30
+
+- Course checkpoint: completed through [198 · Understanding inventory](Ansible/README.md#class-198-understanding-inventory), based on the learner’s report.
+- Completed [Terraform 179–188](Terraform/README.md#class-179-multi-cloud-setup-in-terraform): multi-cloud and multi-region configurations, React infrastructure, inputs, conditionals, functions, reusable modules and the VNet/VM guided lecture.
+- Completed [Ansible 189–198](Ansible/README.md#class-189-ansible-configuration-management): configuration management, tool selection, Linux and WSL setup, development workflow, SSH and inventory.
+- Added original class notes, sample infrastructure/module code and a local inventory exercise. These examples are suggested practice, not confirmed executions.
+- Next lesson · 199 · Configure passwordless SSH using Terraform. Assignments and quizzes remain unconfirmed. Numbering follows the December 28 player baseline and public curriculum; direct player access was unavailable today.
+
 ## 2026-12-29
 
 - Completed Terraform [170–174](Terraform/README.md#class-170-installing-terraform) covering installation, the first configuration, Azure authentication, storage accounts and resource references.

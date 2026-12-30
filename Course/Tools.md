@@ -44,13 +44,15 @@ The locked manual run passed. Verification over two scheduled intervals is still
 
 ## Cloud and infrastructure practice
 
-[Azure 156–166](../Azure/README.md) · [Terraform 167–178](../Terraform/README.md)
+[Azure 156–166](../Azure/README.md) · [Terraform 167–188](../Terraform/README.md) · [Ansible 189–198](../Ansible/README.md)
 
 Compare the network and compute resources for the bookstore in both clouds. Then describe what a Terraform plan should show if you change one resource.
 
 ## Coming up
 
-Continue with session 179, Multi-cloud setup in Terraform.
+Continue with session 199, Configure passwordless SSH using Terraform. Provision network/VM resources with Terraform, then use Ansible inventory to target and verify authorized hosts.
+
+![Terraform to Ansible workflow](../Ansible/workflow.svg)
 
 | Section | Tool or topic | Question for the next lab |
 | --- | --- | --- |
